@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:04,257
+Redis Postgres se 100 guna fast kyun hai?
+
+2
+00:00:04,207 --> 00:00:06,785
+Simple: Disk versus RAM!
+
+3
+00:00:06,785 --> 00:00:13,203
+Normal database data disk par likhte hain, jisme 20 milliseconds lagte hain.
+
+4
+00:00:13,203 --> 00:00:19,553
+Par Redis har data direct RAM me rakhta hai — response time less than 1 millisecond!
+
+5
+00:00:19,553 --> 00:00:22,801
+Single-threaded event loop, zero locking.
+
+6
+00:00:22,801 --> 00:00:27,321
+Caching ho ya rate limiting, fast backend ka secret weapon!
+

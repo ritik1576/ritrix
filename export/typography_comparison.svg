@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&amp;family=JetBrains+Mono:wght@400;700&amp;family=Kalam:wght@400;700&amp;display=swap');
+      
+      .bg { fill: #F4F1E8; }
+      .ink { fill: #171717; }
+      .secondary { fill: #787872; }
+      .accent { fill: #D64B32; }
+      .card-bg { fill: #FDFBF6; stroke: #171717; stroke-width: 2.5; rx: 18; }
+      .card-rec { fill: #FEFAF1; stroke: #D64B32; stroke-width: 3.0; rx: 18; }
+      .dashed-box { fill: #FFFDF0; stroke: #D64B32; stroke-width: 2.4; stroke-dasharray: 8 5; rx: 14; }
+      
+      .font-kalam-bold { font-family: 'Kalam', cursive; font-weight: 700; }
+      .font-kalam-reg { font-family: 'Kalam', cursive; font-weight: 400; }
+      .font-excalifont { font-family: 'Excalifont', 'Virgil', 'Caveat', cursive; font-weight: 400; }
+      .font-virgil { font-family: 'Virgil', 'Caveat', cursive; font-weight: 400; }
+      .font-caveat-bold { font-family: 'Caveat', cursive; font-weight: 700; }
+      .font-caveat-med { font-family: 'Caveat', cursive; font-weight: 500; }
+      .font-mono { font-family: 'JetBrains Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect class="bg" width="1080" height="1920" />
+
+  <!-- Top Header -->
+  <g transform="translate(70, 75)">
+    <rect x="0" y="0" width="280" height="38" rx="19" fill="#FCE79B" stroke="#171717" stroke-width="2.2" />
+    <text x="140" y="26" text-anchor="middle" class="font-kalam-bold ink" font-size="20">DESIGN SYSTEM / TYPOGRAPHY</text>
+    <text x="0" y="85" class="font-kalam-bold ink" font-size="52">Headline Typeface Comparison</text>
+    <text x="0" y="125" class="font-excalifont secondary" font-size="23">Testing 4 candidate handwritten fonts against why_redis_feels_so_fast.png reference</text>
+    <line x1="0" y1="150" x2="940" y2="150" stroke="#171717" stroke-width="2" />
+  </g>
+
+  <!-- 1. Kalam Bold (700) -->
+  <g transform="translate(70, 245)">
+    <rect class="card-rec" width="940" height="225" />
+    <rect x="25" y="18" width="220" height="34" rx="17" fill="#BDEBB0" stroke="#171717" stroke-width="2" />
+    <text x="135" y="42" text-anchor="middle" class="font-kalam-bold ink" font-size="19">1. Kalam Bold (700)</text>
+    <text x="915" y="42" text-anchor="end" class="font-mono accent" font-size="16">★ RECOMMENDED FOR HEADINGS</text>
+    
+    <text x="28" y="112" class="font-kalam-bold ink" font-size="54">Why Redis Feels So Fast</text>
+    <path d="M 285 130 Q 460 135 635 128" stroke="#D64B32" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <text x="28" y="165" class="font-kalam-reg secondary" font-size="28">A whiteboard view of cache vs database access</text>
+    <text x="28" y="200" class="font-caveat-med accent" font-size="23">✎ Thick organic marker strokes, rounded loops, friendly authority. Closest visual match to reference image.</text>
+  </g>
+
+  <!-- 2. Excalifont Regular -->
+  <g transform="translate(70, 492)">
+    <rect class="card-bg" width="940" height="225" />
+    <rect x="25" y="18" width="220" height="34" rx="17" fill="#A9D7F5" stroke="#171717" stroke-width="2" />
+    <text x="135" y="42" text-anchor="middle" class="font-kalam-bold ink" font-size="19">2. Excalifont (Regular)</text>
+    <text x="915" y="42" text-anchor="end" class="font-mono secondary" font-size="16">RECOMMENDED FOR DIAGRAM &amp; BODY</text>
+    
+    <text x="28" y="112" class="font-excalifont ink" font-size="54">Why Redis Feels So Fast</text>
+    <path d="M 285 130 Q 460 135 635 128" stroke="#D64B32" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <text x="28" y="165" class="font-excalifont secondary" font-size="28">A whiteboard view of cache vs database access</text>
+    <text x="28" y="200" class="font-caveat-med secondary" font-size="23">✎ Clean architectural sketch lettering, balanced x-height, high mobile readability inside diagram shapes.</text>
+  </g>
+
+  <!-- 3. Virgil Classic -->
+  <g transform="translate(70, 739)">
+    <rect class="card-bg" width="940" height="225" />
+    <rect x="25" y="18" width="220" height="34" rx="17" fill="#FCE79B" stroke="#171717" stroke-width="2" />
+    <text x="135" y="42" text-anchor="middle" class="font-kalam-bold ink" font-size="19">3. Virgil (Classic)</text>
+    <text x="915" y="42" text-anchor="end" class="font-mono secondary" font-size="16">LEGACY EXCALIDRAW FONT</text>
+    
+    <text x="28" y="112" class="font-virgil ink" font-size="54">Why Redis Feels So Fast</text>
+    <path d="M 285 130 Q 460 135 635 128" stroke="#D64B32" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <text x="28" y="165" class="font-virgil secondary" font-size="28">A whiteboard view of cache vs database access</text>
+    <text x="28" y="200" class="font-caveat-med secondary" font-size="23">✎ Angular marker rhythm, thinner geometric strokes, slightly more informal but lighter visual weight.</text>
+  </g>
+
+  <!-- 4. Caveat Bold (700) -->
+  <g transform="translate(70, 986)">
+    <rect class="card-bg" width="940" height="225" />
+    <rect x="25" y="18" width="220" height="34" rx="17" fill="#F7C1C7" stroke="#171717" stroke-width="2" />
+    <text x="135" y="42" text-anchor="middle" class="font-kalam-bold ink" font-size="19">4. Caveat Bold (700)</text>
+    <text x="915" y="42" text-anchor="end" class="font-mono secondary" font-size="16">RECOMMENDED FOR ANNOTATIONS</text>
+    
+    <text x="28" y="112" class="font-caveat-bold ink" font-size="54">Why Redis Feels So Fast</text>
+    <path d="M 285 130 Q 460 135 635 128" stroke="#D64B32" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <text x="28" y="165" class="font-caveat-med secondary" font-size="28">A whiteboard view of cache vs database access</text>
+    <text x="28" y="200" class="font-caveat-med secondary" font-size="23">✎ Fast, cursive handwriting feel. Dynamic slant and tall ascenders; expressive for pointers &amp; side notes.</text>
+  </g>
+
+  <!-- Bottom Showcase: Proposed Typography System in Action -->
+  <g transform="translate(70, 1245)">
+    <rect class="card-bg" width="940" height="520" stroke-width="2.8" rx="20" />
+    <rect x="25" y="20" width="320" height="36" rx="18" fill="#FCE79B" stroke="#171717" stroke-width="2" />
+    <text x="185" y="44" text-anchor="middle" class="font-kalam-bold ink" font-size="20">PROPOSED TYPOGRAPHY SYSTEM</text>
+    <text x="28" y="85" class="font-excalifont secondary" font-size="21">How the complete font stack harmonizes together:</text>
+
+    <!-- Main Heading -->
+    <text x="28" y="122" class="font-mono secondary" font-size="14">MAIN HEADING (Kalam Bold, 46px):</text>
+    <text x="28" y="165" class="font-kalam-bold ink" font-size="44">Why Redis Feels So Fast</text>
+
+    <!-- Diagram Nodes & Annotation -->
+    <text x="28" y="215" class="font-mono secondary" font-size="14">DIAGRAM NODES (Excalifont) + ANNOTATIONS (Caveat Medium, 500):</text>
+    <g transform="translate(28, 230)">
+      <rect x="0" y="0" width="220" height="54" rx="14" fill="#BDEBB0" stroke="#171717" stroke-width="2.4" />
+      <text x="110" y="36" text-anchor="middle" class="font-excalifont ink" font-size="24">Redis Cache</text>
+
+      <rect x="240" y="0" width="220" height="54" rx="14" fill="#F7C1C7" stroke="#171717" stroke-width="2.4" />
+      <text x="350" y="36" text-anchor="middle" class="font-excalifont ink" font-size="24">PostgreSQL</text>
+
+      <text x="480" y="36" class="font-caveat-med accent" font-size="26">in-memory (RAM) ~ sub-ms ➔</text>
+    </g>
+
+    <!-- Code Snippet -->
+    <text x="28" y="325" class="font-mono secondary" font-size="14">CODE &amp; SYNTAX (JetBrains Mono Regular):</text>
+    <rect x="28" y="340" width="884" height="52" rx="10" fill="#EFECE3" stroke="#171717" stroke-width="2" />
+    <text x="46" y="373" class="font-mono ink" font-size="19">const user = await redis.get(`user:${id}`); // O(1) lookup</text>
+
+    <!-- Takeaway Callout -->
+    <text x="28" y="425" class="font-mono secondary" font-size="14">TAKEAWAY CALLOUT (Kalam Bold, 700 + Caveat Medium):</text>
+    <rect class="dashed-box" x="28" y="440" width="884" height="76" />
+    <text x="46" y="472" class="font-kalam-bold accent" font-size="26">💡 Right tool, right workload.</text>
+    <text x="46" y="500" class="font-excalifont ink" font-size="20">Use Redis for sub-ms caching &amp; sessions; use Postgres for durable truth.</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="540" y="1875" text-anchor="middle" class="font-caveat-med secondary" font-size="26">Engineering Whiteboard Design System v2.0 • Typography Evaluation</text>
+</svg>

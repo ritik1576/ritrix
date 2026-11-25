@@ -1,0 +1,24 @@
+{
+  "name": "viral-reel-studio",
+  "version": "1.0.0",
+  "description": "Zero-Cost Automated Tech Reel & LinkedIn Video Studio powered by Google Antigravity, HyperFrames, FFmpeg, Whisper & Edge-TTS",
+  "main": "engine/index.js",
+  "scripts": {
+    "engine": "python3 engine/run.py",
+    "voice": "python3 engine/voice/generate_voice.py",
+    "preview": "python3 engine/renderer/generate_storyboard.py"
+  },
+  "keywords": [
+    "viral-reel-studio",
+    "antigravity",
+    "hyperframes",
+    "motion-graphics",
+    "linkedin-video",
+    "reels-automation"
+  ],
+  "author": "Ritik (@ritik1842ba22a)",
+  "license": "MIT",
+  "dependencies": {
+    "roughjs": "^4.6.6"
+  }
+}

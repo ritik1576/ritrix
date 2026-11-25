@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .hand { font-family: 'Caveat', cursive, -apple-system, sans-serif; }
+      .bold { font-weight: 700; }
+      .regular { font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Warm Paper Canvas -->
+  <rect width="1080" height="1350" fill="#F4F1E8"/>
+
+  <!-- Top Badge -->
+  <g transform="translate(100, 35)">
+    <rect x="0" y="0" width="280" height="46" rx="23" fill="#FCE79B" fill-opacity="0.7" stroke="#171717" stroke-width="3" stroke-linecap="round"/>
+    <text x="140" y="32" class="hand bold" font-size="26" fill="#171717" text-anchor="middle">SYSTEM DESIGN / 02</text>
+    <!-- Radiant ticks -->
+    <path d="M 295,15 L 305,5 M 310,25 L 325,20 M 315,38 L 328,45" stroke="#D64B32" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Headline -->
+  <text x="80" y="160" class="hand bold" font-size="76" fill="#171717">Why Redis Feels So Fast</text>
+  <!-- Red marker underline -->
+  <path d="M 490,178 Q 680,174 880,176" stroke="#D64B32" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <!-- Subtitle -->
+  <text x="80" y="215" class="hand regular" font-size="34" fill="#787872">A whiteboard view of cache vs database access</text>
+
+  <!-- ================= LEFT FLOW (Redis) ================= -->
+  <!-- Client -->
+  <g transform="translate(150, 265)">
+    <rect width="260" height="56" rx="20" fill="#A9D7F5" stroke="#171717" stroke-width="3"/>
+    <text x="130" y="39" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">Client</text>
+  </g>
+  <!-- Arrow -->
+  <path d="M 280,321 L 280,367 M 268,354 L 280,367 L 292,354" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Redis Cache -->
+  <g transform="translate(150, 367)">
+    <rect width="260" height="66" rx="20" fill="#BDEBB0" stroke="#171717" stroke-width="3.5"/>
+    <text x="130" y="45" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">Redis Cache</text>
+    <!-- Accent ticks -->
+    <path d="M -15,25 L -30,15 M -15,35 L -32,35 M -15,45 L -28,55" stroke="#D64B32" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Annotation: in-memory (RAM) -->
+  <text x="485" y="380" class="hand bold" font-size="26" fill="#787872" text-anchor="middle">in-memory</text>
+  <text x="485" y="406" class="hand bold" font-size="26" fill="#787872" text-anchor="middle">(RAM)</text>
+  <path d="M 480,418 Q 455,445 418,420" stroke="#787872" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 425,413 L 418,420 L 426,428" stroke="#787872" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Pill: ~ sub-ms -->
+  <g transform="translate(420, 442)">
+    <rect width="130" height="42" rx="21" fill="#FCE79B" stroke="#171717" stroke-width="2.5"/>
+    <text x="65" y="28" class="hand bold" font-size="26" fill="#D64B32" text-anchor="middle">~ sub-ms</text>
+    <path d="M 20,36 L 110,36" stroke="#D64B32" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M 280,433 L 280,535 M 268,522 L 280,535 L 292,522" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Response -->
+  <g transform="translate(150, 535)">
+    <rect width="260" height="56" rx="20" fill="#D7C4F5" stroke="#171717" stroke-width="3"/>
+    <text x="130" y="39" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">Response</text>
+  </g>
+
+  <!-- ================= RIGHT FLOW (Postgres) ================= -->
+  <!-- Client -->
+  <g transform="translate(610, 265)">
+    <rect width="260" height="56" rx="20" fill="#A9D7F5" stroke="#171717" stroke-width="3"/>
+    <text x="130" y="39" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">Client</text>
+  </g>
+  <!-- Arrow -->
+  <path d="M 740,321 L 740,349 M 728,336 L 740,349 L 752,336" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- App Server -->
+  <g transform="translate(610, 349)">
+    <rect width="260" height="56" rx="20" fill="#FCE79B" stroke="#171717" stroke-width="3"/>
+    <text x="130" y="39" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">App Server</text>
+  </g>
+  <!-- Arrow -->
+  <path d="M 740,405 L 740,433 M 728,420 L 740,433 L 752,420" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- PostgreSQL -->
+  <g transform="translate(598, 433)">
+    <rect width="284" height="64" rx="20" fill="#F7C1C7" stroke="#171717" stroke-width="3.5"/>
+    <text x="142" y="44" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">PostgreSQL</text>
+  </g>
+
+  <!-- Annotation: disk + indexes -->
+  <text x="965" y="425" class="hand bold" font-size="24" fill="#787872" text-anchor="middle">disk +</text>
+  <text x="965" y="448" class="hand bold" font-size="24" fill="#787872" text-anchor="middle">indexes</text>
+  <text x="965" y="470" class="hand bold" font-size="21" fill="#787872" text-anchor="middle">(e.g. B-Tree)</text>
+  <path d="M 920,448 Q 900,455 888,460" stroke="#787872" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 897,452 L 888,460 L 898,468" stroke="#787872" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Pill: usually slower than cache -->
+  <g transform="translate(885, 510)">
+    <rect width="160" height="54" rx="27" fill="#FCE79B" stroke="#171717" stroke-width="2.5"/>
+    <text x="80" y="24" class="hand bold" font-size="22" fill="#171717" text-anchor="middle">usually slower</text>
+    <text x="80" y="46" class="hand bold" font-size="22" fill="#171717" text-anchor="middle">than cache</text>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M 740,497 L 740,535 M 728,522 L 740,535 L 752,522" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Response -->
+  <g transform="translate(610, 535)">
+    <rect width="260" height="56" rx="20" fill="#D7C4F5" stroke="#171717" stroke-width="3"/>
+    <text x="130" y="39" class="hand bold" font-size="36" fill="#171717" text-anchor="middle">Response</text>
+  </g>
+
+  <!-- ================= DASHED NOTES ================= -->
+  <!-- Left Note -->
+  <g transform="translate(85, 635)">
+    <rect width="390" height="108" rx="18" fill="none" stroke="#171717" stroke-width="2.5" stroke-dasharray="10 8"/>
+    <text x="195" y="36" class="hand bold" font-size="28" fill="#171717" text-anchor="middle">Use Redis for</text>
+    <text x="195" y="66" class="hand bold" font-size="28" fill="#171717" text-anchor="middle">sessions, caching,</text>
+    <text x="195" y="96" class="hand bold" font-size="28" fill="#171717" text-anchor="middle">and rate limits.</text>
+    <!-- Accent ticks -->
+    <path d="M -12,20 L -25,12 M -12,30 L -28,30 M -12,40 L -25,48" stroke="#D64B32" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Note -->
+  <g transform="translate(545, 635)">
+    <rect width="390" height="108" rx="18" fill="none" stroke="#171717" stroke-width="2.5" stroke-dasharray="10 8"/>
+    <text x="195" y="36" class="hand bold" font-size="28" fill="#171717" text-anchor="middle">Use Postgres for</text>
+    <text x="195" y="66" class="hand bold" font-size="28" fill="#171717" text-anchor="middle">durable relational</text>
+    <text x="195" y="96" class="hand bold" font-size="28" fill="#171717" text-anchor="middle">data.</text>
+    <!-- Accent ticks -->
+    <path d="M 402,20 L 415,12 M 402,30 L 418,30 M 402,40 L 415,48" stroke="#D64B32" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- ================= COMPARISON TABLE ================= -->
+  <g transform="translate(70, 785)">
+    <rect width="940" height="300" rx="30" fill="none" stroke="#171717" stroke-width="3.5"/>
+    <!-- Divider -->
+    <path d="M 470,20 L 470,280" stroke="#171717" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Redis Column -->
+    <g transform="translate(145, 25)">
+      <rect width="180" height="46" rx="23" fill="#BDEBB0" stroke="#171717" stroke-width="3"/>
+      <text x="90" y="32" class="hand bold" font-size="32" fill="#171717" text-anchor="middle">Redis</text>
+    </g>
+    <text x="60" y="115" class="hand bold" font-size="30" fill="#171717">•  RAM (in-memory)</text>
+    <text x="60" y="165" class="hand bold" font-size="30" fill="#171717">•  fast lookup</text>
+    <text x="60" y="215" class="hand bold" font-size="30" fill="#171717">•  great for cache</text>
+
+    <!-- PostgreSQL Column -->
+    <g transform="translate(605, 25)">
+      <rect width="210" height="46" rx="23" fill="#F7C1C7" stroke="#171717" stroke-width="3"/>
+      <text x="105" y="32" class="hand bold" font-size="32" fill="#171717" text-anchor="middle">PostgreSQL</text>
+    </g>
+    <text x="525" y="115" class="hand bold" font-size="30" fill="#171717">•  durable storage</text>
+    <text x="525" y="165" class="hand bold" font-size="30" fill="#171717">•  rich queries (joins, filters, etc.)</text>
+    <text x="525" y="215" class="hand bold" font-size="30" fill="#171717">•  source of truth</text>
+  </g>
+
+  <!-- ================= TAKEAWAY ================= -->
+  <g transform="translate(540, 1145)">
+    <text x="0" y="0" class="hand bold" font-size="52" fill="#D64B32" text-anchor="middle">Right tool, right workload.</text>
+    <!-- Radiant ticks -->
+    <path d="M -300, -10 L -318, -22 M -285, -20 L -295, -36 M -270, -22 L -260, -38" stroke="#D64B32" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 300, -10 L 318, -22 M 285, -20 L 295, -36 M 270, -22 L 260, -38" stroke="#D64B32" stroke-width="3" stroke-linecap="round"/>
+    <!-- Underline -->
+    <path d="M -245, 14 Q 0, 18 245, 14" stroke="#D64B32" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- ================= FOOTER / HANDLE ================= -->
+  <g transform="translate(540, 1245)">
+    <path d="M -180, 0 L -130, 0" stroke="#787872" stroke-width="2" stroke-linecap="round"/>
+    <text x="0" y="8" class="hand regular" font-size="34" fill="#787872" text-anchor="middle">@ritik1842ba22a</text>
+    <path d="M 130, 0 L 180, 0" stroke="#787872" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

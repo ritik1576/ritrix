@@ -1,0 +1,35 @@
+{
+  "name": "viral-reel-studio",
+  "version": "1.0.0",
+  "author": "Ritik (@ritik1842ba22a)",
+  "linkedin_profile": "https://www.linkedin.com/in/ritik1842ba22a/",
+  "dimensions": {
+    "linkedin": { "width": 1080, "height": 1350, "fps": 30 },
+    "instagram_reel": { "width": 1080, "height": 1920, "fps": 30 }
+  },
+  "colors": {
+    "bg": "#090D16",
+    "surface": "#131B2E",
+    "surface2": "#1A243D",
+    "border": "#263452",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8",
+    "red_pill": "#EF4444",
+    "cyan": "#38BDF8",
+    "purple": "#A855F7",
+    "green": "#22C55E",
+    "linkedin_blue": "#0A66C2"
+  },
+  "fonts": {
+    "headline": "HelveticaNeue-Bold",
+    "accent_italic": "Georgia-Italic",
+    "monospace": "Menlo-Bold"
+  },
+  "audio": {
+    "voice_engine": "edge-tts",
+    "default_voice_en": "en-US-ChristopherNeural",
+    "default_voice_hi": "hi-IN-MadhurNeural",
+    "bg_music_volume": 0.20,
+    "voice_volume": 1.00
+  }
+}
