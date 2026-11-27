@@ -1,0 +1,37 @@
+1
+00:00:00,000 --> 00:00:04,200
+A traffic spike can pin every request to one server.
+
+2
+00:00:04,200 --> 00:00:08,500
+A load balancer sits in front of
+a healthy server pool.
+
+3
+00:00:08,500 --> 00:00:12,000
+It directs each request to a healthy server.
+
+4
+00:00:12,000 --> 00:00:16,400
+For this demo, round robin takes turns
+choosing a healthy server.
+
+5
+00:00:16,400 --> 00:00:21,000
+Requests spread out evenly, so no one
+server gets buried.
+
+6
+00:00:21,000 --> 00:00:26,000
+A health check catches a failure and
+removes that server from rotation.
+
+7
+00:00:26,000 --> 00:00:31,500
+Healthy servers keep carrying
+the incoming traffic.
+
+8
+00:00:31,500 --> 00:00:36,000
+One entry point. Shared load.
+Follow Ritik for more.

@@ -1,0 +1,91 @@
+{
+  "title": "How a Load Balancer Works",
+  "format": "vertical educational Reel",
+  "duration_seconds": 36,
+  "frame_rate": 30,
+  "resolution": "1080x1920",
+  "voiceover_ready": true,
+  "voiceover_note": "Narration segments and unboxed subtitle cues are timed for a natural 125–140 words per minute delivery. Subtitles are burned into the MP4 and mirrored in export/how_load_balancer_works_reel.srt.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "scene": "One server gets every hit",
+      "heading": "One server gets every hit",
+      "annotation": "The queue is already growing.",
+      "camera": "Push toward APP-01 while several visible request packets arrive and its queue grows.",
+      "voiceover": "A traffic spike can pin every request to one server.",
+      "subtitle": "A traffic spike can pin every request to one server."
+    },
+    {
+      "start": 4.2,
+      "end": 8.5,
+      "scene": "Meet the load balancer",
+      "heading": "Meet the load balancer",
+      "annotation": "One front door. Four healthy servers.",
+      "camera": "Ease back to reveal the client, load balancer, and full server pool.",
+      "voiceover": "A load balancer sits in front of a healthy server pool.",
+      "subtitle": "A load balancer sits in front of a healthy server pool."
+    },
+    {
+      "start": 8.5,
+      "end": 12.0,
+      "scene": "One entry point",
+      "heading": "One entry point. Four targets.",
+      "annotation": "Every request gets a destination.",
+      "camera": "Hold the full architecture while client requests enter the router and the route fan activates.",
+      "voiceover": "It directs each request to a healthy server.",
+      "subtitle": "It directs each request to a healthy server."
+    },
+    {
+      "start": 12.0,
+      "end": 16.4,
+      "scene": "Round-robin distribution",
+      "heading": "Requests take turns",
+      "annotation": "Round robin: 1 → 2 → 3 → 4",
+      "camera": "Follow active packets in turn across APP-01, APP-02, APP-03, and APP-04.",
+      "voiceover": "For this demo, round robin takes turns choosing a healthy server.",
+      "subtitle": "For this demo, round robin takes turns choosing a healthy server."
+    },
+    {
+      "start": 16.4,
+      "end": 21.0,
+      "scene": "Shared traffic",
+      "heading": "No machine gets buried",
+      "annotation": "Traffic is shared across the pool.",
+      "camera": "Keep the full server pool in frame as request routes pulse and receiving nodes light up.",
+      "voiceover": "Requests spread out evenly, so no one server gets buried.",
+      "subtitle": "Requests spread out evenly, so no one server gets buried."
+    },
+    {
+      "start": 21.0,
+      "end": 26.0,
+      "scene": "Health check and failover",
+      "heading": "Health checks catch failures",
+      "annotation": "APP-03 fails. New requests skip it.",
+      "camera": "Mark APP-03 unhealthy, draw a dashed skipped route, and direct new packets to healthy nodes.",
+      "voiceover": "A health check catches a failure and removes that server from rotation.",
+      "subtitle": "A health check catches a failure and removes that server from rotation."
+    },
+    {
+      "start": 26.0,
+      "end": 31.5,
+      "scene": "Traffic continues",
+      "heading": "Traffic keeps moving",
+      "annotation": "Healthy servers still receive requests.",
+      "camera": "Keep the failed node marked while visible packets keep arriving at healthy servers.",
+      "voiceover": "Healthy servers keep carrying the incoming traffic.",
+      "subtitle": "Healthy servers keep carrying the incoming traffic."
+    },
+    {
+      "start": 31.5,
+      "end": 36.0,
+      "scene": "Takeaway and personal branding",
+      "heading": "The bottleneck is gone",
+      "annotation": "One entry point. Shared load.",
+      "camera": "Resolve the architecture into the takeaway card and hold the creator mark for the closing beat.",
+      "voiceover": "One entry point. Shared load. Follow Ritik for more.",
+      "subtitle": "One entry point. Shared load. Follow Ritik for more."
+    }
+  ]
+}

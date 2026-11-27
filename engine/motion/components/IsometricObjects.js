@@ -69,176 +69,260 @@ function IsoPlatform({
   ]);
 }
 
-/**
- * IsometricServer:
- * 2.5D server box with dynamic utilization bar, processing pulse, and status LED.
- */
+function polygonPath(points) {
+  return `M ${points.map(p => `${p.x} ${p.y}`).join(' L ')} Z`;
+}
+
+function roundedPolygonPath(points, radius = 10) {
+  if (points.length < 3) return polygonPath(points);
+  const entries = points.map((p, i) => {
+    const prev = points[(i - 1 + points.length) % points.length];
+    const next = points[(i + 1) % points.length];
+    const prevLength = Math.hypot(prev.x - p.x, prev.y - p.y) || 1;
+    const nextLength = Math.hypot(next.x - p.x, next.y - p.y) || 1;
+    const r = Math.min(radius, prevLength * 0.22, nextLength * 0.22);
+    return {
+      control: p,
+      entry: { x: p.x + (prev.x - p.x) * r / prevLength, y: p.y + (prev.y - p.y) * r / prevLength },
+      exit: { x: p.x + (next.x - p.x) * r / nextLength, y: p.y + (next.y - p.y) * r / nextLength }
+    };
+  });
+  let d = `M ${entries[0].entry.x} ${entries[0].entry.y}`;
+  for (let i = 0; i < entries.length; i++) {
+    const curr = entries[i];
+    const next = entries[(i + 1) % entries.length];
+    d += ` Q ${curr.control.x} ${curr.control.y} ${curr.exit.x} ${curr.exit.y}`;
+    d += ` L ${next.entry.x} ${next.entry.y}`;
+  }
+  return `${d} Z`;
+}
+
+function isoBox(ox, oy, x, y, w, d, h, baseZ = 0, radius = 12) {
+  const p0 = project(ox, oy, x, y, baseZ + h);
+  const p1 = project(ox, oy, x + w, y, baseZ + h);
+  const p2 = project(ox, oy, x + w, y + d, baseZ + h);
+  const p3 = project(ox, oy, x, y + d, baseZ + h);
+  const b1 = project(ox, oy, x + w, y, baseZ);
+  const b2 = project(ox, oy, x + w, y + d, baseZ);
+  const b3 = project(ox, oy, x, y + d, baseZ);
+  return {
+    p0, p1, p2, p3, b1, b2, b3,
+    sides: roundedPolygonPath([p1, b1, b2, b3, p3, p2], radius),
+    left: polygonPath([p3, p2, b2, b3]),
+    right: polygonPath([p1, p2, b2, b1]),
+    top: roundedPolygonPath([p0, p1, p2, p3], radius)
+  };
+}
+
 function IsometricServer({
   ox = 540,
   oy = 800,
   x = 0,
   y = 0,
-  w = 140,
-  d = 140,
-  h = 180,
-  utilization = 0.25, // 0.0 to 1.0
+  w = 156,
+  d = 132,
+  h = 126,
+  utilization = 0.25,
   label = 'App Server',
   stroke = BrandTokens.ink,
-  strokeWidth = 2.6
+  strokeWidth = 2.2
 }) {
-  const p0 = project(ox, oy, x, y, h);
-  const p1 = project(ox, oy, x + w, y, h);
-  const p2 = project(ox, oy, x + w, y + d, h);
-  const p3 = project(ox, oy, x, y + d, h);
-
-  const b0 = project(ox, oy, x, y, 0);
-  const b1 = project(ox, oy, x + w, y, 0);
-  const b2 = project(ox, oy, x + w, y + d, 0);
-  const b3 = project(ox, oy, x, y + d, 0);
-
-  // Status color based on utilization
+  const g = isoBox(ox, oy, x, y, w, d, h, 0, 13);
   let statusColor = BrandTokens.pastelGreen;
   if (utilization > 0.85) statusColor = BrandTokens.accent;
   else if (utilization > 0.6) statusColor = BrandTokens.pastelYellow;
+  const topCx = (g.p0.x + g.p1.x + g.p2.x + g.p3.x) / 4;
+  const topCy = (g.p0.y + g.p1.y + g.p2.y + g.p3.y) / 4;
+  const led = project(ox, oy, x + w * 0.78, y + d, h * 0.22);
+
+  const shelves = [-10, 10].map((offset, i) => React.createElement('g', { key: `server-icon-row-${i}` }, [
+    React.createElement('rect', {
+      key: 'tray', x: topCx - 16, y: topCy + offset - 5, width: 32, height: 10, rx: 3,
+      fill: BrandTokens.paper, stroke, strokeWidth: 1.5
+    }),
+    React.createElement('line', {
+      key: 'slot', x1: topCx - 7, y1: topCy + offset, x2: topCx + 7, y2: topCy + offset,
+      stroke, strokeWidth: 1.25, strokeLinecap: 'round'
+    }),
+    React.createElement('circle', {
+      key: 'led', cx: topCx + 11, cy: topCy + offset, r: 1.6, fill: statusColor
+    })
+  ]));
 
   return React.createElement('g', { key: `server-${x}-${y}` }, [
-    // Right face
-    React.createElement('polygon', {
-      key: 'r-face',
-      points: `${p1.x},${p1.y} ${p2.x},${p2.y} ${b2.x},${b2.y} ${b1.x},${b1.y}`,
-      fill: BrandTokens.isometric.purpleSide1,
-      stroke,
-      strokeWidth
+    React.createElement('path', { key: 'side-hull', d: g.sides, fill: BrandTokens.isometric.purpleSide1 }),
+    React.createElement('path', { key: 'left-face', d: g.left, fill: BrandTokens.isometric.purpleSide1 }),
+    React.createElement('path', { key: 'right-face', d: g.right, fill: BrandTokens.isometric.purpleSide2 }),
+    React.createElement('path', {
+      key: 'side-outline', d: g.sides, fill: 'none', stroke, strokeWidth,
+      strokeLinejoin: 'round', strokeLinecap: 'round'
     }),
-    // Left face (Front-facing)
-    React.createElement('polygon', {
-      key: 'l-face',
-      points: `${p3.x},${p3.y} ${p2.x},${p2.y} ${b2.x},${b2.y} ${b3.x},${b3.y}`,
-      fill: BrandTokens.isometric.purpleSide2,
-      stroke,
-      strokeWidth
+    React.createElement('line', {
+      key: 'front-corner', x1: g.p2.x, y1: g.p2.y, x2: g.b2.x, y2: g.b2.y,
+      stroke, strokeWidth: strokeWidth * 0.78, strokeLinecap: 'round', opacity: 0.8
     }),
-    // Top face
-    React.createElement('polygon', {
-      key: 'top-face',
-      points: `${p0.x},${p0.y} ${p1.x},${p1.y} ${p2.x},${p2.y} ${p3.x},${p3.y}`,
-      fill: BrandTokens.pastelPurple,
-      stroke,
-      strokeWidth
+    React.createElement('path', {
+      key: 'top-face', d: g.top, fill: BrandTokens.pastelPurple,
+      stroke, strokeWidth, strokeLinejoin: 'round'
     }),
-    // Server Rack Slots on front-left face
-    [0.25, 0.5, 0.75].map((level, i) => {
-      const zSlot = h * level;
-      const s1 = project(ox, oy, x + 15, y + d, zSlot);
-      const s2 = project(ox, oy, x + w - 15, y + d, zSlot);
-      return React.createElement('line', {
-        key: `slot-${i}`,
-        x1: s1.x,
-        y1: s1.y,
-        x2: s2.x,
-        y2: s2.y,
-        stroke,
-        strokeWidth: 1.8
-      });
+    React.createElement('g', { key: 'server-glyph', strokeLinejoin: 'round' }, shelves),
+    React.createElement('circle', {
+      key: 'status-led', cx: led.x, cy: led.y, r: 4.3, fill: statusColor,
+      stroke, strokeWidth: 1.25
     }),
-    // Active LED indicator on front
-    (() => {
-      const ledP = project(ox, oy, x + 24, y + d, h - 22);
-      return React.createElement('circle', {
-        key: 'led',
-        cx: ledP.x,
-        cy: ledP.y,
-        r: 5,
-        fill: statusColor,
-        stroke,
-        strokeWidth: 1.5
-      });
-    })(),
-    // Label above server
     React.createElement('text', {
-      key: 'srv-lbl',
-      x: p0.x + (p2.x - p0.x) / 2,
-      y: p0.y - 18,
-      textAnchor: 'middle',
-      fontSize: 22,
-      fontFamily: BrandTokens.fonts.main,
-      fill: BrandTokens.ink
+      key: 'srv-lbl', x: (g.p0.x + g.p2.x) / 2, y: g.p0.y - 18,
+      textAnchor: 'middle', fontSize: 22, fontFamily: BrandTokens.fonts.main, fill: BrandTokens.ink
     }, label)
   ]);
 }
 
-/**
- * IsometricDatabase:
- * 2.5D cylinder database with stratified storage disks.
- */
 function IsometricDatabase({
   ox = 540,
   oy = 800,
   x = 0,
   y = 0,
   radius = 65,
-  h = 170,
+  h = 150,
   label = 'Database',
   stroke = BrandTokens.ink,
-  strokeWidth = 2.6
+  strokeWidth = 2.2
 }) {
   const pTop = project(ox, oy, x, y, h);
   const pBottom = project(ox, oy, x, y, 0);
-
   const rx = radius * cosIso;
   const ry = radius * sinIso;
+  const glyphY = pTop.y + h * 0.54;
+  const bodyPath = `M ${pBottom.x - rx} ${pBottom.y} L ${pTop.x - rx} ${pTop.y} A ${rx} ${ry} 0 0 0 ${pTop.x + rx} ${pTop.y} L ${pBottom.x + rx} ${pBottom.y} A ${rx} ${ry} 0 0 1 ${pBottom.x - rx} ${pBottom.y} Z`;
 
   return React.createElement('g', { key: `db-${x}-${y}` }, [
-    // Bottom ellipse
     React.createElement('ellipse', {
-      key: 'db-bot',
-      cx: pBottom.x,
-      cy: pBottom.y,
-      rx,
-      ry,
-      fill: BrandTokens.isometric.pinkSide2,
-      stroke,
-      strokeWidth
+      key: 'db-base-fill', cx: pBottom.x, cy: pBottom.y, rx, ry,
+      fill: BrandTokens.isometric.pinkSide2
     }),
-    // Cylinder body side rectangle
     React.createElement('path', {
-      key: 'db-body',
-      d: `M ${pBottom.x - rx} ${pBottom.y} L ${pTop.x - rx} ${pTop.y} A ${rx} ${ry} 0 0 0 ${pTop.x + rx} ${pTop.y} L ${pBottom.x + rx} ${pBottom.y} A ${rx} ${ry} 0 0 1 ${pBottom.x - rx} ${pBottom.y}`,
-      fill: BrandTokens.isometric.pinkSide1,
-      stroke,
-      strokeWidth
+      key: 'db-body', d: bodyPath, fill: BrandTokens.isometric.pinkSide1,
+      stroke, strokeWidth, strokeLinejoin: 'round'
     }),
-    // Stratified ring lines
-    [0.33, 0.66].map((pct, idx) => {
-      const ringY = pBottom.y - h * pct;
-      return React.createElement('path', {
-        key: `ring-${idx}`,
-        d: `M ${pBottom.x - rx} ${ringY} A ${rx} ${ry} 0 0 0 ${pBottom.x + rx} ${ringY}`,
-        fill: 'none',
-        stroke,
-        strokeWidth: 2.0
-      });
+    React.createElement('path', {
+      key: 'db-soft-highlight',
+      d: `M ${pBottom.x - rx * 0.67} ${pBottom.y - 8} L ${pTop.x - rx * 0.67} ${pTop.y + 5}`,
+      fill: 'none', stroke: BrandTokens.paper, strokeWidth: 2, opacity: 0.55, strokeLinecap: 'round'
     }),
-    // Top ellipse
+    React.createElement('g', {
+      key: 'database-glyph', fill: 'none', stroke, strokeWidth: 1.8, strokeLinecap: 'round'
+    }, [
+      React.createElement('ellipse', { key: 'top', cx: pTop.x, cy: glyphY - 7, rx: 15, ry: 4.5 }),
+      React.createElement('line', { key: 'left', x1: pTop.x - 15, y1: glyphY - 7, x2: pTop.x - 15, y2: glyphY + 9 }),
+      React.createElement('line', { key: 'right', x1: pTop.x + 15, y1: glyphY - 7, x2: pTop.x + 15, y2: glyphY + 9 }),
+      React.createElement('path', { key: 'mid', d: `M ${pTop.x - 15} ${glyphY} C ${pTop.x - 8} ${glyphY + 6}, ${pTop.x + 8} ${glyphY + 6}, ${pTop.x + 15} ${glyphY}` }),
+      React.createElement('path', { key: 'bottom', d: `M ${pTop.x - 15} ${glyphY + 9} C ${pTop.x - 8} ${glyphY + 15}, ${pTop.x + 8} ${glyphY + 15}, ${pTop.x + 15} ${glyphY + 9}` })
+    ]),
     React.createElement('ellipse', {
-      key: 'db-top',
-      cx: pTop.x,
-      cy: pTop.y,
-      rx,
-      ry,
-      fill: BrandTokens.pastelPink,
-      stroke,
-      strokeWidth
+      key: 'db-top', cx: pTop.x, cy: pTop.y, rx, ry,
+      fill: BrandTokens.pastelPink, stroke, strokeWidth
     }),
-    // Label above DB
     React.createElement('text', {
-      key: 'db-lbl',
-      x: pTop.x,
-      y: pTop.y - ry - 14,
-      textAnchor: 'middle',
-      fontSize: 22,
-      fontFamily: BrandTokens.fonts.main,
-      fill: BrandTokens.ink
+      key: 'db-lbl', x: pTop.x, y: pTop.y - ry - 14, textAnchor: 'middle',
+      fontSize: 22, fontFamily: BrandTokens.fonts.main, fill: BrandTokens.ink
+    }, label)
+  ]);
+}
+
+function IsometricClient({
+  ox = 540,
+  oy = 800,
+  x = 0,
+  y = 0,
+  platformWidth = 250,
+  platformDepth = 180,
+  platformHeight = 22,
+  scale = 1,
+  label = 'Client',
+  stroke = BrandTokens.ink,
+  strokeWidth = 2.2
+}) {
+  const platform = isoBox(ox, oy, x, y, platformWidth, platformDepth, platformHeight, 0, 18);
+  const lx = x + platformWidth * 0.19;
+  const ly = y + platformDepth * 0.10;
+  const lw = 126 * scale;
+  const ld = 88 * scale;
+  const baseZ = platformHeight + 2;
+  const baseH = 7 * scale;
+  const keyboard = isoBox(ox, oy, lx, ly, lw, ld, baseH, baseZ, 5);
+  const screenY = ly + ld * 0.86;
+  const screenBaseZ = baseZ + baseH;
+  const screenTopZ = screenBaseZ + 78 * scale;
+  const screen = [
+    project(ox, oy, lx, screenY, screenBaseZ),
+    project(ox, oy, lx + lw, screenY, screenBaseZ),
+    project(ox, oy, lx + lw, screenY, screenTopZ),
+    project(ox, oy, lx, screenY, screenTopZ)
+  ];
+  const screenInner = [
+    project(ox, oy, lx + 7 * scale, screenY - 1, screenBaseZ + 7 * scale),
+    project(ox, oy, lx + lw - 7 * scale, screenY - 1, screenBaseZ + 7 * scale),
+    project(ox, oy, lx + lw - 7 * scale, screenY - 1, screenTopZ - 7 * scale),
+    project(ox, oy, lx + 7 * scale, screenY - 1, screenTopZ - 7 * scale)
+  ];
+  const projectScreenRect = (u1, u2, v1, v2) => [
+    project(ox, oy, lx + lw * u1, screenY - 2, screenBaseZ + (screenTopZ - screenBaseZ) * v1),
+    project(ox, oy, lx + lw * u2, screenY - 2, screenBaseZ + (screenTopZ - screenBaseZ) * v1),
+    project(ox, oy, lx + lw * u2, screenY - 2, screenBaseZ + (screenTopZ - screenBaseZ) * v2),
+    project(ox, oy, lx + lw * u1, screenY - 2, screenBaseZ + (screenTopZ - screenBaseZ) * v2)
+  ];
+  const keyMarks = [];
+  for (let row = 0; row < 3; row++) {
+    for (let col = 0; col < 6; col++) {
+      const kx = lx + lw * (0.12 + col * 0.12);
+      const ky = ly + ld * (0.19 + row * 0.12);
+      const pts = [
+        project(ox, oy, kx, ky, baseZ + baseH + 0.5),
+        project(ox, oy, kx + 8 * scale, ky, baseZ + baseH + 0.5),
+        project(ox, oy, kx + 8 * scale, ky + 5 * scale, baseZ + baseH + 0.5),
+        project(ox, oy, kx, ky + 5 * scale, baseZ + baseH + 0.5)
+      ];
+      keyMarks.push(React.createElement('path', {
+        key: `key-${row}-${col}`, d: polygonPath(pts), fill: 'none',
+        stroke: BrandTokens.secondary, strokeWidth: 0.7, opacity: 0.58
+      }));
+    }
+  }
+  const labelY = project(ox, oy, x + platformWidth / 2, y + platformDepth, 0).y + 34;
+
+  return React.createElement('g', { key: `client-${x}-${y}` }, [
+    React.createElement('path', { key: 'platform-hull', d: platform.sides, fill: BrandTokens.isometric.platformSide }),
+    React.createElement('path', { key: 'platform-left', d: platform.left, fill: BrandTokens.isometric.platformSide }),
+    React.createElement('path', { key: 'platform-right', d: platform.right, fill: '#CEC9BD' }),
+    React.createElement('path', { key: 'platform-outline', d: platform.sides, fill: 'none', stroke, strokeWidth, strokeLinejoin: 'round' }),
+    React.createElement('path', { key: 'platform-top', d: platform.top, fill: BrandTokens.isometric.platformTop, stroke, strokeWidth, strokeLinejoin: 'round' }),
+    React.createElement('path', { key: 'screen-shell', d: roundedPolygonPath(screen, 5 * scale), fill: BrandTokens.pastelBlue, stroke, strokeWidth: 2 * scale, strokeLinejoin: 'round' }),
+    React.createElement('path', { key: 'screen-inner', d: polygonPath(screenInner), fill: BrandTokens.paper, stroke: BrandTokens.secondary, strokeWidth: 0.8, opacity: 0.92 }),
+    React.createElement('path', { key: 'browser-bar', d: polygonPath(projectScreenRect(0.08, 0.92, 0.84, 0.96)), fill: BrandTokens.isometric.platformTop }),
+    ...[0.12, 0.17, 0.22].map((u, i) => {
+      const p = project(ox, oy, lx + lw * u, screenY - 2, screenBaseZ + (screenTopZ - screenBaseZ) * 0.90);
+      return React.createElement('circle', { key: `browser-dot-${i}`, cx: p.x, cy: p.y, r: 1.5 * scale, fill: [BrandTokens.accent, BrandTokens.pastelYellow, BrandTokens.pastelGreen][i] });
+    }),
+    React.createElement('path', { key: 'screen-hero', d: polygonPath(projectScreenRect(0.12, 0.88, 0.37, 0.75)), fill: BrandTokens.pastelPurple }),
+    React.createElement('path', { key: 'screen-line-1', d: polygonPath(projectScreenRect(0.12, 0.69, 0.26, 0.30)), fill: BrandTokens.isometric.platformSide }),
+    React.createElement('path', { key: 'screen-line-2', d: polygonPath(projectScreenRect(0.12, 0.52, 0.16, 0.20)), fill: BrandTokens.isometric.platformSide }),
+    React.createElement('path', { key: 'keyboard-hull', d: keyboard.sides, fill: BrandTokens.isometric.platformSide }),
+    React.createElement('path', { key: 'keyboard-left', d: keyboard.left, fill: BrandTokens.isometric.platformSide }),
+    React.createElement('path', { key: 'keyboard-right', d: keyboard.right, fill: '#D8D3C6' }),
+    React.createElement('path', { key: 'keyboard-outline', d: keyboard.sides, fill: 'none', stroke, strokeWidth: 1.9, strokeLinejoin: 'round' }),
+    React.createElement('path', { key: 'keyboard-top', d: keyboard.top, fill: BrandTokens.paper, stroke, strokeWidth: 1.9, strokeLinejoin: 'round' }),
+    ...keyMarks,
+    React.createElement('path', {
+      key: 'trackpad', d: roundedPolygonPath([
+        project(ox, oy, lx + lw * 0.37, ly + ld * 0.68, baseZ + baseH + 0.8),
+        project(ox, oy, lx + lw * 0.64, ly + ld * 0.68, baseZ + baseH + 0.8),
+        project(ox, oy, lx + lw * 0.64, ly + ld * 0.83, baseZ + baseH + 0.8),
+        project(ox, oy, lx + lw * 0.37, ly + ld * 0.83, baseZ + baseH + 0.8)
+      ], 2), fill: 'none', stroke: BrandTokens.secondary, strokeWidth: 0.9
+    }),
+    React.createElement('text', {
+      key: 'client-label', x: project(ox, oy, x + platformWidth / 2, y + platformDepth / 2, 0).x,
+      y: labelY, textAnchor: 'middle', fontSize: 22, fontFamily: BrandTokens.fonts.main, fill: BrandTokens.ink
     }, label)
   ]);
 }
@@ -247,5 +331,6 @@ module.exports = {
   projectIso: project,
   IsoPlatform,
   IsometricServer,
-  IsometricDatabase
+  IsometricDatabase,
+  IsometricClient
 };

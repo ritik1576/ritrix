@@ -9,7 +9,7 @@ const { HandwrittenReveal, AnimatedUnderline } = require('./components/Handwritt
 const { OrganicShapeDraw } = require('./components/OrganicShapeDraw');
 const { AnimatedConnector } = require('./components/AnimatedConnector');
 const { MarkerHighlightWipe } = require('./components/MarkerHighlightWipe');
-const { projectIso, IsoPlatform, IsometricServer, IsometricDatabase } = require('./components/IsometricObjects');
+const { projectIso, IsoPlatform, IsometricServer, IsometricDatabase, IsometricClient } = require('./components/IsometricObjects');
 const { DynamicMetricPill, DynamicGraph } = require('./components/LiveMetricGraph');
 
 module.exports = {
@@ -24,6 +24,7 @@ module.exports = {
   IsoPlatform,
   IsometricServer,
   IsometricDatabase,
+  IsometricClient,
   DynamicMetricPill,
   DynamicGraph
 };
