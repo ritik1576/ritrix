@@ -5,12 +5,71 @@ import AVFoundation
 import ImageIO
 import AppKit
 
+struct SubtitleCue: Decodable {
+    let start: Double
+    var end: Double
+    let lines: [String]
+    let keywords: [String]
+    let sceneIndex: Int
+}
+
+struct SceneTimingRecord: Decodable {
+    let sceneIndex: Int
+    let start: Double
+    let end: Double
+    let baselineStart: Double
+    let baselineEnd: Double
+}
+
+struct SubtitleStyle: Decodable {
+    let fontSize: Double
+    let maxLines: Int
+    let fadeSeconds: Double
+}
+
+struct ReelVoiceTiming: Decodable {
+    let audioDuration: Double
+    let videoDuration: Double
+    let sceneTimings: [SceneTimingRecord]
+    let subtitleCues: [SubtitleCue]
+    let subtitleStyle: SubtitleStyle?
+}
+
+func loadReelVoiceTiming() -> ReelVoiceTiming? {
+    guard let path = ProcessInfo.processInfo.environment["LOAD_BALANCER_TIMING_JSON"], !path.isEmpty else {
+        return nil
+    }
+    do {
+        let data = try Data(contentsOf: URL(fileURLWithPath: path))
+        return try JSONDecoder().decode(ReelVoiceTiming.self, from: data)
+    } catch {
+        fatalError("Could not load narration timing JSON at \(path): \(error)")
+    }
+}
+
+let reelVoiceTiming = loadReelVoiceTiming()
+let activeSubtitleStyle = reelVoiceTiming?.subtitleStyle ?? SubtitleStyle(fontSize: 32, maxLines: 2, fadeSeconds: 0.12)
+
 // MARK: - Constants
 let kWidth = 1080
 let kHeight = 1920
 let kFPS: Int32 = 30
-let kDurationSec = 36.0
-let kTotalFrames = Int(kDurationSec * Double(kFPS)) // 1080 frames
+let kDurationSec = reelVoiceTiming?.videoDuration ?? 36.0
+let kTotalFrames = Int((kDurationSec * Double(kFPS)).rounded())
+
+func compositionTime(for narrationTime: Double) -> Double {
+    guard let timing = reelVoiceTiming, let first = timing.sceneTimings.first,
+          let last = timing.sceneTimings.last else { return narrationTime }
+    if narrationTime <= first.start { return first.baselineStart }
+    for scene in timing.sceneTimings {
+        if narrationTime <= scene.end {
+            let duration = max(0.001, scene.end - scene.start)
+            let progress = max(0, min(1, (narrationTime - scene.start) / duration))
+            return scene.baselineStart + progress * (scene.baselineEnd - scene.baselineStart)
+        }
+    }
+    return last.baselineEnd
+}
 
 // MARK: - Brand Palette
 struct Brand {
@@ -788,21 +847,15 @@ func activeProgress(_ time: Double, _ start: Double, _ end: Double) -> CGFloat {
     return easeInOutQuad(CGFloat((time - start) / (end - start)))
 }
 
-struct SubtitleCue {
-    let start: Double
-    let end: Double
-    let lines: [String]
-}
-
-let subtitleCues: [SubtitleCue] = [
-    SubtitleCue(start: 0.0, end: 4.2, lines: ["A traffic spike can pin every request to one server."]),
-    SubtitleCue(start: 4.2, end: 8.5, lines: ["A load balancer sits in front of", "a healthy server pool."]),
-    SubtitleCue(start: 8.5, end: 12.0, lines: ["It directs each request to a healthy server."]),
-    SubtitleCue(start: 12.0, end: 16.4, lines: ["For this demo, round robin takes turns", "choosing a healthy server."]),
-    SubtitleCue(start: 16.4, end: 21.0, lines: ["Requests spread out evenly, so no one", "server gets buried."]),
-    SubtitleCue(start: 21.0, end: 26.0, lines: ["A health check catches a failure and", "removes that server from rotation."]),
-    SubtitleCue(start: 26.0, end: 31.5, lines: ["Healthy servers keep carrying", "the incoming traffic." ]),
-    SubtitleCue(start: 31.5, end: 36.0, lines: ["One entry point. Shared load.", "Follow Ritik for more."])
+let subtitleCues: [SubtitleCue] = reelVoiceTiming?.subtitleCues ?? [
+    SubtitleCue(start: 0.0, end: 4.2, lines: ["A traffic spike can pin every request to one server."], keywords: [], sceneIndex: 0),
+    SubtitleCue(start: 4.2, end: 8.5, lines: ["A load balancer sits in front of", "a healthy server pool."], keywords: [], sceneIndex: 1),
+    SubtitleCue(start: 8.5, end: 12.0, lines: ["It directs each request to a healthy server."], keywords: [], sceneIndex: 2),
+    SubtitleCue(start: 12.0, end: 16.4, lines: ["For this demo, round robin takes turns", "choosing a healthy server."], keywords: [], sceneIndex: 3),
+    SubtitleCue(start: 16.4, end: 21.0, lines: ["Requests spread out evenly, so no one", "server gets buried."], keywords: [], sceneIndex: 4),
+    SubtitleCue(start: 21.0, end: 26.0, lines: ["A health check catches a failure and", "removes that server from rotation."], keywords: [], sceneIndex: 5),
+    SubtitleCue(start: 26.0, end: 31.5, lines: ["Healthy servers keep carrying", "the incoming traffic."], keywords: [], sceneIndex: 6),
+    SubtitleCue(start: 31.5, end: 36.0, lines: ["One entry point. Shared load.", "Follow Ritik for more."], keywords: [], sceneIndex: 7)
 ]
 
 struct SceneTemplate {
@@ -811,22 +864,19 @@ struct SceneTemplate {
     let heading: String
     let annotation: String
     let zoom: CGFloat
-    let focusX: CGFloat
-    let focusY: CGFloat
-    let contentBounds: CGRect
+    let focusSubjects: Set<String>
+    let cameraTransition: Double
 }
 
-let openingBounds = CGRect(x: 76, y: 385, width: 650, height: 885)
-let poolBounds = CGRect(x: 72, y: 385, width: 888, height: 885)
 let sceneTemplates: [SceneTemplate] = [
-    SceneTemplate(start: 0, end: 4.2, heading: "One server gets every hit", annotation: "The queue is already growing.", zoom: 1.14, focusX: 390, focusY: 820, contentBounds: openingBounds),
-    SceneTemplate(start: 4.2, end: 8.5, heading: "Meet the load balancer", annotation: "One front door. Four healthy servers.", zoom: 1.04, focusX: 520, focusY: 805, contentBounds: poolBounds),
-    SceneTemplate(start: 8.5, end: 12.0, heading: "One entry point. Four targets.", annotation: "Every request gets a destination.", zoom: 1.055, focusX: 520, focusY: 805, contentBounds: poolBounds),
-    SceneTemplate(start: 12.0, end: 16.4, heading: "Requests take turns", annotation: "Round robin: 1 → 2 → 3 → 4", zoom: 1.075, focusX: 515, focusY: 845, contentBounds: poolBounds),
-    SceneTemplate(start: 16.4, end: 21.0, heading: "No machine gets buried", annotation: "Traffic is shared across the pool.", zoom: 1.045, focusX: 515, focusY: 840, contentBounds: poolBounds),
-    SceneTemplate(start: 21.0, end: 26.0, heading: "Health checks catch failures", annotation: "APP-03 fails. New requests skip it.", zoom: 1.075, focusX: 570, focusY: 850, contentBounds: poolBounds),
-    SceneTemplate(start: 26.0, end: 31.5, heading: "Traffic keeps moving", annotation: "Healthy servers still receive requests.", zoom: 1.045, focusX: 520, focusY: 835, contentBounds: poolBounds),
-    SceneTemplate(start: 31.5, end: 36.0, heading: "The bottleneck is gone", annotation: "One entry point. Shared load.", zoom: 1.0, focusX: 520, focusY: 850, contentBounds: poolBounds)
+    SceneTemplate(start: 0, end: 4.2, heading: "One server gets every hit", annotation: "The queue is already growing.", zoom: 1.075, focusSubjects: ["client", "server-01", "direct-path", "opening-notes"], cameraTransition: 0.85),
+    SceneTemplate(start: 4.2, end: 8.5, heading: "Meet the load balancer", annotation: "One front door. Four healthy servers.", zoom: 1.045, focusSubjects: ["client", "load-balancer", "server-pool", "client-intake"], cameraTransition: 0.85),
+    SceneTemplate(start: 8.5, end: 12.0, heading: "One entry point. Four targets.", annotation: "Every request gets a destination.", zoom: 1.05, focusSubjects: ["client", "load-balancer", "server-pool", "fan-paths"], cameraTransition: 0.70),
+    SceneTemplate(start: 12.0, end: 16.4, heading: "Requests take turns", annotation: "Round robin: 1 → 2 → 3 → 4", zoom: 1.075, focusSubjects: ["load-balancer", "server-pool", "fan-paths"], cameraTransition: 0.75),
+    SceneTemplate(start: 16.4, end: 21.0, heading: "No machine gets buried", annotation: "Traffic is shared across the pool.", zoom: 1.055, focusSubjects: ["load-balancer", "server-pool", "fan-paths"], cameraTransition: 0.75),
+    SceneTemplate(start: 21.0, end: 26.0, heading: "Health checks catch failures", annotation: "APP-03 fails. New requests skip it.", zoom: 1.075, focusSubjects: ["load-balancer", "server-pool", "fan-paths", "health-note"], cameraTransition: 0.75),
+    SceneTemplate(start: 26.0, end: 31.5, heading: "Traffic keeps moving", annotation: "Healthy servers still receive requests.", zoom: 1.055, focusSubjects: ["load-balancer", "server-pool", "fan-paths", "health-note"], cameraTransition: 0.90),
+    SceneTemplate(start: 31.5, end: 36.0, heading: "The bottleneck is gone", annotation: "One entry point. Shared load.", zoom: 1.045, focusSubjects: ["client", "load-balancer", "server-pool", "fan-paths", "health-note"], cameraTransition: 0.90)
 ]
 
 func drawPaperDetails(_ ctx: CGContext) {
@@ -991,24 +1041,175 @@ func serverTint(_ index: Int) -> CGColor {
     return [Brand.pastelPurple, Brand.pastelBlue, Brand.pastelMint, Brand.pastelGreen][index]
 }
 
+// Reusable mobile composition rules. Subject extents are derived from projected
+// component envelopes and motion-path envelopes, then shared by every scene.
+struct CompositionSubject {
+    let id: String
+    let bounds: CGRect
+}
+
+struct CompositionRuleSet {
+    let safeViewport: CGRect
+    let subjects: [CompositionSubject]
+
+    func bounds(for ids: Set<String>) -> CGRect {
+        subjects.filter { ids.contains($0.id) }
+            .reduce(CGRect.null) { $0.union($1.bounds) }
+    }
+
+    var safetyEnvelope: CGRect {
+        subjects.reduce(CGRect.null) { $0.union($1.bounds) }
+    }
+}
+
+struct CameraPose {
+    let zoom: CGFloat
+    let focus: CGPoint
+}
+
+struct CameraTransform {
+    let zoom: CGFloat
+    let dx: CGFloat
+    let dy: CGFloat
+    let transformedEnvelope: CGRect
+}
+
+func projectedIsoBounds(origin: CGPoint, width: CGFloat, depth: CGFloat,
+                        height: CGFloat, padding: CGFloat = 0) -> CGRect {
+    var points: [CGPoint] = []
+    for x in [CGFloat(0), width] {
+        for y in [CGFloat(0), depth] {
+            for z in [CGFloat(0), height] {
+                points.append(isoPoint(origin: origin, x: x, y: y, z: z))
+            }
+        }
+    }
+    let minX = points.map(\.x).min() ?? origin.x
+    let maxX = points.map(\.x).max() ?? origin.x
+    let minY = points.map(\.y).min() ?? origin.y
+    let maxY = points.map(\.y).max() ?? origin.y
+    return CGRect(x: minX, y: minY, width: maxX - minX, height: maxY - minY)
+        .insetBy(dx: -padding, dy: -padding)
+}
+
+func quadraticPathBounds(from start: CGPoint, to end: CGPoint, control: CGPoint,
+                         padding: CGFloat) -> CGRect {
+    var points: [CGPoint] = []
+    for step in 0...48 {
+        let t = CGFloat(step) / 48
+        let u = 1 - t
+        points.append(CGPoint(x: u * u * start.x + 2 * u * t * control.x + t * t * end.x,
+                              y: u * u * start.y + 2 * u * t * control.y + t * t * end.y))
+    }
+    let minX = points.map(\.x).min() ?? start.x
+    let maxX = points.map(\.x).max() ?? end.x
+    let minY = points.map(\.y).min() ?? start.y
+    let maxY = points.map(\.y).max() ?? end.y
+    return CGRect(x: minX, y: minY, width: maxX - minX, height: maxY - minY)
+        .insetBy(dx: -padding, dy: -padding)
+}
+
+func unionBounds(_ bounds: [CGRect]) -> CGRect {
+    bounds.reduce(CGRect.null) { $0.union($1) }
+}
+
+let clientLayoutOrigin = CGPoint(x: 438, y: 390)
+let balancerLayoutOrigin = CGPoint(x: 428, y: 700)
+let compositionRules = CompositionRuleSet(
+    safeViewport: CGRect(x: CGFloat(kWidth) * 0.045,
+                         y: CGFloat(kHeight) * 0.16,
+                         width: CGFloat(kWidth) * 0.91,
+                         height: CGFloat(kHeight) * 0.56),
+    subjects: {
+        var subjects: [CompositionSubject] = []
+        let clientObject = projectedIsoBounds(origin: clientLayoutOrigin,
+                                              width: 165, depth: 118, height: 86, padding: 12)
+        subjects.append(CompositionSubject(id: "client",
+            bounds: clientObject.union(CGRect(x: 596, y: 425, width: 180, height: 62))))
+
+        var serverBounds: [CGRect] = []
+        for index in 0..<4 {
+            let origin = serverOrigin(index)
+            let object = projectedIsoBounds(origin: origin, width: 118, depth: 94,
+                                            height: 116, padding: 10)
+            let label = CGRect(x: serverTop(index).x - 66, y: 1128,
+                               width: 132, height: 48)
+            let bounds = object.union(label)
+            serverBounds.append(bounds)
+            subjects.append(CompositionSubject(id: "server-0\(index + 1)", bounds: bounds))
+        }
+        subjects.append(CompositionSubject(id: "server-pool", bounds: unionBounds(serverBounds)))
+
+        let routerObject = projectedIsoBounds(origin: balancerLayoutOrigin,
+                                              width: 190, depth: 145, height: 112, padding: 12)
+        let routerLabel = CGRect(x: 640, y: 612, width: 276, height: 76)
+        subjects.append(CompositionSubject(id: "load-balancer",
+                                           bounds: routerObject.union(routerLabel)))
+
+        let directPath = quadraticPathBounds(from: CGPoint(x: 497, y: 545),
+                                             to: serverTop(0),
+                                             control: CGPoint(x: 306, y: 660), padding: 58)
+        subjects.append(CompositionSubject(id: "direct-path", bounds: directPath))
+        subjects.append(CompositionSubject(id: "client-intake",
+            bounds: quadraticPathBounds(from: CGPoint(x: 500, y: 548),
+                                        to: CGPoint(x: 451, y: 665),
+                                        control: CGPoint(x: 525, y: 592), padding: 58)))
+
+        let fanBounds = (0..<4).map { index in
+            quadraticPathBounds(from: CGPoint(x: 450, y: 850), to: serverTop(index),
+                                control: serverRouteControl(index), padding: 58)
+        }
+        subjects.append(CompositionSubject(id: "fan-paths", bounds: unionBounds(fanBounds)))
+        subjects.append(CompositionSubject(id: "opening-notes",
+            bounds: CGRect(x: 78, y: 690, width: 382, height: 504)))
+        subjects.append(CompositionSubject(id: "health-note",
+            bounds: CGRect(x: 728, y: 766, width: 224, height: 116)))
+        return subjects
+    }())
+
+func drawSubtitleLine(_ ctx: CGContext, line: String, keywords: [String], y: CGFloat, fontSize: CGFloat) {
+    let font = getExcalifont(size: fontSize)
+    let terms = line.split(whereSeparator: \.isWhitespace).map(String.init)
+    guard !terms.isEmpty else { return }
+    func width(_ text: String) -> CGFloat {
+        let attributed = NSAttributedString(string: text, attributes: [.font: font])
+        let ctLine = CTLineCreateWithAttributedString(attributed)
+        return CGFloat(CTLineGetTypographicBounds(ctLine, nil, nil, nil))
+    }
+    let space = width(" ")
+    let widths = terms.map(width)
+    let total = widths.reduce(0, +) + space * CGFloat(max(0, terms.count - 1))
+    var x = (CGFloat(kWidth) - total) / 2
+    for (index, term) in terms.enumerated() {
+        let keyword = term.trimmingCharacters(in: .punctuationCharacters).lowercased()
+        let color = keywords.contains(keyword) ? Brand.accent : Brand.ink
+        drawText(ctx, text: term, font: font, color: color,
+                 at: CGPoint(x: x, y: y), align: .left)
+        x += widths[index] + space
+    }
+}
+
 func drawSubtitle(_ ctx: CGContext, cue: SubtitleCue?, time: Double) {
     guard let cue else { return }
-    let fadeIn = clamp(CGFloat((time - cue.start) / 0.22), 0, 1)
-    let fadeOut = clamp(CGFloat((cue.end - time) / 0.22), 0, 1)
+    let fadeDuration = max(0.06, activeSubtitleStyle.fadeSeconds)
+    let fadeIn = clamp(CGFloat((time - cue.start) / fadeDuration), 0, 1)
+    let fadeOut = clamp(CGFloat((cue.end - time) / fadeDuration), 0, 1)
     let alpha = min(fadeIn, fadeOut)
     if alpha <= 0 { return }
 
     ctx.saveGState()
     ctx.setAlpha(alpha)
     // Clean, unboxed subtitles leave the architecture as the visual anchor.
-    if cue.lines.count == 1 {
-        drawText(ctx, text: cue.lines[0], font: getExcalifont(size: 30), color: Brand.ink,
-                 at: CGPoint(x: 540, y: 1470), align: .center)
+    let isClosingCue = cue.sceneIndex >= 7
+    let firstLineY: CGFloat = isClosingCue ? 1490 : 1454
+    let secondLineY: CGFloat = isClosingCue ? 1530 : 1494
+    let lines = Array(cue.lines.prefix(max(1, activeSubtitleStyle.maxLines)))
+    let fontSize = CGFloat(activeSubtitleStyle.fontSize)
+    if lines.count == 1 {
+        drawSubtitleLine(ctx, line: lines[0], keywords: cue.keywords, y: firstLineY + 18, fontSize: fontSize)
     } else {
-        drawText(ctx, text: cue.lines[0], font: getExcalifont(size: 29), color: Brand.ink,
-                 at: CGPoint(x: 540, y: 1452), align: .center)
-        drawText(ctx, text: cue.lines[1], font: getExcalifont(size: 29), color: Brand.ink,
-                 at: CGPoint(x: 540, y: 1491), align: .center)
+        drawSubtitleLine(ctx, line: lines[0], keywords: cue.keywords, y: firstLineY, fontSize: fontSize)
+        drawSubtitleLine(ctx, line: lines[1], keywords: cue.keywords, y: secondLineY, fontSize: fontSize)
     }
     ctx.restoreGState()
 }
@@ -1032,36 +1233,76 @@ func activeSceneIndex(_ time: Double) -> Int {
     return sceneTemplates.firstIndex(where: { time >= $0.start && time < $0.end }) ?? sceneTemplates.count - 1
 }
 
-func interpolatedCamera(_ time: Double) -> (zoom: CGFloat, focusX: CGFloat, focusY: CGFloat, bounds: CGRect) {
+func interpolatedCamera(_ time: Double) -> CameraPose {
     let currentIndex = activeSceneIndex(time)
     let current = sceneTemplates[currentIndex]
-    let transitionStart = current.end - 0.85
+    let currentFocusBounds = compositionRules.bounds(for: current.focusSubjects)
+    let currentFocus = CGPoint(x: currentFocusBounds.midX, y: currentFocusBounds.midY)
+    let transitionStart = current.end - current.cameraTransition
     guard currentIndex + 1 < sceneTemplates.count, time > transitionStart else {
-        return (current.zoom, current.focusX, current.focusY, current.contentBounds)
+        return CameraPose(zoom: current.zoom, focus: currentFocus)
     }
     let next = sceneTemplates[currentIndex + 1]
-    let u = easeInOutQuad(clamp(CGFloat((time - transitionStart) / 0.85), 0, 1))
-    let bounds = CGRect(x: current.contentBounds.minX + (next.contentBounds.minX - current.contentBounds.minX) * u,
-                        y: current.contentBounds.minY + (next.contentBounds.minY - current.contentBounds.minY) * u,
-                        width: current.contentBounds.width + (next.contentBounds.width - current.contentBounds.width) * u,
-                        height: current.contentBounds.height + (next.contentBounds.height - current.contentBounds.height) * u)
-    return (current.zoom + (next.zoom - current.zoom) * u,
-            current.focusX + (next.focusX - current.focusX) * u,
-            current.focusY + (next.focusY - current.focusY) * u,
-            bounds)
+    let nextFocusBounds = compositionRules.bounds(for: next.focusSubjects)
+    let nextFocus = CGPoint(x: nextFocusBounds.midX, y: nextFocusBounds.midY)
+    let u = easeInOutQuad(clamp(CGFloat((time - transitionStart) / current.cameraTransition), 0, 1))
+    return CameraPose(zoom: current.zoom + (next.zoom - current.zoom) * u,
+                      focus: CGPoint(x: currentFocus.x + (nextFocus.x - currentFocus.x) * u,
+                                     y: currentFocus.y + (nextFocus.y - currentFocus.y) * u))
 }
 
-func safeCameraTransform(_ camera: (zoom: CGFloat, focusX: CGFloat, focusY: CGFloat, bounds: CGRect)) -> (zoom: CGFloat, dx: CGFloat, dy: CGFloat) {
-    let safe = CGRect(x: 32, y: 350, width: 1016, height: 1110)
-    let fit = min(safe.width / camera.bounds.width, safe.height / camera.bounds.height)
+func safeCameraTransform(_ camera: CameraPose) -> CameraTransform {
+    let safe = compositionRules.safeViewport
+    let envelope = compositionRules.safetyEnvelope
+    let fit = min(safe.width / envelope.width, safe.height / envelope.height)
     let zoom = min(camera.zoom, fit)
-    let targetDX = 540 - camera.focusX * zoom
-    let targetDY = 900 - camera.focusY * zoom
-    let minDX = safe.minX - camera.bounds.minX * zoom
-    let maxDX = safe.maxX - camera.bounds.maxX * zoom
-    let minDY = safe.minY - camera.bounds.minY * zoom
-    let maxDY = safe.maxY - camera.bounds.maxY * zoom
-    return (zoom, min(max(targetDX, minDX), maxDX), min(max(targetDY, minDY), maxDY))
+    let targetDX = safe.midX - camera.focus.x * zoom
+    let targetDY = safe.midY - camera.focus.y * zoom
+    let minDX = safe.minX - envelope.minX * zoom
+    let maxDX = safe.maxX - envelope.maxX * zoom
+    let minDY = safe.minY - envelope.minY * zoom
+    let maxDY = safe.maxY - envelope.maxY * zoom
+    let dx = min(max(targetDX, minDX), maxDX)
+    let dy = min(max(targetDY, minDY), maxDY)
+    let transformedEnvelope = CGRect(x: envelope.minX * zoom + dx,
+                                     y: envelope.minY * zoom + dy,
+                                     width: envelope.width * zoom,
+                                     height: envelope.height * zoom)
+    return CameraTransform(zoom: zoom, dx: dx, dy: dy,
+                           transformedEnvelope: transformedEnvelope)
+}
+
+struct CameraBoundsAudit {
+    let checkedFrames: Int
+    let maximumOverflow: CGFloat
+    let worstFrame: Int
+    let minimumClearance: CGFloat
+}
+
+func verifyCameraBoundsAcrossAnimation() -> CameraBoundsAudit {
+    let safe = compositionRules.safeViewport
+    var maximumOverflow: CGFloat = 0
+    var worstFrame = 0
+    var minimumClearance = CGFloat.greatestFiniteMagnitude
+    for frame in 0..<kTotalFrames {
+        let time = compositionTime(for: Double(frame) / Double(kFPS))
+        let transformed = safeCameraTransform(interpolatedCamera(time)).transformedEnvelope
+        let clearances = [transformed.minX - safe.minX,
+                          safe.maxX - transformed.maxX,
+                          transformed.minY - safe.minY,
+                          safe.maxY - transformed.maxY]
+        let clearance = clearances.min() ?? 0
+        if clearance < minimumClearance { minimumClearance = clearance }
+        let overflow = max(0, -clearance)
+        if overflow > maximumOverflow {
+            maximumOverflow = overflow
+            worstFrame = frame
+        }
+    }
+    return CameraBoundsAudit(checkedFrames: kTotalFrames,
+                             maximumOverflow: maximumOverflow,
+                             worstFrame: worstFrame,
+                             minimumClearance: minimumClearance)
 }
 
 func drawHookQueue(_ ctx: CGContext, time: Double) {
@@ -1114,7 +1355,8 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
     ctx.setAllowsAntialiasing(true)
     ctx.setShouldAntialias(true)
 
-    let time = Double(frame) / Double(kFPS)
+    let narrationTime = Double(frame) / Double(kFPS)
+    let time = compositionTime(for: narrationTime)
     ctx.setFillColor(Brand.paper)
     ctx.fill(CGRect(x: 0, y: 0, width: kWidth, height: kHeight))
     drawPaperDetails(ctx)
@@ -1125,10 +1367,10 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
     let scene = sceneTemplates[activeSceneIndex(time)]
     let titleAlpha = min(clamp(CGFloat((time - scene.start + 0.12) / 0.20), 0, 1),
                          clamp(CGFloat((scene.end - time) / 0.16), 0, 1))
-    if titleAlpha > 0 && activeSceneIndex(time) < sceneTemplates.count - 1 {
+    if titleAlpha > 0 {
         ctx.saveGState()
         ctx.setAlpha(titleAlpha)
-        drawText(ctx, text: scene.heading, font: getExcalifont(size: 53), color: Brand.ink,
+        drawText(ctx, text: scene.heading, font: getExcalifont(size: 58), color: Brand.ink,
                  at: CGPoint(x: 82, y: 143), align: .left)
         drawAccentUnderline(ctx, x1: 84, y1: 204, x2: 410, y2: 204,
                             stroke: Brand.accent, lineWidth: 3.2, sag: 2.4, progress: 1)
@@ -1144,9 +1386,7 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
     drawIsoGrid(ctx, origin: CGPoint(x: 540, y: 865), rangeX: -6...6,
                 rangeY: -6...6, step: 72)
 
-    let infrastructureAlpha = 1 - phaseProgress(time, 31.35, 0.72)
     ctx.saveGState()
-    ctx.setAlpha(infrastructureAlpha)
     ctx.beginTransparencyLayer(auxiliaryInfo: nil)
 
     // Opening act: show the bottleneck directly, with every packet forced into one node.
@@ -1173,8 +1413,8 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
 
     // The load balancer appears, then reveals its clean one-to-many routing fan.
     let balancerP = phaseProgress(time, 3.58, 0.72)
-    let clientOrigin = CGPoint(x: 438, y: 390)
-    let balancerOrigin = CGPoint(x: 428, y: 700)
+    let clientOrigin = clientLayoutOrigin
+    let balancerOrigin = balancerLayoutOrigin
     drawIsoClient(ctx, origin: clientOrigin, scale: 0.82,
                   stroke: Brand.ink, progress: phaseProgress(time, 0.58, 0.72))
     let clientLabelP = phaseProgress(time, 1.05, 0.40)
@@ -1211,7 +1451,9 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
         (23.60, 24.45, 0), (24.15, 25.00, 1), (24.70, 25.55, 3),
         (25.25, 26.10, 0), (25.80, 26.65, 1), (26.35, 27.20, 3),
         (26.90, 27.75, 0), (27.45, 28.30, 1), (28.00, 28.85, 3),
-        (28.55, 29.40, 0), (29.10, 29.95, 1), (29.65, 30.50, 3)
+        (28.55, 29.40, 0), (29.10, 29.95, 1), (29.65, 30.50, 3),
+        (30.60, 31.35, 0), (31.15, 31.90, 1), (31.70, 32.45, 3),
+        (32.25, 33.00, 0), (32.80, 33.55, 1), (33.35, 34.10, 3)
     ]
     for index in 0..<4 {
         let revealStart = index == 0 ? 0.55 : 3.55 + Double(index - 1) * 0.20
@@ -1235,8 +1477,8 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
     }
 
     // Hand-drawn one-to-many connectors stay visible behind the packets.
-    let fanP = phaseProgress(time, 7.05, 0.86)
     for index in 0..<4 {
+        let fanP = phaseProgress(time, 7.05 + Double(index) * 0.16, 0.64)
         let stroke: CGColor = (time > 21.85 && index == 2) ? Brand.secondary.copy(alpha: 0.56)! : Brand.ink
         let p = (time > 21.85 && index == 2) ? fanP * 0.75 : fanP
         drawIsoConnector(ctx, from: CGPoint(x: 450, y: 850), to: serverTop(index),
@@ -1266,18 +1508,18 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
     // Light up each route before its packet reaches the receiving server.
     for (start, end, index) in requestEvents where time >= start && time <= end {
         let progress = CGFloat((time - start) / (end - start))
-        let alpha = 0.28 + 0.52 * sin(progress * .pi)
+        let alpha = 0.38 + 0.50 * sin(progress * .pi)
         ctx.saveGState()
         ctx.setAlpha(alpha)
         drawIsoConnector(ctx, from: CGPoint(x: 450, y: 850), to: serverTop(index),
                          ctrl: serverRouteControl(index), stroke: serverTint(index),
-                         lineWidth: 5.2, progress: 1)
+                         lineWidth: 6.2, progress: 1)
         let top = serverTop(index)
-        ctx.setFillColor(serverTint(index).copy(alpha: 0.32)!)
-        ctx.fillEllipse(in: CGRect(x: top.x - 25, y: top.y - 24, width: 50, height: 50))
+        ctx.setFillColor(serverTint(index).copy(alpha: 0.36)!)
+        ctx.fillEllipse(in: CGRect(x: top.x - 33, y: top.y - 32, width: 66, height: 66))
         ctx.setStrokeColor(serverTint(index).copy(alpha: 0.92)!)
-        ctx.setLineWidth(3.2)
-        ctx.strokeEllipse(in: CGRect(x: top.x - 25, y: top.y - 24, width: 50, height: 50))
+        ctx.setLineWidth(4.2)
+        ctx.strokeEllipse(in: CGRect(x: top.x - 33, y: top.y - 32, width: 66, height: 66))
         ctx.restoreGState()
     }
 
@@ -1312,11 +1554,11 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
             let pulse = 1 - clamp(CGFloat((time - start - 0.70) / 0.45), 0, 1)
             let center = serverTop(index)
             ctx.saveGState()
-            ctx.setFillColor(serverTint(index).copy(alpha: 0.24 * pulse)!)
-            ctx.fillEllipse(in: CGRect(x: center.x - 29, y: center.y - 28, width: 58, height: 58))
-            ctx.setStrokeColor(serverTint(index).copy(alpha: 0.95 * pulse)!)
-            ctx.setLineWidth(3.5)
-            ctx.strokeEllipse(in: CGRect(x: center.x - 29, y: center.y - 28, width: 58, height: 58))
+            ctx.setFillColor(serverTint(index).copy(alpha: 0.28 * pulse)!)
+            ctx.fillEllipse(in: CGRect(x: center.x - 34, y: center.y - 33, width: 68, height: 68))
+            ctx.setStrokeColor(serverTint(index).copy(alpha: 0.98 * pulse)!)
+            ctx.setLineWidth(4.0)
+            ctx.strokeEllipse(in: CGRect(x: center.x - 34, y: center.y - 33, width: 68, height: 68))
             ctx.restoreGState()
         }
     }
@@ -1325,47 +1567,47 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
     ctx.restoreGState() // infrastructure alpha
     ctx.restoreGState() // camera
 
-    let activeCue = subtitleCues.first(where: { time >= $0.start && time < $0.end })
-    drawSubtitle(ctx, cue: activeCue, time: time)
+    let activeCue = subtitleCues.first(where: { narrationTime >= $0.start && narrationTime < $0.end })
+    drawSubtitle(ctx, cue: activeCue, time: narrationTime)
 
     // Final scene: resolve the diagram into three clear takeaways and personal branding.
-    let finale = phaseProgress(time, 31.5, 1.35)
+    let finale = phaseProgress(time, 31.5, 1.05)
     if finale > 0 {
         ctx.saveGState()
         ctx.setAlpha(finale)
-        let card = CGRect(x: 90, y: 760, width: 900, height: 430)
-        let cardPath = CGPath(roundedRect: card, cornerWidth: 30, cornerHeight: 30, transform: nil)
+        let card = CGRect(x: 72, y: 1316, width: 936, height: 148)
+        let cardPath = CGPath(roundedRect: card, cornerWidth: 22, cornerHeight: 22, transform: nil)
         ctx.setFillColor(Brand.paper)
         ctx.addPath(cardPath)
         ctx.fillPath()
         drawOrganicCard(ctx, rect: card, fill: Brand.paper, stroke: Brand.ink,
-                        radius: 30, lineWidth: 2.5, progress: finale)
-        drawText(ctx, text: "THE TAKEAWAY", font: getCaveat(size: 34), color: Brand.secondary,
-                 at: CGPoint(x: 140, y: 798), align: .left,
-                 clipProgress: clamp((finale - 0.28) / 0.72, 0, 1))
-        drawMarkerHighlightWipe(ctx, rect: CGRect(x: 138, y: 850, width: 570, height: 22),
-                                 color: Brand.pastelYellow, opacity: 0.74,
-                                 progress: phaseProgress(time, 32.0, 0.55))
+                        radius: 22, lineWidth: 1.8, progress: finale)
+        drawText(ctx, text: "THE TAKEAWAY", font: getCaveat(size: 25), color: Brand.secondary,
+                 at: CGPoint(x: 98, y: 1322), align: .left,
+                 clipProgress: clamp((finale - 0.16) / 0.54, 0, 1))
+        drawMarkerHighlightWipe(ctx, rect: CGRect(x: 96, y: 1350, width: 194, height: 13),
+                                 color: Brand.pastelYellow, opacity: 0.72,
+                                 progress: phaseProgress(time, 31.78, 0.34))
         let points = [
             ("01", "Requests are shared across a healthy pool."),
             ("02", "Failed nodes leave rotation automatically."),
             ("03", "No single server takes every hit.")
         ]
         for (i, item) in points.enumerated() {
-            let y = CGFloat(900 + i * 70)
-            drawText(ctx, text: item.0, font: getMono(size: 17), color: Brand.accent,
-                     at: CGPoint(x: 150, y: y), align: .left,
-                     clipProgress: phaseProgress(time, 32.18 + Double(i) * 0.22, 0.38))
-            drawText(ctx, text: item.1, font: getExcalifont(size: 28), color: Brand.ink,
-                     at: CGPoint(x: 198, y: y - 3), align: .left,
-                     clipProgress: phaseProgress(time, 32.18 + Double(i) * 0.22, 0.38))
+            let y = CGFloat(1363 + i * 30)
+            drawText(ctx, text: item.0, font: getMono(size: 13), color: Brand.accent,
+                     at: CGPoint(x: 100, y: y), align: .left,
+                     clipProgress: phaseProgress(time, 31.86 + Double(i) * 0.18, 0.32))
+            drawText(ctx, text: item.1, font: getExcalifont(size: 21), color: Brand.ink,
+                     at: CGPoint(x: 140, y: y - 2), align: .left,
+                     clipProgress: phaseProgress(time, 31.86 + Double(i) * 0.18, 0.32))
         }
-        let brandP = phaseProgress(time, 32.72, 0.38)
-        drawOrganicCard(ctx, rect: CGRect(x: 742, y: 1125, width: 206, height: 40),
+        let brandP = phaseProgress(time, 32.32, 0.36)
+        drawOrganicCard(ctx, rect: CGRect(x: 792, y: 1321, width: 192, height: 34),
                         fill: Brand.pastelGreen, stroke: Brand.ink, radius: 19,
-                        lineWidth: 1.6, progress: brandP)
-        drawText(ctx, text: "@ritik1842ba22a", font: getMono(size: 13), color: Brand.ink,
-                 at: CGPoint(x: 845, y: 1136), align: .center, clipProgress: brandP)
+                        lineWidth: 1.4, progress: brandP)
+        drawText(ctx, text: "@ritik1842ba22a", font: getMono(size: 11), color: Brand.ink,
+                 at: CGPoint(x: 888, y: 1328), align: .center, clipProgress: brandP)
         ctx.restoreGState()
     }
 
@@ -1376,9 +1618,16 @@ func renderLoadBalancerFrame(frame: Int) -> CGImage {
 
 func exportLoadBalancerReel() {
     registerCustomFonts()
+    let cameraAudit = verifyCameraBoundsAcrossAnimation()
+    guard cameraAudit.maximumOverflow <= 0.5 else {
+        fatalError("Camera safety envelope overflowed by \(cameraAudit.maximumOverflow) px at frame \(cameraAudit.worstFrame)")
+    }
+    print("Camera bounds verified: \(cameraAudit.checkedFrames) frames, max overflow \(cameraAudit.maximumOverflow) px, min clearance \(String(format: "%.2f", cameraAudit.minimumClearance)) px")
     let root = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
     let exportDir = root.appendingPathComponent("export")
-    let outURL = exportDir.appendingPathComponent("how_load_balancer_works_reel.mp4")
+    let outputPath = ProcessInfo.processInfo.environment["LOAD_BALANCER_OUTPUT_PATH"] ?? "export/how_load_balancer_works_reel_v3.mp4"
+    let outURL = URL(fileURLWithPath: outputPath, relativeTo: root).standardizedFileURL
+    try? FileManager.default.createDirectory(at: outURL.deletingLastPathComponent(), withIntermediateDirectories: true)
     try? FileManager.default.removeItem(at: outURL)
 
     print("Rendering How a Load Balancer Works Reel: \(kTotalFrames) frames, \(kWidth)x\(kHeight) @ \(kFPS) FPS, \(kDurationSec)s")
@@ -1412,7 +1661,7 @@ func exportLoadBalancerReel() {
     }
     writer.startSession(atSourceTime: .zero)
 
-    let milestones: [Int: String] = [
+    var milestones: [Int: String] = [
         30: "load_balancer_reel_01_hook.png",
         60: "load_balancer_reel_02_burst.png",
         150: "load_balancer_reel_05_balancer.png",
@@ -1424,6 +1673,14 @@ func exportLoadBalancerReel() {
         990: "load_balancer_reel_33_takeaway.png",
         1050: "load_balancer_reel_35_branding.png"
     ]
+    if let timing = reelVoiceTiming {
+        milestones.removeAll()
+        for scene in timing.sceneTimings {
+            let midpoint = (scene.start + scene.end) / 2
+            let frame = min(kTotalFrames - 1, max(0, Int(midpoint * Double(kFPS))))
+            milestones[frame] = String(format: "load_balancer_voice_scene_%02d.png", scene.sceneIndex + 1)
+        }
+    }
 
     for frame in 0..<kTotalFrames {
         autoreleasepool {

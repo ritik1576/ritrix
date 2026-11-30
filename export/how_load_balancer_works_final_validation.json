@@ -1,0 +1,67 @@
+{
+  "video": {
+    "file": "export/how_load_balancer_works_reel_voiceover_refined.mp4",
+    "sha256": "4f79b941b93c9883a90c78bdabdf716708cd075900154151ff2fb391b39b8ed3",
+    "resolution": "1080x1920",
+    "frame_rate_fps": 30,
+    "duration_seconds": 30.9667,
+    "audio_track_duration_seconds": 28.571,
+    "final_architecture_takeaway_hold_seconds": 2.4,
+    "background_music": false
+  },
+  "voiceover": {
+    "source_audio": "export/how_load_balancer_works_voiceover.wav",
+    "normalized_audio": "export/how_load_balancer_works_voiceover_normalized.wav",
+    "original_voice_performance_reused": true,
+    "normalization_config": "engine/voice/audio_mastering.json",
+    "mastering_report": "export/how_load_balancer_works_audio_mastering.json",
+    "normalized_wav_integrated_lufs": -16.2371,
+    "normalized_wav_true_peak_dbtp": -1.4999,
+    "final_mp4_decoded_aac_integrated_lufs": -16.3828,
+    "final_mp4_decoded_aac_true_peak_dbtp": -1.1421,
+    "final_mp4_decoded_aac_sample_peak_dbfs": -1.1659,
+    "loudness_target_lufs": -16,
+    "true_peak_limit_dbtp": -1,
+    "passes_final_encoded_audio_targets": true
+  },
+  "subtitles": {
+    "srt": "export/how_load_balancer_works_reel_voiceover.srt",
+    "cue_count": 18,
+    "maximum_lines_per_cue": 1,
+    "font": "Excalifont",
+    "configured_size_px": 38,
+    "phrase_word_range": [
+      3,
+      6
+    ],
+    "fade_seconds": 0.12,
+    "timestamps": "VoiceStudio Whisper word timestamps aligned to the approved narration transcript; 70 of 78 words directly recognized, with 8 missing ASR words interpolated within their recognized phrase spans.",
+    "srt_and_burned_subtitles_use_same_phrase_timing": true
+  },
+  "animation_sync": {
+    "timing_json": "export/how_load_balancer_works_scene_timing.json",
+    "scene_count": 8,
+    "health_check_scene_narration_seconds": [
+      17.983,
+      20.422
+    ],
+    "health_failure_marker_baseline_time_mapped_to_audio_seconds": 18.39,
+    "takeaway_scene_start_seconds": 23.889,
+    "takeaway_phrase_start_seconds": 23.849,
+    "request_packet_motion_start_seconds": 9.54,
+    "corresponding_routing_phrase_end_seconds": 9.68
+  },
+  "visual_inspection": {
+    "rendered_frames": 929,
+    "camera_bounds_checked_every_frame": true,
+    "maximum_camera_overflow_px": 2.3e-13,
+    "actual_export_frames_reviewed_seconds": [
+      1.0,
+      8.7,
+      16.0,
+      24.8,
+      30.1
+    ],
+    "takeaway_architecture_and_branding_visible_during_final_hold": true
+  }
+}

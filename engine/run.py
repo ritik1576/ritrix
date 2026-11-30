@@ -3,7 +3,7 @@
 Viral Reel Studio — Master Video Engine
 Automates high-retention tech video creation using:
 - 3D Blueprint & Bento Motion Architecture
-- Edge-TTS Neural Voice Generator
+- ElevenLabs narration at the approved voice identity and pace
 - Subtitles & Word Timing
 - Hardware-accelerated Video Export
 """
@@ -30,7 +30,7 @@ def print_banner():
     print("""
 ===================================================================
 🎬  VIRAL REEL STUDIO — VIDEO ENGINE v1.0
-⚡  Architecture: Google Antigravity + HyperFrames + Edge-TTS + Whisper
+⚡  Architecture: Google Antigravity + HyperFrames + ElevenLabs + Whisper
 ===================================================================
 """)
 
@@ -38,7 +38,7 @@ def list_raw_footage():
     files = [f for f in os.listdir(RAW_FOOTAGE_DIR) if f.endswith((".mov", ".mp4", ".mkv", ".webm"))]
     return files
 
-def run_pipeline(topic: str = None, voice: str = "hi-male", format_type: str = "linkedin"):
+def run_pipeline(topic: str = None, format_type: str = "linkedin"):
     print_banner()
     cfg = load_config()
     print(f"📁 Workspace: {WORKSPACE}")
@@ -54,7 +54,7 @@ def run_pipeline(topic: str = None, voice: str = "hi-male", format_type: str = "
     # 2. Check Voice Generation
     if topic:
         print(f"\n[Step 2/4] Generating Neural Voiceover for Topic: '{topic}'...")
-        voice_out = os.path.join(WORKSPACE, "engine", "voice", "generated_voice.mp3")
+        voice_out = os.path.join(WORKSPACE, "engine", "voice", "generated_voice.wav")
         venv_python = os.path.join(WORKSPACE, ".venv", "bin", "python3")
         py_bin = venv_python if os.path.exists(venv_python) else sys.executable
         
@@ -64,7 +64,6 @@ def run_pipeline(topic: str = None, voice: str = "hi-male", format_type: str = "
             py_bin, VOICE_GEN_SCRIPT,
             "--text", sample_script,
             "--out", voice_out,
-            "--voice", voice
         ]
         res = subprocess.run(cmd, capture_output=True, text=True)
         if res.returncode == 0:
@@ -94,11 +93,10 @@ def run_pipeline(topic: str = None, voice: str = "hi-male", format_type: str = "
 def main():
     parser = argparse.ArgumentParser(description="Viral Reel Studio Pipeline")
     parser.add_argument("--topic", help="Video topic to generate, e.g. 'How ChatGPT works'")
-    parser.add_argument("--voice", default="hi-male", choices=["hi-male", "hi-female", "en-tech", "en-casual"])
     parser.add_argument("--format", default="linkedin", choices=["linkedin", "reels"])
     args = parser.parse_args()
 
-    run_pipeline(args.topic, args.voice, args.format)
+    run_pipeline(args.topic, args.format)
 
 if __name__ == "__main__":
     main()

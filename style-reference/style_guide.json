@@ -26,9 +26,14 @@
     "monospace": "Menlo-Bold"
   },
   "audio": {
-    "voice_engine": "edge-tts",
-    "default_voice_en": "en-US-ChristopherNeural",
-    "default_voice_hi": "hi-IN-MadhurNeural",
+    "voice_engine": "elevenlabs",
+    "voice_id_env": "ELEVENLABS_VOICE_ID",
+    "model": "eleven_multilingual_v2",
+    "speed": 0.85,
+    "target_wpm": [125, 140],
+    "sentence_pause_ms": [400, 600],
+    "concept_pause_ms": [700, 1000],
+    "duration_source": "measured narration audio plus configured closing hold",
     "bg_music_volume": 0.20,
     "voice_volume": 1.00
   }

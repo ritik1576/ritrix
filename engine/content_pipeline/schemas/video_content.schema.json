@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ritworkspace.local/schemas/video-content.schema.json",
+  "title": "Renderer-independent narrated video content",
+  "type": "object",
+  "required": ["slug", "title", "format", "duration_seconds", "frame_rate", "resolution", "duration_is_estimate", "scenes"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "title": {"type": "string"},
+    "format": {"type": "string"},
+    "duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+    "frame_rate": {"type": "integer", "const": 30},
+    "resolution": {"type": "string", "const": "1080x1920"},
+    "duration_is_estimate": {"type": "boolean", "const": true},
+    "duration_note": {"type": "string"},
+    "scenes": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["start", "end", "scene", "heading", "annotation", "voiceover", "claim_ids", "source_ids"],
+        "properties": {
+          "start": {"type": "number", "minimum": 0},
+          "end": {"type": "number", "exclusiveMinimum": 0},
+          "scene": {"type": "string"},
+          "heading": {"type": "string"},
+          "annotation": {"type": "string"},
+          "voiceover": {"type": "string"},
+          "claim_ids": {"type": "array", "items": {"type": "string"}},
+          "source_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

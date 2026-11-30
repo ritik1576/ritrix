@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ritworkspace.local/schemas/storyboard.schema.json",
+  "title": "Existing-component storyboard",
+  "type": "object",
+  "required": ["visualSystem", "rendererIndependent", "scenes"],
+  "properties": {
+    "visualSystem": {"const": "engineering_whiteboard"},
+    "rendererIndependent": {"type": "boolean", "const": true},
+    "scenes": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["sceneIndex", "scene", "visualTemplate", "componentIds", "visualEvents", "sourceIds"],
+        "properties": {
+          "sceneIndex": {"type": "integer", "minimum": 0},
+          "scene": {"type": "string"},
+          "visualTemplate": {"type": "string"},
+          "componentIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+          "visualEvents": {"type": "array", "items": {"type": "object"}},
+          "sourceIds": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

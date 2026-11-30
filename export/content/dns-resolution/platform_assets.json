@@ -1,0 +1,218 @@
+{
+  "topic": "How DNS Resolution Works",
+  "linkedin": {
+    "contentStrategy": "technical_education",
+    "postMode": "episode_linked",
+    "seriesId": "networking-explained",
+    "episodeId": "dns-resolution-01",
+    "formats": {
+      "text_post": {
+        "hook": "You type a website name. What finds its address before the page opens?",
+        "caption": "You type a website name. What finds its address before the page opens?\n\nHere's the flow:\n• Your device's stub resolver asks a recursive resolver to finish the lookup.\n• A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.\n• On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.\n• The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.\n• The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers.\n\nDNS turns names into addresses through a hierarchy and caching. Then your browser can connect.\n\nSave this for your next systems design review.\n\n#DNS #Resolution #Networking #Web",
+        "body": "You type a website name. What finds its address before the page opens?\n\nHere's the flow:\n• Your device's stub resolver asks a recursive resolver to finish the lookup.\n• A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.\n• On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.\n• The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.\n• The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers.\n\nDNS turns names into addresses through a hierarchy and caching. Then your browser can connect.\n\nSave this for your next systems design review.\n\n#DNS #Resolution #Networking #Web",
+        "discussionPrompt": "Where have you seen DNS caching help—or cause a stale-record surprise?",
+        "hashtags": [
+          "#DNS",
+          "#Resolution",
+          "#Networking",
+          "#Web",
+          "#SoftwareEngineering"
+        ]
+      },
+      "whiteboard_infographic": {
+        "title": "How DNS Resolution Works",
+        "hook": "You type a website name. What finds its address before the page opens?",
+        "caption": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+        "discussionPrompt": "Where have you seen DNS caching help—or cause a stale-record surprise?",
+        "hashtags": [
+          "#DNS",
+          "#Resolution",
+          "#Networking",
+          "#Web",
+          "#SoftwareEngineering"
+        ],
+        "keyPoints": [
+          "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+          "A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.",
+          "On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.",
+          "The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.",
+          "The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers."
+        ],
+        "componentIds": [
+          "client_iso",
+          "connector_packet",
+          "handwritten_reveal",
+          "marker_highlight",
+          "paper_canvas",
+          "server_iso",
+          "underline"
+        ]
+      },
+      "pdf_carousel": {
+        "hook": "You type a website name. What finds its address before the page opens?",
+        "caption": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+        "discussionPrompt": "Where have you seen DNS caching help—or cause a stale-record surprise?",
+        "hashtags": [
+          "#DNS",
+          "#Resolution",
+          "#Networking",
+          "#Web",
+          "#SoftwareEngineering"
+        ],
+        "slides": [
+          {
+            "slide": 1,
+            "title": "How DNS Resolution Works",
+            "body": "You type a website name. What finds its address before the page opens?",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ]
+          },
+          {
+            "slide": 2,
+            "title": "Ask a recursive resolver",
+            "body": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline"
+            ],
+            "sourceIds": [
+              "rfc8499"
+            ]
+          },
+          {
+            "slide": 3,
+            "title": "Check the cache first",
+            "body": "A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "server_iso",
+              "marker_highlight",
+              "underline"
+            ],
+            "sourceIds": [
+              "rfc1034",
+              "rfc1035"
+            ]
+          },
+          {
+            "slide": 4,
+            "title": "Follow the referrals",
+            "body": "On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "server_iso",
+              "connector_packet",
+              "underline"
+            ],
+            "sourceIds": [
+              "rfc1034"
+            ]
+          },
+          {
+            "slide": 5,
+            "title": "Ask the authority",
+            "body": "The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ],
+            "sourceIds": [
+              "rfc1034",
+              "rfc1035",
+              "rfc3596"
+            ]
+          },
+          {
+            "slide": 6,
+            "title": "Return it. Cache it.",
+            "body": "The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "marker_highlight",
+              "underline"
+            ],
+            "sourceIds": [
+              "rfc1034",
+              "rfc1035"
+            ]
+          },
+          {
+            "slide": 7,
+            "title": "The takeaway",
+            "body": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ]
+          }
+        ]
+      },
+      "technical_video": {
+        "scriptRef": "video_content.json",
+        "storyboardRef": "storyboard.json",
+        "hook": "You type a website name. What finds its address before the page opens?",
+        "caption": "You type a website name. What finds its address before the page opens? DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+        "discussionPrompt": "Where have you seen DNS caching help—or cause a stale-record surprise?",
+        "hashtags": [
+          "#DNS",
+          "#Resolution",
+          "#Networking",
+          "#Web",
+          "#SoftwareEngineering"
+        ]
+      }
+    }
+  },
+  "instagram_reels": {
+    "seriesId": "networking-explained",
+    "episodeId": "dns-resolution-01",
+    "sequenceMode": "structured_series",
+    "episodeTitle": "How DNS Resolution Works",
+    "caption": "You type a website name. What finds its address before the page opens? DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+    "description": "A step-by-step explanation of How DNS Resolution Works.",
+    "hashtags": [
+      "#DNS",
+      "#Resolution",
+      "#Networking",
+      "#Web",
+      "#SoftwareEngineering",
+      "#Engineering",
+      "#Technology"
+    ]
+  },
+  "youtube_shorts": {
+    "title": "How DNS Resolution Works | explained",
+    "description": "You type a website name. What finds its address before the page opens?\n\nDNS turns names into addresses through a hierarchy and caching. Then your browser can connect.\n\n#DNS #Resolution #Networking",
+    "hashtags": [
+      "#DNS",
+      "#Resolution",
+      "#Networking"
+    ]
+  }
+}

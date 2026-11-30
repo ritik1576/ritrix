@@ -1,6 +1,14 @@
 .DS_Store
 .venv/
 node_modules/
+__pycache__/
+*.py[cod]
+.cache/
+tmp/previews/
+tmp/render-cache/
+*.rendercache
+engine/voice/.env
+engine/content_cms/content.sqlite3*
 engine/renderer/_backup_v3_rejected/
 main
 engine/renderer/render_p1_whiteboard
@@ -17,7 +25,9 @@ engine/renderer/render_redis_video
 engine/renderer/render_theme_preview
 engine/renderer/render_whiteboard_sample
 engine/renderer/verify_exported_previews
-export/*.mp4
+# Keep legacy root/export renders ignored. New deliverables belong in export/final/.
 *.mp4
+!export/final/
+!export/final/*.mp4
 *.mp3
 *.mov

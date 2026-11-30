@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "motionLibrary": "engine/motion/index.js",
+  "components": {
+    "paper_canvas": {"export": "WhiteboardMotionCanvas", "source": "engine/motion/components/WhiteboardMotionCanvas.js", "tags": ["canvas", "paper", "engineering_whiteboard"]},
+    "client_iso": {"export": "IsometricClient", "source": "engine/motion/components/IsometricObjects.js", "tags": ["client", "browser", "device", "request_origin"]},
+    "server_iso": {"export": "IsometricServer", "source": "engine/motion/components/IsometricObjects.js", "tags": ["server", "resolver", "nameserver", "authority", "cache_node"]},
+    "database_iso": {"export": "IsometricDatabase", "source": "engine/motion/components/IsometricObjects.js", "tags": ["database", "persistent_storage"]},
+    "connector_packet": {"export": "AnimatedConnector", "source": "engine/motion/components/AnimatedConnector.js", "tags": ["connection", "query", "response", "packet", "referral"]},
+    "handwritten_reveal": {"export": "HandwrittenReveal", "source": "engine/motion/components/HandwrittenReveal.js", "tags": ["annotation", "label", "reveal", "handwritten"]},
+    "marker_highlight": {"export": "MarkerHighlightWipe", "source": "engine/motion/components/MarkerHighlightWipe.js", "tags": ["highlight", "key_term", "emphasis"]},
+    "underline": {"export": "AnimatedUnderline", "source": "engine/motion/components/HandwrittenReveal.js", "tags": ["heading", "underline"]},
+    "metric_pill": {"export": "DynamicMetricPill", "source": "engine/motion/components/LiveMetricGraph.js", "tags": ["metric", "status"]},
+    "metric_graph": {"export": "DynamicGraph", "source": "engine/motion/components/LiveMetricGraph.js", "tags": ["latency", "traffic", "metric_graph"]}
+  },
+  "selectionRules": {
+    "always": ["paper_canvas", "handwritten_reveal"],
+    "byTag": {
+      "client": ["client_iso"],
+      "device": ["client_iso"],
+      "resolver": ["server_iso"],
+      "cache": ["server_iso"],
+      "nameserver": ["server_iso"],
+      "authority": ["server_iso"],
+      "cache_node": ["server_iso"],
+      "database": ["database_iso"],
+      "query": ["connector_packet"],
+      "response": ["connector_packet"],
+      "referral": ["connector_packet"],
+      "packet": ["connector_packet"],
+      "highlight": ["marker_highlight"],
+      "key_term": ["marker_highlight"],
+      "heading": ["underline"],
+      "latency": ["metric_graph"],
+      "metric": ["metric_pill"]
+    },
+    "allowedActions": ["reveal", "highlight", "draw_connector", "send_packet", "show_component"]
+  }
+}

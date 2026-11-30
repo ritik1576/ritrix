@@ -1,0 +1,516 @@
+{
+  "task": "transcribe",
+  "language": "en",
+  "duration": 28.24,
+  "text": "A traffic spike can pin every request to one server. A load balancer sits in front of a healthy server pool. It directs each request to a healthy server. For this demo, Round Robin takes turns choosing a healthy server. Dequirk spread out evenly, so no one server gets buried. A healthy server's that-sir server from rotation. Healthy servers keep carrying the income. One entry point. Shared load. Follow Rittich for more.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.824,
+      "end": 3.76,
+      "text": " A traffic spike can pin every request to one server.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.322,
+      "end": 6.92,
+      "text": " A load balancer sits in front of a healthy server pool.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 7.563,
+      "end": 9.56,
+      "text": " It directs each request to a healthy server.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 10.081,
+      "end": 13.74,
+      "text": " For this demo, Round Robin takes turns choosing a healthy server.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 14.202,
+      "end": 17.38,
+      "text": " Dequirk spread out evenly, so no one server gets buried.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 17.982,
+      "end": 20.5,
+      "text": " A healthy server's that-sir server from rotation.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 21.103,
+      "end": 22.84,
+      "text": " Healthy servers keep carrying the income.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 23.908,
+      "end": 24.86,
+      "text": " One entry point.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 25.43,
+      "end": 25.82,
+      "text": " Shared load.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 27.005,
+      "end": 28.24,
+      "text": " Follow Rittich for more.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "A",
+      "start": 0.824,
+      "end": 0.865
+    },
+    {
+      "word": "traffic",
+      "start": 0.925,
+      "end": 1.347
+    },
+    {
+      "word": "spike",
+      "start": 1.428,
+      "end": 1.769
+    },
+    {
+      "word": "can",
+      "start": 1.89,
+      "end": 2.051
+    },
+    {
+      "word": "pin",
+      "start": 2.091,
+      "end": 2.312
+    },
+    {
+      "word": "every",
+      "start": 2.473,
+      "end": 2.674
+    },
+    {
+      "word": "request",
+      "start": 2.735,
+      "end": 3.137
+    },
+    {
+      "word": "to",
+      "start": 3.177,
+      "end": 3.298
+    },
+    {
+      "word": "one",
+      "start": 3.438,
+      "end": 3.519
+    },
+    {
+      "word": "server.",
+      "start": 3.579,
+      "end": 3.76
+    },
+    {
+      "word": "A",
+      "start": 4.322,
+      "end": 4.363
+    },
+    {
+      "word": "load",
+      "start": 4.423,
+      "end": 4.665
+    },
+    {
+      "word": "balancer",
+      "start": 4.705,
+      "end": 5.168
+    },
+    {
+      "word": "sits",
+      "start": 5.228,
+      "end": 5.45
+    },
+    {
+      "word": "in",
+      "start": 5.49,
+      "end": 5.571
+    },
+    {
+      "word": "front",
+      "start": 5.631,
+      "end": 5.853
+    },
+    {
+      "word": "of",
+      "start": 5.913,
+      "end": 5.974
+    },
+    {
+      "word": "a",
+      "start": 6.014,
+      "end": 6.054
+    },
+    {
+      "word": "healthy",
+      "start": 6.135,
+      "end": 6.457
+    },
+    {
+      "word": "server",
+      "start": 6.517,
+      "end": 6.799
+    },
+    {
+      "word": "pool.",
+      "start": 6.819,
+      "end": 6.92
+    },
+    {
+      "word": "It",
+      "start": 7.563,
+      "end": 7.624
+    },
+    {
+      "word": "directs",
+      "start": 7.664,
+      "end": 8.027
+    },
+    {
+      "word": "each",
+      "start": 8.189,
+      "end": 8.37
+    },
+    {
+      "word": "request",
+      "start": 8.431,
+      "end": 8.814
+    },
+    {
+      "word": "to",
+      "start": 8.854,
+      "end": 8.975
+    },
+    {
+      "word": "a",
+      "start": 9.016,
+      "end": 9.056
+    },
+    {
+      "word": "healthy",
+      "start": 9.096,
+      "end": 9.399
+    },
+    {
+      "word": "server.",
+      "start": 9.419,
+      "end": 9.56
+    },
+    {
+      "word": "For",
+      "start": 10.081,
+      "end": 10.202
+    },
+    {
+      "word": "this",
+      "start": 10.242,
+      "end": 10.423
+    },
+    {
+      "word": "demo,",
+      "start": 10.503,
+      "end": 10.865
+    },
+    {
+      "word": "Round",
+      "start": 11.086,
+      "end": 11.348
+    },
+    {
+      "word": "Robin",
+      "start": 11.408,
+      "end": 11.75
+    },
+    {
+      "word": "takes",
+      "start": 11.83,
+      "end": 12.071
+    },
+    {
+      "word": "turns",
+      "start": 12.192,
+      "end": 12.574
+    },
+    {
+      "word": "choosing",
+      "start": 12.715,
+      "end": 13.077
+    },
+    {
+      "word": "a",
+      "start": 13.117,
+      "end": 13.157
+    },
+    {
+      "word": "healthy",
+      "start": 13.197,
+      "end": 13.519
+    },
+    {
+      "word": "server.",
+      "start": 13.579,
+      "end": 13.74
+    },
+    {
+      "word": "Dequirk",
+      "start": 14.202,
+      "end": 14.644
+    },
+    {
+      "word": "spread",
+      "start": 14.684,
+      "end": 14.966
+    },
+    {
+      "word": "out",
+      "start": 15.026,
+      "end": 15.107
+    },
+    {
+      "word": "evenly,",
+      "start": 15.248,
+      "end": 15.61
+    },
+    {
+      "word": "so",
+      "start": 15.952,
+      "end": 16.113
+    },
+    {
+      "word": "no",
+      "start": 16.213,
+      "end": 16.394
+    },
+    {
+      "word": "one",
+      "start": 16.495,
+      "end": 16.636
+    },
+    {
+      "word": "server",
+      "start": 16.676,
+      "end": 16.978
+    },
+    {
+      "word": "gets",
+      "start": 17.018,
+      "end": 17.179
+    },
+    {
+      "word": "buried.",
+      "start": 17.239,
+      "end": 17.38
+    },
+    {
+      "word": "A",
+      "start": 17.982,
+      "end": 18.022
+    },
+    {
+      "word": "healthy",
+      "start": 18.083,
+      "end": 18.405
+    },
+    {
+      "word": "server's",
+      "start": 18.466,
+      "end": 18.889
+    },
+    {
+      "word": "that-sir",
+      "start": 19.11,
+      "end": 19.735
+    },
+    {
+      "word": "server",
+      "start": 19.775,
+      "end": 20.097
+    },
+    {
+      "word": "from",
+      "start": 20.137,
+      "end": 20.278
+    },
+    {
+      "word": "rotation.",
+      "start": 20.299,
+      "end": 20.5
+    },
+    {
+      "word": "Healthy",
+      "start": 21.103,
+      "end": 21.406
+    },
+    {
+      "word": "servers",
+      "start": 21.466,
+      "end": 21.85
+    },
+    {
+      "word": "keep",
+      "start": 21.951,
+      "end": 22.133
+    },
+    {
+      "word": "carrying",
+      "start": 22.194,
+      "end": 22.577
+    },
+    {
+      "word": "the",
+      "start": 22.618,
+      "end": 22.678
+    },
+    {
+      "word": "income.",
+      "start": 22.699,
+      "end": 22.84
+    },
+    {
+      "word": "One",
+      "start": 23.908,
+      "end": 24.05
+    },
+    {
+      "word": "entry",
+      "start": 24.374,
+      "end": 24.698
+    },
+    {
+      "word": "point.",
+      "start": 24.718,
+      "end": 24.86
+    },
+    {
+      "word": "Shared",
+      "start": 25.43,
+      "end": 25.697
+    },
+    {
+      "word": "load.",
+      "start": 25.717,
+      "end": 25.82
+    },
+    {
+      "word": "Follow",
+      "start": 27.005,
+      "end": 27.35
+    },
+    {
+      "word": "Rittich",
+      "start": 27.43,
+      "end": 27.795
+    },
+    {
+      "word": "for",
+      "start": 27.997,
+      "end": 28.119
+    },
+    {
+      "word": "more.",
+      "start": 28.139,
+      "end": 28.24
+    }
+  ],
+  "sceneRefinements": [
+    {
+      "sceneIndex": 4,
+      "transcript": "Dequirk spreads out evenly, so no one server gets buried.",
+      "exactMatches": 8,
+      "wordCount": 10
+    },
+    {
+      "sceneIndex": 5,
+      "transcript": "A healthy server is that sur server from rotation.",
+      "exactMatches": 5,
+      "wordCount": 12
+    },
+    {
+      "sceneIndex": 6,
+      "transcript": "Healthy servers keep carrying the incoming traffic.",
+      "exactMatches": 7,
+      "wordCount": 7
+    },
+    {
+      "sceneIndex": 7,
+      "transcript": "One entry point. Shared load. Follow Ritik for more.",
+      "exactMatches": 9,
+      "wordCount": 9
+    }
+  ]
+}

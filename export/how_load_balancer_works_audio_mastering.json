@@ -1,0 +1,24 @@
+{
+  "input": "export/how_load_balancer_works_voiceover.wav",
+  "output": "export/how_load_balancer_works_voiceover_normalized.wav",
+  "duration_seconds": 28.571041666666666,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 3.537597706763908,
+  "maximum_limiter_reduction_db": 3.3001937308421136,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -19.62766333277541,
+    "true_peak_dbtp": -1.9529242463967391,
+    "sample_peak_dbfs": -1.9529242463967391
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.23706515239595,
+    "true_peak_dbtp": -1.4999241981305669,
+    "sample_peak_dbfs": -1.7145989142056484
+  }
+}

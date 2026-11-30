@@ -1,0 +1,171 @@
+{
+  "slug": "dns-resolution",
+  "title": "How DNS Resolution Works",
+  "format": "vertical educational short-form video",
+  "duration_seconds": 60.679,
+  "frame_rate": 30,
+  "resolution": "1080x1920",
+  "duration_is_estimate": true,
+  "duration_note": "Estimate only. Measured imported narration replaces this duration and the estimated scene boundaries.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 5.887,
+      "scene": "The name-to-address question",
+      "heading": "A name isn't an address",
+      "annotation": "You type a website name. What finds its address before the page opens?",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "You type a website name. What finds its address before the page opens?",
+      "subtitle": "You type a website name. What finds its address before the page opens?",
+      "claim_ids": [],
+      "source_ids": [
+        "rfc8499"
+      ],
+      "key_terms": [
+        "How DNS Resolution Works",
+        "DNS",
+        "stub"
+      ]
+    },
+    {
+      "start": 5.887,
+      "end": 11.321,
+      "scene": "Your device asks a recursive resolver",
+      "heading": "Ask a recursive resolver",
+      "annotation": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+      "subtitle": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+      "claim_ids": [
+        "stub-resolver"
+      ],
+      "source_ids": [
+        "rfc8499"
+      ],
+      "key_terms": [
+        "DNS",
+        "stub",
+        "recursive",
+        "resolver"
+      ]
+    },
+    {
+      "start": 11.321,
+      "end": 20.83,
+      "scene": "Check the cache and its TTL",
+      "heading": "Check the cache first",
+      "annotation": "A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "The resolver checks its cache first. A fresh record can answer immediately; its TTL tells the resolver when to discard it.",
+      "subtitle": "The resolver checks its cache first. A fresh record can answer immediately; its TTL tells the resolver when to discard it.",
+      "claim_ids": [
+        "cache-and-ttl"
+      ],
+      "source_ids": [
+        "rfc1034",
+        "rfc1035"
+      ],
+      "key_terms": [
+        "cache",
+        "TTL"
+      ]
+    },
+    {
+      "start": 20.83,
+      "end": 31.245,
+      "scene": "Follow DNS referrals",
+      "heading": "Follow the referrals",
+      "annotation": "On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "On a cache miss, the resolver follows referrals. It asks the root first, then the right top-level domain, then the authoritative servers.",
+      "subtitle": "On a cache miss, the resolver follows referrals. It asks the root first, then the right top-level domain, then the authoritative servers.",
+      "claim_ids": [
+        "referral-chain"
+      ],
+      "source_ids": [
+        "rfc1034"
+      ],
+      "key_terms": [
+        "root",
+        "referrals",
+        "domain",
+        "authoritative"
+      ]
+    },
+    {
+      "start": 31.245,
+      "end": 39.849,
+      "scene": "Get the authoritative record",
+      "heading": "Ask the authority",
+      "annotation": "The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "The authoritative server returns the requested DNS record, such as an IPv4 A record or an IPv6 AAAA record.",
+      "subtitle": "The authoritative server returns the requested DNS record, such as an IPv4 A record or an IPv6 AAAA record.",
+      "claim_ids": [
+        "authoritative-record"
+      ],
+      "source_ids": [
+        "rfc1034",
+        "rfc1035",
+        "rfc3596"
+      ],
+      "key_terms": [
+        "DNS",
+        "IPv4",
+        "IPv6",
+        "AAAA"
+      ]
+    },
+    {
+      "start": 39.849,
+      "end": 50.264,
+      "scene": "Return and cache the answer",
+      "heading": "Return it. Cache it.",
+      "annotation": "The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "The resolver sends the answer back and caches it only while its TTL remains valid. A later lookup can skip the upstream trip.",
+      "subtitle": "The resolver sends the answer back and caches it only while its TTL remains valid. A later lookup can skip the upstream trip.",
+      "claim_ids": [
+        "return-and-cache"
+      ],
+      "source_ids": [
+        "rfc1034",
+        "rfc1035"
+      ],
+      "key_terms": [
+        "cache",
+        "TTL"
+      ]
+    },
+    {
+      "start": 50.264,
+      "end": 60.679,
+      "scene": "The takeaway",
+      "heading": "The key takeaway",
+      "annotation": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect. Save this for your next systems design review.",
+      "subtitle": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect. Save this for your next systems design review.",
+      "claim_ids": [
+        "stub-resolver",
+        "cache-and-ttl",
+        "referral-chain",
+        "authoritative-record",
+        "return-and-cache"
+      ],
+      "source_ids": [
+        "rfc1034",
+        "rfc1035",
+        "rfc3596",
+        "rfc8499"
+      ],
+      "key_terms": [
+        "DNS",
+        "stub",
+        "recursive",
+        "resolver",
+        "cache"
+      ]
+    }
+  ]
+}

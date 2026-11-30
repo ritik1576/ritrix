@@ -1,0 +1,26 @@
+{
+  "provider": "elevenlabs",
+  "voiceIdEnvironmentVariable": "ELEVENLABS_VOICE_ID",
+  "apiKeyEnvironmentVariable": "ELEVENLABS_API_KEY",
+  "model": "eleven_multilingual_v2",
+  "speed": 0.85,
+  "targetWordsPerMinute": {
+    "minimum": 125,
+    "maximum": 140,
+    "measurement": "script words divided by measured generated narration duration, including pauses"
+  },
+  "pausesMs": {
+    "sentenceRange": [400, 600],
+    "sentenceDefault": 500,
+    "conceptRange": [700, 1000],
+    "conceptDefault": 850,
+    "sceneBoundaryUsesConceptPause": true
+  },
+  "outputFormat": "pcm_24000",
+  "timing": {
+    "measureGeneratedAudio": true,
+    "alignScenesAndSubtitlesToGeneratedAudio": true,
+    "fixedVideoDurationSeconds": null,
+    "finalHoldSecondsDefault": 2.4
+  }
+}

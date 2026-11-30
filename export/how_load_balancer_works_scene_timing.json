@@ -1,0 +1,316 @@
+{
+  "title": "How a Load Balancer Works",
+  "provider": "voicestudio",
+  "model": "omnivoice",
+  "voiceId": "2354abd1",
+  "language": "en",
+  "speed": 0.92,
+  "audioFile": "how_load_balancer_works_voiceover_normalized.wav",
+  "audioDuration": 28.571041666666666,
+  "finalHoldSeconds": 2.4,
+  "videoDuration": 30.971041666666665,
+  "frameRate": 30,
+  "resolution": "1080x1920",
+  "subtitleStyle": {
+    "fontSize": 38.0,
+    "maxLines": 2,
+    "maxPhraseWords": 6,
+    "minPhraseWords": 3,
+    "wrapCharacters": 42,
+    "fadeSeconds": 0.12
+  },
+  "sceneTimings": [
+    {
+      "sceneIndex": 0,
+      "scene": "One server gets every hit",
+      "start": 0.0,
+      "end": 4.322,
+      "narrationStart": 0.824,
+      "narrationEnd": 3.76,
+      "baselineStart": 0.0,
+      "baselineEnd": 4.2
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "Meet the load balancer",
+      "start": 4.322,
+      "end": 7.563,
+      "narrationStart": 4.322,
+      "narrationEnd": 6.92,
+      "baselineStart": 4.2,
+      "baselineEnd": 8.5
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "One entry point",
+      "start": 7.563,
+      "end": 10.081,
+      "narrationStart": 7.563,
+      "narrationEnd": 9.56,
+      "baselineStart": 8.5,
+      "baselineEnd": 12.0
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Round-robin distribution",
+      "start": 10.081,
+      "end": 14.202,
+      "narrationStart": 10.081,
+      "narrationEnd": 13.74,
+      "baselineStart": 12.0,
+      "baselineEnd": 16.4
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Shared traffic",
+      "start": 14.202,
+      "end": 17.983,
+      "narrationStart": 14.202,
+      "narrationEnd": 17.38,
+      "baselineStart": 16.4,
+      "baselineEnd": 21.0
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "Health check and failover",
+      "start": 17.983,
+      "end": 21.105,
+      "narrationStart": 17.983,
+      "narrationEnd": 20.422,
+      "baselineStart": 21.0,
+      "baselineEnd": 26.0
+    },
+    {
+      "sceneIndex": 6,
+      "scene": "Traffic continues",
+      "start": 21.105,
+      "end": 23.889000000000003,
+      "narrationStart": 21.105,
+      "narrationEnd": 22.963,
+      "baselineStart": 26.0,
+      "baselineEnd": 31.5
+    },
+    {
+      "sceneIndex": 7,
+      "scene": "Takeaway and personal branding",
+      "start": 23.889000000000003,
+      "end": 28.571041666666666,
+      "narrationStart": 23.889000000000003,
+      "narrationEnd": 28.248,
+      "baselineStart": 31.5,
+      "baselineEnd": 36.0
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.7839999999999999,
+      "end": 2.675,
+      "lines": [
+        "A traffic spike can pin every"
+      ],
+      "keywords": [
+        "traffic"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 2.695,
+      "end": 3.88,
+      "lines": [
+        "request to one server."
+      ],
+      "keywords": [
+        "request",
+        "server"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 4.282,
+      "end": 5.853000000000001,
+      "lines": [
+        "A load balancer sits in front"
+      ],
+      "keywords": [
+        "load",
+        "balancer"
+      ],
+      "sceneIndex": 1
+    },
+    {
+      "start": 5.873,
+      "end": 7.04,
+      "lines": [
+        "of a healthy server pool."
+      ],
+      "keywords": [
+        "healthy",
+        "server"
+      ],
+      "sceneIndex": 1
+    },
+    {
+      "start": 7.523,
+      "end": 8.794,
+      "lines": [
+        "It directs each request"
+      ],
+      "keywords": [
+        "request"
+      ],
+      "sceneIndex": 2
+    },
+    {
+      "start": 8.814,
+      "end": 9.68,
+      "lines": [
+        "to a healthy server."
+      ],
+      "keywords": [
+        "healthy",
+        "server"
+      ],
+      "sceneIndex": 2
+    },
+    {
+      "start": 10.041,
+      "end": 10.985,
+      "lines": [
+        "For this demo,"
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 11.046000000000001,
+      "end": 12.655000000000001,
+      "lines": [
+        "round robin takes turns"
+      ],
+      "keywords": [
+        "round",
+        "robin"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 12.675,
+      "end": 13.86,
+      "lines": [
+        "choosing a healthy server."
+      ],
+      "keywords": [
+        "healthy",
+        "server"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 14.162,
+      "end": 15.729999999999999,
+      "lines": [
+        "Requests spread out evenly,"
+      ],
+      "keywords": [
+        "requests"
+      ],
+      "sceneIndex": 4
+    },
+    {
+      "start": 15.912,
+      "end": 17.5,
+      "lines": [
+        "so no one server gets buried."
+      ],
+      "keywords": [
+        "server"
+      ],
+      "sceneIndex": 4
+    },
+    {
+      "start": 17.943,
+      "end": 18.60611111111111,
+      "lines": [
+        "A health check catches a failure"
+      ],
+      "keywords": [
+        "health",
+        "failure"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 18.62611111111111,
+      "end": 20.542,
+      "lines": [
+        "and removes that server from rotation."
+      ],
+      "keywords": [
+        "server",
+        "rotation"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 21.065,
+      "end": 22.479000000000003,
+      "lines": [
+        "Healthy servers keep carrying"
+      ],
+      "keywords": [
+        "healthy",
+        "servers"
+      ],
+      "sceneIndex": 6
+    },
+    {
+      "start": 22.499000000000002,
+      "end": 23.083000000000002,
+      "lines": [
+        "the incoming traffic."
+      ],
+      "keywords": [
+        "incoming",
+        "traffic"
+      ],
+      "sceneIndex": 6
+    },
+    {
+      "start": 23.849000000000004,
+      "end": 25.174000000000003,
+      "lines": [
+        "One entry point."
+      ],
+      "keywords": [],
+      "sceneIndex": 7
+    },
+    {
+      "start": 25.375000000000004,
+      "end": 26.158,
+      "lines": [
+        "Shared load."
+      ],
+      "keywords": [
+        "shared",
+        "load"
+      ],
+      "sceneIndex": 7
+    },
+    {
+      "start": 26.983000000000004,
+      "end": 28.368000000000002,
+      "lines": [
+        "Follow Ritik for more."
+      ],
+      "keywords": [],
+      "sceneIndex": 7
+    }
+  ],
+  "alignment": "VoiceStudio Whisper word timestamps mapped to the approved TTS input",
+  "wordAlignment": {
+    "scriptWords": 78,
+    "exactASRMatches": 70,
+    "interpolatedASRReplacements": 8,
+    "asrTranscript": "A traffic spike can pin every request to one server. A load balancer sits in front of a healthy server pool. It directs each request to a healthy server. For this demo, Round Robin takes turns choosing a healthy server. Dequirk spread out evenly, so no one server gets buried. A healthy server's that-sir server from rotation. Healthy servers keep carrying the income. One entry point. Shared load. Follow Rittich for more."
+  }
+}

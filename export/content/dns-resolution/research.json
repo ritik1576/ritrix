@@ -1,0 +1,241 @@
+{
+  "topic": "How DNS Resolution Works",
+  "researchedAt": "2026-11-30",
+  "sources": [
+    {
+      "id": "rfc1034",
+      "title": "RFC 1034: Domain Names — Concepts and Facilities",
+      "publisher": "RFC Editor / IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+      "sourceType": "rfc",
+      "sections": [
+        "4.3.2",
+        "5.3.1",
+        "5.3.3"
+      ],
+      "published": "1987-11"
+    },
+    {
+      "id": "rfc1035",
+      "title": "RFC 1035: Domain Names — Implementation and Specification",
+      "publisher": "RFC Editor / IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc1035.html",
+      "sourceType": "rfc",
+      "sections": [
+        "3.2.1",
+        "3.4.1",
+        "4.1.3"
+      ],
+      "published": "1987-11"
+    },
+    {
+      "id": "rfc8499",
+      "title": "RFC 8499: DNS Terminology",
+      "publisher": "RFC Editor / IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc8499.html",
+      "sourceType": "rfc",
+      "sections": [
+        "3: Stub Resolver",
+        "3: Recursive Resolver"
+      ],
+      "published": "2019-01"
+    },
+    {
+      "id": "rfc3596",
+      "title": "RFC 3596: DNS Extensions to Support IP Version 6",
+      "publisher": "RFC Editor / IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc3596.html",
+      "sourceType": "rfc",
+      "sections": [
+        "2.1: AAAA record"
+      ],
+      "published": "2003-10"
+    }
+  ],
+  "claims": [
+    {
+      "id": "stub-resolver",
+      "concept": "Your device asks a recursive resolver",
+      "heading": "Ask a recursive resolver",
+      "verifiedFact": "A stub resolver cannot complete all resolution itself and generally depends on a recursive resolver.",
+      "plainLanguage": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+      "narration": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+      "keyTerms": [
+        "DNS",
+        "stub",
+        "recursive",
+        "resolver"
+      ],
+      "sourceIds": [
+        "rfc8499"
+      ],
+      "visualTags": [
+        "client",
+        "resolver",
+        "query",
+        "packet",
+        "heading"
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "Your device's stub resolver asks",
+          "target": "Recursive Resolver"
+        },
+        {
+          "action": "show_component",
+          "anchorPhrase": "recursive resolver to finish",
+          "target": "Recursive Resolver"
+        }
+      ]
+    },
+    {
+      "id": "cache-and-ttl",
+      "concept": "Check the cache and its TTL",
+      "heading": "Check the cache first",
+      "verifiedFact": "A resolver can return locally cached information. A resource record's TTL specifies how long cached data may be kept before it should be discarded.",
+      "plainLanguage": "A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.",
+      "narration": "The resolver checks its cache first. A fresh record can answer immediately; its TTL tells the resolver when to discard it.",
+      "keyTerms": [
+        "cache",
+        "TTL"
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035"
+      ],
+      "visualTags": [
+        "resolver",
+        "cache",
+        "highlight",
+        "key_term",
+        "heading"
+      ],
+      "visualEvents": [
+        {
+          "action": "highlight",
+          "anchorPhrase": "A fresh record can answer immediately",
+          "target": "Cache hit"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "its TTL tells the",
+          "target": "TTL"
+        }
+      ]
+    },
+    {
+      "id": "referral-chain",
+      "concept": "Follow DNS referrals",
+      "heading": "Follow the referrals",
+      "verifiedFact": "When a resolver lacks the answer, it selects name servers and follows delegations to servers closer to the requested name, repeating the process as needed.",
+      "plainLanguage": "On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.",
+      "narration": "On a cache miss, the resolver follows referrals. It asks the root first, then the right top-level domain, then the authoritative servers.",
+      "keyTerms": [
+        "root",
+        "referrals",
+        "domain",
+        "authoritative"
+      ],
+      "sourceIds": [
+        "rfc1034"
+      ],
+      "visualTags": [
+        "resolver",
+        "nameserver",
+        "referral",
+        "packet",
+        "heading"
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "It asks the root first",
+          "target": "Root Name Server"
+        },
+        {
+          "action": "send_packet",
+          "anchorPhrase": "then the right top-level domain",
+          "target": "TLD Name Server"
+        }
+      ]
+    },
+    {
+      "id": "authoritative-record",
+      "concept": "Get the authoritative record",
+      "heading": "Ask the authority",
+      "verifiedFact": "The authoritative zone data contains the resource records for names in that zone. DNS A records carry IPv4 addresses and AAAA records carry IPv6 addresses.",
+      "plainLanguage": "The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.",
+      "narration": "The authoritative server returns the requested DNS record, such as an IPv4 A record or an IPv6 AAAA record.",
+      "keyTerms": [
+        "DNS",
+        "IPv4",
+        "IPv6",
+        "AAAA"
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035",
+        "rfc3596"
+      ],
+      "visualTags": [
+        "authority",
+        "nameserver",
+        "response",
+        "packet",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "returns the requested DNS record",
+          "target": "Recursive Resolver"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "an IPv6 AAAA record",
+          "target": "AAAA"
+        }
+      ]
+    },
+    {
+      "id": "return-and-cache",
+      "concept": "Return and cache the answer",
+      "heading": "Return it. Cache it.",
+      "verifiedFact": "The resolver returns an answer to the client and may cache received data while its TTL is valid; RFC 1034 specifies caching a response when the TTL is greater than zero.",
+      "plainLanguage": "The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers.",
+      "narration": "The resolver sends the answer back and caches it only while its TTL remains valid. A later lookup can skip the upstream trip.",
+      "keyTerms": [
+        "cache",
+        "TTL"
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035"
+      ],
+      "visualTags": [
+        "client",
+        "resolver",
+        "cache",
+        "response",
+        "packet",
+        "highlight",
+        "key_term",
+        "heading"
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "The resolver sends the answer back",
+          "target": "Client"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "while its TTL",
+          "target": "TTL"
+        }
+      ]
+    }
+  ]
+}

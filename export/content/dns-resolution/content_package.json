@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "packageId": "dns-resolution",
+  "topic": "How DNS Resolution Works",
+  "category": "Networking and Web Infrastructure",
+  "targetAudience": "Early-career software developers who understand URLs and HTTP but are new to DNS internals",
+  "difficulty": "beginner",
+  "platforms": [
+    "linkedin",
+    "instagram_reels",
+    "youtube_shorts"
+  ],
+  "generatedAt": "2026-11-30T10:01:16.235642+00:00",
+  "estimatedVideoDurationSeconds": 60.679,
+  "actualVideoDurationSeconds": null,
+  "files": {
+    "topicRequest": "topic_request.json",
+    "research": "research.json",
+    "videoContent": "video_content.json",
+    "storyboard": "storyboard.json",
+    "platformAssets": "platform_assets.json",
+    "review": "review.md"
+  },
+  "approval": {
+    "status": "pending",
+    "requiredScopes": [
+      "script",
+      "storyboard"
+    ],
+    "approvedBy": null,
+    "approvedAt": null,
+    "approvedFileHashes": {}
+  }
+}

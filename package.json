@@ -1,7 +1,7 @@
 {
   "name": "viral-reel-studio",
   "version": "1.0.0",
-  "description": "Zero-Cost Automated Tech Reel & LinkedIn Video Studio powered by Google Antigravity, HyperFrames, FFmpeg, Whisper & Edge-TTS",
+  "description": "Automated technical video studio with Engineering Whiteboard motion, ElevenLabs narration, and audio-aligned subtitles",
   "main": "engine/index.js",
   "scripts": {
     "engine": "python3 engine/run.py",

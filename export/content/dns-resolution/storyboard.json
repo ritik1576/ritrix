@@ -1,0 +1,750 @@
+{
+  "visualSystem": "engineering_whiteboard",
+  "rendererIndependent": true,
+  "renderer": "Resolve component IDs through the existing motion library and selected renderer adapter.",
+  "scenes": [
+    {
+      "sceneIndex": 0,
+      "scene": "The name-to-address question",
+      "heading": "A name isn't an address",
+      "annotation": "You type a website name. What finds its address before the page opens?",
+      "visualTemplate": "client_to_resolver",
+      "visualTags": [
+        "client",
+        "resolver",
+        "query",
+        "packet",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "You type a website name",
+          "target": "Your device asks a recursive resolver"
+        }
+      ],
+      "sourceIds": [
+        "rfc8499"
+      ]
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "Your device asks a recursive resolver",
+      "heading": "Ask a recursive resolver",
+      "annotation": "Your device's stub resolver asks a recursive resolver to finish the lookup.",
+      "visualTemplate": "client_to_resolver",
+      "visualTags": [
+        "client",
+        "resolver",
+        "query",
+        "packet",
+        "heading"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "Your device's stub resolver asks",
+          "target": "Recursive Resolver"
+        },
+        {
+          "action": "show_component",
+          "anchorPhrase": "recursive resolver to finish",
+          "target": "Recursive Resolver"
+        }
+      ],
+      "sourceIds": [
+        "rfc8499"
+      ]
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "Check the cache and its TTL",
+      "heading": "Check the cache first",
+      "annotation": "A fresh cached record can answer immediately; its TTL tells the resolver when to discard it.",
+      "visualTemplate": "resolver_cache_check",
+      "visualTags": [
+        "resolver",
+        "cache",
+        "highlight",
+        "key_term",
+        "heading"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "server_iso",
+        "marker_highlight",
+        "underline"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "highlight",
+          "anchorPhrase": "A fresh record can answer immediately",
+          "target": "Cache hit"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "its TTL tells the",
+          "target": "TTL"
+        }
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035"
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Follow DNS referrals",
+      "heading": "Follow the referrals",
+      "annotation": "On a cache miss, the resolver follows referrals from the DNS root toward the domain's delegated servers.",
+      "visualTemplate": "hierarchical_referral_flow",
+      "visualTags": [
+        "resolver",
+        "nameserver",
+        "referral",
+        "packet",
+        "heading"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "server_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "It asks the root first",
+          "target": "Root Name Server"
+        },
+        {
+          "action": "send_packet",
+          "anchorPhrase": "then the right top-level domain",
+          "target": "TLD Name Server"
+        }
+      ],
+      "sourceIds": [
+        "rfc1034"
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Get the authoritative record",
+      "heading": "Ask the authority",
+      "annotation": "The authoritative server returns the requested record, such as an IPv4 A record or an IPv6 AAAA record.",
+      "visualTemplate": "hierarchical_referral_flow",
+      "visualTags": [
+        "authority",
+        "nameserver",
+        "response",
+        "packet",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "returns the requested DNS record",
+          "target": "Recursive Resolver"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "an IPv6 AAAA record",
+          "target": "AAAA"
+        }
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035",
+        "rfc3596"
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "Return and cache the answer",
+      "heading": "Return it. Cache it.",
+      "annotation": "The resolver returns the answer and keeps it cached while the TTL remains valid, so a later lookup can skip upstream servers.",
+      "visualTemplate": "resolver_cache_check",
+      "visualTags": [
+        "client",
+        "resolver",
+        "cache",
+        "response",
+        "packet",
+        "highlight",
+        "key_term",
+        "heading"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "marker_highlight",
+        "underline"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "The resolver sends the answer back",
+          "target": "Client"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "while its TTL",
+          "target": "TTL"
+        }
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035"
+      ]
+    },
+    {
+      "sceneIndex": 6,
+      "scene": "The takeaway",
+      "heading": "The key takeaway",
+      "annotation": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+      "visualTemplate": "hierarchical_referral_flow",
+      "visualTags": [
+        "client",
+        "resolver",
+        "query",
+        "packet",
+        "heading",
+        "cache",
+        "highlight",
+        "key_term",
+        "nameserver",
+        "referral",
+        "authority",
+        "response"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "highlight",
+          "anchorPhrase": "DNS turns names into addresses",
+          "target": "Key takeaway"
+        }
+      ],
+      "sourceIds": [
+        "rfc1034",
+        "rfc1035",
+        "rfc3596",
+        "rfc8499"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dns-resolution",
+  "topic": "How DNS Resolution Works",
+  "category": "Networking and Web Infrastructure",
+  "targetAudience": "Early-career software developers who understand URLs and HTTP but are new to DNS internals",
+  "difficulty": "beginner",
+  "platforms": ["linkedin", "instagram_reels", "youtube_shorts"],
+  "seriesId": "networking-explained",
+  "episodeId": "dns-resolution-01",
+  "linkedinMode": "episode_linked",
+  "claimOrder": ["stub-resolver", "cache-and-ttl", "referral-chain", "authoritative-record", "return-and-cache"],
+  "hook": "You type a website name. What finds its address before the page opens?",
+  "takeaway": "DNS turns names into addresses through a hierarchy and caching. Then your browser can connect.",
+  "callToAction": "Save this for your next systems design review.",
+  "discussionPrompt": "Where have you seen DNS caching help—or cause a stale-record surprise?",
+  "brand": "Ritik"
+}

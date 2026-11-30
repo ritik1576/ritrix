@@ -1,0 +1,23 @@
+SCENE 1: One server gets every hit
+A traffic spike can pin every request to one server.
+
+SCENE 2: Meet the load balancer
+A load balancer sits in front of a healthy server pool.
+
+SCENE 3: One entry point
+It directs each request to a healthy server.
+
+SCENE 4: Round-robin distribution
+For this demo, round robin takes turns choosing a healthy server.
+
+SCENE 5: Shared traffic
+Requests spread out evenly, so no one server gets buried.
+
+SCENE 6: Health check and failover
+A health check catches a failure and removes that server from rotation.
+
+SCENE 7: Traffic continues
+Healthy servers keep carrying the incoming traffic.
+
+SCENE 8: Takeaway and personal branding
+One entry point. Shared load. Follow Ritik for more.

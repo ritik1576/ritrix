@@ -1,0 +1,14 @@
+{
+  "integrated_loudness_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "true_peak_safety_margin_db": 0.5,
+  "limiter_lookahead_ms": 5.0,
+  "limiter_release_ms": 80.0,
+  "measurement_block_ms": 400.0,
+  "measurement_step_ms": 100.0,
+  "k_weighting_rate_hz": 48000,
+  "loudness_gate_absolute_lufs": -70.0,
+  "loudness_gate_relative_lu": 10.0,
+  "true_peak_oversample_factor": 4,
+  "true_peak_sinc_radius": 16
+}

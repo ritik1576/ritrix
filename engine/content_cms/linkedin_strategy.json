@@ -1,0 +1,24 @@
+{
+  "platform": "linkedin",
+  "contentMix": {
+    "technical_education": 0.4,
+    "engineering_insights": 0.3,
+    "professional_experience": 0.2,
+    "build_in_public": 0.1
+  },
+  "contentModes": ["episode_linked", "independent"],
+  "formats": ["text_post", "whiteboard_infographic", "pdf_carousel", "technical_video"],
+  "requiredFields": ["hook", "caption", "discussionPrompt", "hashtags"],
+  "experienceEvidencePolicy": {
+    "appliesTo": ["professional_experience", "build_in_public"],
+    "userSuppliedEvidenceRequired": true,
+    "mustNeverInvent": ["projects", "achievements", "personal stories", "metrics", "outcomes"]
+  },
+  "publishing": {
+    "mode": "manual",
+    "automaticPostingEnabled": false,
+    "automaticCommentingEnabled": false,
+    "automaticLikingEnabled": false,
+    "automaticMessagingEnabled": false
+  }
+}

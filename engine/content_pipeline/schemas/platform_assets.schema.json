@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ritworkspace.local/schemas/platform-assets.schema.json",
+  "title": "Platform-specific content assets",
+  "type": "object",
+  "required": ["topic"],
+  "properties": {
+    "topic": {"type": "string"},
+    "linkedin": {
+      "type": "object",
+      "required": ["contentStrategy", "postMode", "formats"],
+      "properties": {
+        "contentStrategy": {"enum": ["technical_education", "engineering_insights", "professional_experience", "build_in_public"]},
+        "postMode": {"enum": ["episode_linked", "independent"]},
+        "seriesId": {"type": ["string", "null"]},
+        "episodeId": {"type": ["string", "null"]},
+        "formats": {
+          "type": "object",
+          "required": ["text_post", "whiteboard_infographic", "pdf_carousel", "technical_video"],
+          "properties": {
+            "text_post": {"type": "object", "required": ["hook", "caption", "discussionPrompt", "hashtags"]},
+            "whiteboard_infographic": {"type": "object", "required": ["title", "hook", "caption", "discussionPrompt", "hashtags", "keyPoints", "componentIds"]},
+            "pdf_carousel": {"type": "object", "required": ["hook", "caption", "discussionPrompt", "hashtags", "slides"]},
+            "technical_video": {"type": "object", "required": ["scriptRef", "storyboardRef", "hook", "caption", "discussionPrompt", "hashtags"]}
+          }
+        }
+      }
+    },
+    "instagram_reels": {"type": "object", "required": ["sequenceMode", "episodeTitle", "caption", "description", "hashtags"]},
+    "youtube_shorts": {"type": "object", "required": ["title", "description", "hashtags"]}
+  }
+}

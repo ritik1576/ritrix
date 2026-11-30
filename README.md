@@ -1,78 +1,80 @@
-# 🎬 Viral Reel Studio
+# Technical Education Content Studio
 
-> **Zero-Cost Automated Video Engine** for high-retention tech videos, LinkedIn carousels, and Instagram Reels.  
-> Built with **Google Antigravity**, **HyperFrames motion design**, **Edge-TTS**, and **Whisper**.
+This repository contains the approved Engineering Whiteboard motion system,
+voiceover/subtitle pipeline, renderers, and a source-linked content production
+workflow. Content generation is data-driven and separate from visual rendering.
 
----
+## Project map
 
-## 🏗️ Studio Architecture
+- `style-reference/`: approved design references and style configuration.
+- `engine/motion/`: Engineering Whiteboard theme, Excalifont-based visual
+  components, and motion guidelines.
+- `engine/renderer/`: existing video and whiteboard rendering implementations.
+- `engine/voice/`: approved ElevenLabs configuration, audio normalization,
+  transcription, subtitle timing, and narration guidelines.
+- `engine/content_pipeline/`: topic/research schemas, component selection,
+  platform draft generation, review approval, and manual narration import.
+- `engine/content_cms/`: SQLite content ledger for per-platform versions,
+  approvals, schedules, manual publishing records, and metrics.
+- `export/`: generated content packages and rendered deliverables.
+- `tmp/previews/`: disposable experimental frame grabs and preview renders.
+- `tmp/render-cache/`: disposable renderer intermediates and caches.
 
-```
-viral-reel-studio/
-├── raw-footage/         # 📹 Raw screen recordings & screen captures (.mov, .mp4)
-│   └── chatgpt_transformer_raw.mov
-├── style-reference/     # 🎨 Aesthetic benchmarks, colors, fonts & editing rules
-│   ├── README.md        # Style guide specifications
-│   └── style_guide.json # Machine-readable config (dimensions, hex colors, fonts)
-├── export/              # 🚀 Production-ready exported videos
-│   ├── chatgpt-transformer-linkedin.mp4 (Dynamic zoom, Lo-Fi beat, 26s)
-│   ├── load-balancing-linkedin.mp4
-│   └── google-maps-astar.mp4
-├── engine/              # ⚙️ Automated Video Engine & Templates
-│   ├── run.py           # Master automation coordinator
-│   ├── templates/       # 3D Blueprint & Bento motion templates
-│   │   └── bento_blueprint.html
-│   ├── voice/           # Edge-TTS Neural Voice generator (Hindi/Hinglish/English)
-│   │   └── generate_voice.py
-│   ├── subtitles/       # Whisper word-level timed captions
-│   └── renderer/        # Hardware-accelerated compositor & encoder
-├── package.json         # Studio project manifest
-└── .venv/               # Isolated Python environment for zero-cost AI tools
-```
+## Generate a review package
 
----
+Copy the DNS request and research brief in
+`engine/content_pipeline/requests/`, replace them with a topic and sourced
+claims, then run:
 
-## 🛠️ The 4 Free Tools (₹0 / $0 Cost Stack)
-
-| Tool | Purpose | Status |
-|---|---|---|
-| **HyperFrames** | 3D blueprint grids, Bento Box cards, floating UI mockups | ✅ Configured in `engine/templates/` |
-| **FFmpeg / AVFoundation** | Hardware-accelerated video decoding, pan & zoom, audio blending | ✅ Integrated |
-| **Whisper** | Subtitle word-timing generator for animated kinetic captions | ✅ Configured |
-| **Edge-TTS** | Free, zero-API-key neural voices (`hi-IN-MadhurNeural`, `en-US-ChristopherNeural`) | ✅ Installed in `.venv` & active |
-
----
-
-## 🚀 How to Use
-
-### 1. Trigger via Antigravity Prompt (Recommended)
-Just prompt Antigravity:
-```text
-"Setup Video Engine on <Topic>"
-```
-Example:
-> *"Setup Video Engine on: How Docker Networking works"*
-
-Antigravity will automatically:
-1. Generate the script and neural voiceover with Edge-TTS.
-2. Align animated kinetic captions with word-level highlights.
-3. Apply the 3D Blueprint & Bento Box visual layout.
-4. Render the storyboard preview and export the final video to `export/`.
-
-### 2. Manual CLI Generation
-```bash
-# Generate voiceover for a topic in Hindi (Madhur Neural)
-python3 engine/voice/generate_voice.py --text "ChatGPT sentence nahi sochta..." --out export/voice.mp3 --voice hi-male
-
-# Run studio pipeline status & inspection
-python3 engine/run.py
+```sh
+python3 engine/content_pipeline/generate_content.py \
+  --request engine/content_pipeline/requests/<slug>_request.json \
+  --research engine/content_pipeline/requests/<slug>_research.json \
+  --output export/content/<slug>
 ```
 
----
+Review the script and storyboard. Production requires approval of both:
 
-## 🎨 Aesthetic & Brand Standard
-- **Creator**: Ritik ([linkedin.com/in/ritik1842ba22a](https://www.linkedin.com/in/ritik1842ba22a/))
-- **Palette**: Dark Blueprint `#090D16`, Vibrant Red Highlight `#EF4444`, Electric Cyan `#38BDF8`, Neon Purple `#A855F7`.
-- **Target Formats**:
-  - **LinkedIn**: 1080 × 1350 (4:5 vertical)
-  - **Reels / Shorts**: 1080 × 1920 (9:16 vertical)
+```sh
+python3 engine/content_pipeline/manage_content.py approve \
+  --package export/content/<slug> --approver "Reviewer Name" \
+  --approve-script --approve-storyboard
+```
+
+After approval, import manually supplied narration with
+`engine/content_pipeline/import_audio.py`. This uses the existing normalization,
+timing, and subtitle pipeline. The audio duration sets production scene timing.
+ElevenLabs credentials are not required for manual imports.
+
+## Platform content and publishing
+
+Instagram and LinkedIn share the research package but generate independent
+platform drafts and schedules. LinkedIn supports episode-linked or independent
+posts in four formats; its content mix and evidence policy are documented in
+`engine/content_cms/README.md`. Personal experience and build-in-public drafts
+require experience details supplied by Ritik.
+
+Publishing is manual. The CMS does not post, comment, like, or message. See
+`engine/content_pipeline/README.md`, `engine/content_cms/README.md`, and
+`engine/ARCHITECTURE.md` for the production flow and CLI.
+
+## Design and rendering
+
+The approved Engineering Whiteboard theme, type, palette, existing isometric
+objects, motion components, and rendering infrastructure remain the source of
+truth. Generated storyboards refer to those existing assets and are renderer
+independent; the chosen renderer must support their component set.
+
+## Asset placement
+
+- Approved recordings, illustrations, and samples stay in `references/` or
+  `style-reference/`; do not put experiments there.
+- Active scripts, curriculum, and reusable content records stay under
+  `engine/content/`, `engine/content_pipeline/`, and `engine/content_cms/`.
+- New approved production deliverables go in `export/final/<project-slug>/`.
+  Older root-level exports remain in place when documentation or active code
+  references them.
+- Experimental previews and intermediate render files go under `tmp/previews/`
+  and `tmp/render-cache/`; both are Git-ignored. Retired preview renderers may
+  still write to legacy `export/preview*` directories, which are retained
+  until those output references are migrated deliberately.

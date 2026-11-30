@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ritworkspace.local/schemas/content-package.schema.json",
+  "title": "Content package and approval gate",
+  "type": "object",
+  "required": ["schemaVersion", "packageId", "topic", "category", "targetAudience", "difficulty", "platforms", "generatedAt", "files", "approval"],
+  "properties": {
+    "schemaVersion": {"type": "integer", "const": 1},
+    "packageId": {"type": "string"},
+    "topic": {"type": "string"},
+    "category": {"type": "string"},
+    "targetAudience": {"type": "string"},
+    "difficulty": {"enum": ["beginner", "intermediate", "advanced"]},
+    "platforms": {"type": "array", "items": {"enum": ["linkedin", "instagram_reels", "youtube_shorts"]}},
+    "generatedAt": {"type": "string", "format": "date-time"},
+    "estimatedVideoDurationSeconds": {"type": "number", "exclusiveMinimum": 0},
+    "actualVideoDurationSeconds": {"type": ["number", "null"]},
+    "files": {"type": "object"},
+    "approval": {
+      "type": "object",
+      "required": ["status", "requiredScopes", "approvedBy", "approvedAt", "approvedFileHashes"],
+      "properties": {
+        "status": {"enum": ["pending", "approved", "rejected"]},
+        "requiredScopes": {"type": "array", "items": {"enum": ["script", "storyboard"]}},
+        "approvedBy": {"type": ["string", "null"]},
+        "approvedAt": {"type": ["string", "null"]},
+        "approvedFileHashes": {"type": "object", "additionalProperties": {"type": "string"}}
+      }
+    }
+  }
+}

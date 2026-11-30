@@ -23,6 +23,10 @@ This folder contains style references, visual benchmarks, and editing guidelines
 
 ## 📐 Layout & Motion Rules
 
+For narration-led Engineering Whiteboard explainers, use the shared
+[`engine/motion/MOTION_GUIDELINES.md`](../engine/motion/MOTION_GUIDELINES.md)
+rules for voice pacing, pauses, audio-derived scene timing, and duration.
+
 1. **Aspect Ratios**:
    - **LinkedIn**: 4:5 vertical (`1080 × 1350`) — highest feed real-estate without black bars.
    - **Instagram Reels / YouTube Shorts**: 9:16 vertical (`1080 × 1920`).
@@ -42,6 +46,6 @@ This folder contains style references, visual benchmarks, and editing guidelines
      - Emphasized words / quotes: Italic Serif (`Georgia Italic` / `Playfair Display`) enclosed in red/cyan highlight pills.
 
 5. **Retention & Pacing**:
-   - Total video length: **25 to 35 seconds**.
+   - Let total length follow measured narration plus the closing hold; do not force a 30-second duration.
    - Beat changes every 3–4 seconds (pan, zoom, card reveal, text switch).
    - Dynamic pan & zoom on mobile details (never show unreadable desktop UI).
