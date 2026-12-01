@@ -2,21 +2,21 @@
   "slug": "system-design-s01e02",
   "title": "Turn Product Requests into Requirements",
   "format": "vertical educational short-form video",
-  "duration_seconds": 87.396,
+  "duration_seconds": 100.075,
   "frame_rate": 30,
   "resolution": "1080x1920",
   "duration_is_estimate": true,
   "duration_note": "Estimate only. Measured imported narration replaces this duration and the estimated scene boundaries.",
   "scenes": [
     {
-      "start": 0.0,
-      "end": 8.604,
+      "start": 0,
+      "end": 13.585,
       "scene": "Opening hook",
-      "heading": "“Fast” is not a requirement.",
+      "heading": "How fast is fast?",
       "annotation": "What would you build, measure and test?",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
-      "subtitle": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+      "voiceover": "Your client says, \"Make the app fast and reliable.\" But how fast is fast? Welcome to Part 2 of our System Design series. Let's continue with our food delivery app.",
+      "subtitle": "Your client says, \"Make the app fast and reliable.\" But how fast is fast? Welcome to Part 2 of our System Design series. Let's continue with our food delivery app.",
       "claim_ids": [],
       "source_ids": [
         "microsoft-nfr"
@@ -28,14 +28,14 @@
       ]
     },
     {
-      "start": 8.604,
-      "end": 19.019,
+      "start": 13.585,
+      "end": 25.811,
       "scene": "What must it do?",
-      "heading": "What must it do?",
+      "heading": "What should the app do?",
       "annotation": "What must it do?",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.",
-      "subtitle": "Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.",
+      "voiceover": "Users should be able to place an order, get a confirmation, and track their delivery. These are functional requirements. They tell us what the app should do.",
+      "subtitle": "Users should be able to place an order, get a confirmation, and track their delivery. These are functional requirements. They tell us what the app should do.",
       "claim_ids": [
         "functional-behavior"
       ],
@@ -49,14 +49,14 @@
       ]
     },
     {
-      "start": 19.019,
-      "end": 44.83,
+      "start": 25.811,
+      "end": 47.094,
       "scene": "What does “fast” mean?",
-      "heading": "What does “fast” mean?",
+      "heading": "How quickly should it work?",
       "annotation": "What does “fast” mean?",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.",
-      "subtitle": "Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.",
+      "voiceover": "Now, how quickly should the app confirm an order? Let's use an example: ninety-nine percent of valid checkout attempts should show confirmation within two seconds, measured over the last thirty days. This is a non-functional requirement. It tells us how well the app should work.",
+      "subtitle": "Now, how quickly should the app confirm an order? Let's use an example: ninety-nine percent of valid checkout attempts should show confirmation within two seconds, measured over the last thirty days. This is a non-functional requirement. It tells us how well the app should work.",
       "claim_ids": [
         "measurable-quality"
       ],
@@ -70,14 +70,14 @@
       ]
     },
     {
-      "start": 44.83,
-      "end": 59.774,
+      "start": 47.094,
+      "end": 65.208,
       "scene": "What should a retry do?",
-      "heading": "What should a retry do?",
+      "heading": "Measure it. Set a target.",
       "annotation": "What should a retry do?",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.",
-      "subtitle": "Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.",
+      "voiceover": "The percentage we actually measure is called a service level indicator, or SLI. The target we want to achieve is called a service level objective, or SLO. Our numbers are a teaching example. Agree the real target with your team.",
+      "subtitle": "The percentage we actually measure is called a service level indicator, or SLI. The target we want to achieve is called a service level objective, or SLO. Our numbers are a teaching example. Agree the real target with your team.",
       "claim_ids": [
         "failure-criterion"
       ],
@@ -90,14 +90,14 @@
       ]
     },
     {
-      "start": 59.774,
-      "end": 72.906,
+      "start": 65.208,
+      "end": 80.604,
       "scene": "Clarify the boundaries.",
-      "heading": "Clarify the boundaries.",
+      "heading": "What if the response is lost?",
       "annotation": "Clarify the boundaries.",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.",
-      "subtitle": "Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.",
+      "voiceover": "Now imagine the payment succeeds, but the customer doesn't get a response. If they try the same checkout again, they shouldn't be charged twice. That's an acceptance criterion: a clear result we can test.",
+      "subtitle": "Now imagine the payment succeeds, but the customer doesn't get a response. If they try the same checkout again, they shouldn't be charged twice. That's an acceptance criterion: a clear result we can test.",
       "claim_ids": [
         "scope-constraints"
       ],
@@ -111,14 +111,14 @@
       ]
     },
     {
-      "start": 72.906,
-      "end": 87.396,
+      "start": 80.604,
+      "end": 100.075,
       "scene": "The takeaway",
-      "heading": "Make the goal testable.",
+      "heading": "Start with clear requirements.",
       "annotation": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against. In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
-      "subtitle": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against. In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
+      "voiceover": "Before designing a system, understand what it should do, how well it should work, and what happens when something goes wrong. In Part 3, we'll learn how to estimate traffic and storage. Follow RITRIX to learn system design, one part at a time.",
+      "subtitle": "Before designing a system, understand what it should do, how well it should work, and what happens when something goes wrong. In Part 3, we'll learn how to estimate traffic and storage. Follow RITRIX to learn system design, one part at a time.",
       "claim_ids": [
         "functional-behavior",
         "measurable-quality",

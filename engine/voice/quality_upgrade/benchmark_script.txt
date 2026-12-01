@@ -1,0 +1,5 @@
+When a customer places an order, the app sends a request to an API. The API checks the order, talks to the payment service, and saves the result in a database.
+
+For example, an SLI is the measurement we observe, such as checkout response time. An SLO is the target we agree to meet. If the database is PostgreSQL and the cache is Redis, we still explain each name clearly the first time it appears.
+
+RITRIX teaches system design with practical examples. Strong narration should sound calm, clear, and conversational from the first sentence to the last.

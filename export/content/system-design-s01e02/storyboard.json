@@ -6,9 +6,9 @@
     {
       "sceneIndex": 0,
       "scene": "Opening hook",
-      "heading": "“Fast” is not a requirement.",
+      "heading": "How fast is fast?",
       "annotation": "What would you build, measure and test?",
-      "visualTemplate": "vague_goal_question",
+      "visualTemplate": "hook_and_series_intro",
       "visualTags": [
         "client",
         "server",
@@ -110,17 +110,27 @@
           "targetId": "fast-reliable",
           "sequence": 1,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "what would you actually build",
-          "target": "hook-test",
-          "targetId": "hook-test",
+          "anchorPhrase": "Welcome to Part 2",
+          "target": "series-intro",
+          "targetId": "series-intro",
           "sequence": 2,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "food delivery app",
+          "target": "app-intro",
+          "targetId": "app-intro",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         }
       ],
@@ -128,9 +138,9 @@
         "microsoft-nfr"
       ],
       "composition": {
-        "purpose": "Challenge vague goals with a large app illustration.",
-        "layout": "vague_goal_question",
-        "previewSubheading": "“Fast” is not a requirement.",
+        "purpose": "Introduce the food-delivery scenario and series/part after the short hook.",
+        "layout": "hook_and_series_intro",
+        "previewSubheading": "How fast is fast?",
         "timingSource": "imported_narration_phrase_timestamps"
       },
       "reviewFrame": "production/visual_preview/scene_01.png"
@@ -138,9 +148,9 @@
     {
       "sceneIndex": 1,
       "scene": "What must it do?",
-      "heading": "What must it do?",
+      "heading": "What should the app do?",
       "annotation": "What must it do?",
-      "visualTemplate": "progressive_user_journey",
+      "visualTemplate": "mobile_user_journey",
       "visualTags": [
         "client",
         "server",
@@ -253,27 +263,37 @@
           "targetId": "place-order",
           "sequence": 1,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "show its confirmation",
+          "anchorPhrase": "get a confirmation",
           "target": "confirm-order",
           "targetId": "confirm-order",
           "sequence": 2,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "track delivery",
+          "anchorPhrase": "track their delivery",
           "target": "track-delivery",
           "targetId": "track-delivery",
           "sequence": 3,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "functional requirements",
+          "target": "functional-label",
+          "targetId": "functional-label",
+          "sequence": 4,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         }
       ],
@@ -281,9 +301,9 @@
         "microsoft-nfr"
       ],
       "composition": {
-        "purpose": "Build the three user-visible behaviors sequentially.",
-        "layout": "progressive_user_journey",
-        "previewSubheading": "What must it do?",
+        "purpose": "Separate customer, mobile app and order service; reveal the journey in order.",
+        "layout": "mobile_user_journey",
+        "previewSubheading": "What should the app do?",
         "timingSource": "imported_narration_phrase_timestamps"
       },
       "reviewFrame": "production/visual_preview/scene_02.png"
@@ -291,9 +311,9 @@
     {
       "sceneIndex": 2,
       "scene": "What does “fast” mean?",
-      "heading": "What does “fast” mean?",
+      "heading": "How quickly should it work?",
       "annotation": "What does “fast” mean?",
-      "visualTemplate": "sli_slo_comparison",
+      "visualTemplate": "progressive_quality_goal",
       "visualTags": [
         "client",
         "server",
@@ -395,27 +415,37 @@
           "targetId": "example-goal",
           "sequence": 1,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "service level indicator",
-          "target": "show-sli",
-          "targetId": "show-sli",
+          "anchorPhrase": "two seconds",
+          "target": "latency-goal",
+          "targetId": "latency-goal",
           "sequence": 2,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "service level objective",
-          "target": "show-slo",
-          "targetId": "show-slo",
+          "anchorPhrase": "last thirty days",
+          "target": "measurement-window",
+          "targetId": "measurement-window",
           "sequence": 3,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "non-functional requirement",
+          "target": "quality-label",
+          "targetId": "quality-label",
+          "sequence": 4,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         }
       ],
@@ -423,9 +453,9 @@
         "google-slo"
       ],
       "composition": {
-        "purpose": "Separate measurement from its agreed target; label numbers illustrative.",
-        "layout": "sli_slo_comparison",
-        "previewSubheading": "What does “fast” mean?",
+        "purpose": "Build the illustrative percentage, latency threshold and rolling window one at a time.",
+        "layout": "progressive_quality_goal",
+        "previewSubheading": "How quickly should it work?",
         "timingSource": "imported_narration_phrase_timestamps"
       },
       "reviewFrame": "production/visual_preview/scene_03.png"
@@ -433,9 +463,151 @@
     {
       "sceneIndex": 3,
       "scene": "What should a retry do?",
-      "heading": "What should a retry do?",
+      "heading": "Measure it. Set a target.",
       "annotation": "What should a retry do?",
-      "visualTemplate": "payment_retry_acceptance",
+      "visualTemplate": "sli_slo_comparison",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "service level indicator",
+          "target": "show-sli",
+          "targetId": "show-sli",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "service level objective",
+          "target": "show-slo",
+          "targetId": "show-slo",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "teaching example",
+          "target": "illustrative-note",
+          "targetId": "illustrative-note",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "stripe-retries"
+      ],
+      "composition": {
+        "purpose": "Contrast the measured result with the agreed target, with plain definitions.",
+        "layout": "sli_slo_comparison",
+        "previewSubheading": "Measure it. Set a target.",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_04.png"
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Clarify the boundaries.",
+      "heading": "What if the response is lost?",
+      "annotation": "Clarify the boundaries.",
+      "visualTemplate": "retry_acceptance_criterion",
       "visualTags": [
         "client",
         "server",
@@ -537,169 +709,47 @@
           "targetId": "paid",
           "sequence": 1,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "response is lost",
+          "anchorPhrase": "doesn't get a response",
           "target": "lost-response",
           "targetId": "lost-response",
           "sequence": 2,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "should not create a second charge",
+          "anchorPhrase": "try the same checkout again",
+          "target": "retry",
+          "targetId": "retry",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "shouldn't be charged twice",
           "target": "safe-retry",
           "targetId": "safe-retry",
-          "sequence": 3,
+          "sequence": 4,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
-          "transitionDurationMs": 420
-        }
-      ],
-      "sourceIds": [
-        "stripe-retries"
-      ],
-      "composition": {
-        "purpose": "Show success, lost response and safe retry as distinct states.",
-        "layout": "payment_retry_acceptance",
-        "previewSubheading": "What should a retry do?",
-        "timingSource": "imported_narration_phrase_timestamps"
-      },
-      "reviewFrame": "production/visual_preview/scene_04.png"
-    },
-    {
-      "sceneIndex": 4,
-      "scene": "Clarify the boundaries.",
-      "heading": "Clarify the boundaries.",
-      "annotation": "Clarify the boundaries.",
-      "visualTemplate": "scope_workload_constraints",
-      "visualTags": [
-        "client",
-        "server",
-        "connection",
-        "heading",
-        "key_term"
-      ],
-      "componentIds": [
-        "paper_canvas",
-        "handwritten_reveal",
-        "client_iso",
-        "server_iso",
-        "connector_packet",
-        "underline",
-        "marker_highlight"
-      ],
-      "components": [
-        {
-          "id": "paper_canvas",
-          "export": "WhiteboardMotionCanvas",
-          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
-          "tags": [
-            "canvas",
-            "paper",
-            "engineering_whiteboard"
-          ]
-        },
-        {
-          "id": "handwritten_reveal",
-          "export": "HandwrittenReveal",
-          "source": "engine/motion/components/HandwrittenReveal.js",
-          "tags": [
-            "annotation",
-            "label",
-            "reveal",
-            "handwritten"
-          ]
-        },
-        {
-          "id": "client_iso",
-          "export": "IsometricClient",
-          "source": "engine/motion/components/IsometricObjects.js",
-          "tags": [
-            "client",
-            "browser",
-            "device",
-            "request_origin"
-          ]
-        },
-        {
-          "id": "server_iso",
-          "export": "IsometricServer",
-          "source": "engine/motion/components/IsometricObjects.js",
-          "tags": [
-            "server",
-            "resolver",
-            "nameserver",
-            "authority",
-            "cache_node"
-          ]
-        },
-        {
-          "id": "connector_packet",
-          "export": "AnimatedConnector",
-          "source": "engine/motion/components/AnimatedConnector.js",
-          "tags": [
-            "connection",
-            "query",
-            "response",
-            "packet",
-            "referral"
-          ]
-        },
-        {
-          "id": "underline",
-          "export": "AnimatedUnderline",
-          "source": "engine/motion/components/HandwrittenReveal.js",
-          "tags": [
-            "heading",
-            "underline"
-          ]
-        },
-        {
-          "id": "marker_highlight",
-          "export": "MarkerHighlightWipe",
-          "source": "engine/motion/components/MarkerHighlightWipe.js",
-          "tags": [
-            "highlight",
-            "key_term",
-            "emphasis"
-          ]
-        }
-      ],
-      "visualEvents": [
-        {
-          "action": "reveal",
-          "anchorPhrase": "one city",
-          "target": "city-scope",
-          "targetId": "city-scope",
-          "sequence": 1,
-          "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
           "action": "reveal",
-          "anchorPhrase": "dinner time",
-          "target": "peak-scope",
-          "targetId": "peak-scope",
-          "sequence": 2,
+          "anchorPhrase": "acceptance criterion",
+          "target": "acceptance",
+          "targetId": "acceptance",
+          "sequence": 5,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
-          "transitionDurationMs": 420
-        },
-        {
-          "action": "reveal",
-          "anchorPhrase": "budget and dependencies",
-          "target": "constraints",
-          "targetId": "constraints",
-          "sequence": 3,
-          "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         }
       ],
@@ -707,9 +757,9 @@
         "microsoft-nfr"
       ],
       "composition": {
-        "purpose": "Reveal scope, workload and constraints before architecture.",
-        "layout": "scope_workload_constraints",
-        "previewSubheading": "Clarify the boundaries.",
+        "purpose": "Show successful payment, lost response, same-operation retry and one charge.",
+        "layout": "retry_acceptance_criterion",
+        "previewSubheading": "What if the response is lost?",
         "timingSource": "imported_narration_phrase_timestamps"
       },
       "reviewFrame": "production/visual_preview/scene_05.png"
@@ -717,9 +767,9 @@
     {
       "sceneIndex": 5,
       "scene": "The takeaway",
-      "heading": "Make the goal testable.",
+      "heading": "Start with clear requirements.",
       "annotation": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
-      "visualTemplate": "requirements_recap_teaser",
+      "visualTemplate": "takeaway_teaser_follow",
       "visualTags": [
         "client",
         "server",
@@ -815,13 +865,13 @@
       ],
       "visualEvents": [
         {
-          "action": "highlight",
-          "anchorPhrase": "behavior",
+          "action": "reveal",
+          "anchorPhrase": "what it should do",
           "target": "requirements-recap",
           "targetId": "requirements-recap",
           "sequence": 1,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         },
         {
@@ -831,7 +881,17 @@
           "targetId": "next-part",
           "sequence": 2,
           "timingSource": "imported_narration_phrase_timestamps",
-          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Follow RITRIX",
+          "target": "follow-cta",
+          "targetId": "follow-cta",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
           "transitionDurationMs": 420
         }
       ],
@@ -841,9 +901,9 @@
         "stripe-retries"
       ],
       "composition": {
-        "purpose": "Retain the app while recapping the requirement and revealing Part 03.",
-        "layout": "requirements_recap_teaser",
-        "previewSubheading": "Make the goal testable.",
+        "purpose": "Recap behavior, quality and failure handling; reveal next part then one follow CTA.",
+        "layout": "takeaway_teaser_follow",
+        "previewSubheading": "Start with clear requirements.",
         "timingSource": "imported_narration_phrase_timestamps"
       },
       "reviewFrame": "production/visual_preview/scene_06.png"

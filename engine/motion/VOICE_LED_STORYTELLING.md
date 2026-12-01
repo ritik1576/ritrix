@@ -65,3 +65,5 @@ Episode 01's `storyboard.json` demonstrates ordered hooks, a three-stage food
 delivery journey, peak workload and response-time development, a failure and
 recovery branch, and a phrase-anchored Part 02 teaser without changing its
 narration or curriculum.
+
+Every educational Reel starts with a concise hook, then briefly names the series and part in speech and on canvas. It explains one practical learning goal, demonstrates it visually, states a plain takeaway, teases the next part and ends with one natural CTA. Rotate among follow, like, save and comment prompts. Keep everyday English, explain terminology once in plain words, avoid generic filler and retain enough narration time to understand the diagram.

@@ -1,0 +1,124 @@
+{
+  "file": "export/content/system-design-s01e01/production/audio_sync/continuity_baseline/original_normalized_audio.wav",
+  "durationSeconds": 55.488458333333334,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -1.7925081832102019,
+  "rmsDbfs": -17.293333640234973,
+  "exactSilenceRunsOverThreshold": [
+    {
+      "start": 8.15325,
+      "end": 9.00325,
+      "duration": 0.85,
+      "edgePeakDbfs": -61.68145833965423,
+      "rms200msBeforeDbfs": -33.98308846428123,
+      "rms200msAfterDbfs": -22.00779211620305,
+      "rmsChangeDb": 11.965386326693096
+    },
+    {
+      "start": 17.774708333333333,
+      "end": 18.624708333333334,
+      "duration": 0.85,
+      "edgePeakDbfs": -61.06077366485486,
+      "rms200msBeforeDbfs": -24.97943279564852,
+      "rms200msAfterDbfs": -23.349453049276843,
+      "rmsChangeDb": 1.6291754987815066
+    },
+    {
+      "start": 29.189,
+      "end": 30.039,
+      "duration": 0.85,
+      "edgePeakDbfs": -59.18268360748823,
+      "rms200msBeforeDbfs": -33.392242635553714,
+      "rms200msAfterDbfs": -22.961752803443126,
+      "rmsChangeDb": 10.421838092481075
+    },
+    {
+      "start": 34.09375,
+      "end": 34.94375,
+      "duration": 0.85,
+      "edgePeakDbfs": -56.3293335361136,
+      "rms200msBeforeDbfs": -23.57959183419772,
+      "rms200msAfterDbfs": -23.905385210853755,
+      "rmsChangeDb": -0.32564046114510975
+    },
+    {
+      "start": 39.75020833333333,
+      "end": 40.600208333333335,
+      "duration": 0.85,
+      "edgePeakDbfs": -59.18268360748823,
+      "rms200msBeforeDbfs": -30.57649288753332,
+      "rms200msAfterDbfs": -24.11335672641009,
+      "rmsChangeDb": 6.458438345446991
+    }
+  ],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3,
+  "comparison": {
+    "file": "export/content/system-design-s01e01/production/audio_sync/continuity_baseline/original_final_mp4_audio_decoded.wav",
+    "durationSeconds": 55.48833333333334,
+    "sampleRate": 24000,
+    "channels": 1,
+    "bitsPerSample": 16,
+    "peakDbfs": -0.952429314845699,
+    "rmsDbfs": -17.46760319430453,
+    "exactSilenceRunsOverThreshold": [
+      {
+        "start": 8.184833333333334,
+        "end": 8.968208333333333,
+        "duration": 0.783375,
+        "edgePeakDbfs": -90.30873362283398,
+        "rms200msBeforeDbfs": -36.697665249260815,
+        "rms200msAfterDbfs": -23.754604452348694,
+        "rmsChangeDb": 12.929038642854103
+      },
+      {
+        "start": 17.826958333333334,
+        "end": 18.61925,
+        "duration": 0.7922916666666666,
+        "edgePeakDbfs": -90.30873362283398,
+        "rms200msBeforeDbfs": -28.309579094960778,
+        "rms200msAfterDbfs": -23.628066215982404,
+        "rmsChangeDb": 4.678639706418493
+      },
+      {
+        "start": 29.245416666666667,
+        "end": 30.002,
+        "duration": 0.7565833333333334,
+        "edgePeakDbfs": -90.30873362283398,
+        "rms200msBeforeDbfs": -40.3318291619163,
+        "rms200msAfterDbfs": -24.95424647576177,
+        "rmsChangeDb": 15.35477376830255
+      },
+      {
+        "start": 34.159083333333335,
+        "end": 34.907125,
+        "duration": 0.7480416666666667,
+        "edgePeakDbfs": -90.30873362283398,
+        "rms200msBeforeDbfs": -30.368193233797506,
+        "rms200msAfterDbfs": -24.719652405974525,
+        "rmsChangeDb": 5.644362629257865
+      },
+      {
+        "start": 39.79920833333333,
+        "end": 40.547958333333334,
+        "duration": 0.74875,
+        "edgePeakDbfs": -90.30873362283398,
+        "rms200msBeforeDbfs": -37.22463989912424,
+        "rms200msAfterDbfs": -26.602283174961094,
+        "rmsChangeDb": 10.60878707019948
+      }
+    ],
+    "clippedSampleCount": 0,
+    "silenceThresholdSeconds": 0.3
+  },
+  "comparisonResult": {
+    "windowMs": 10,
+    "windowsCompared": 5548,
+    "durationDifferenceSeconds": -0.00012499999999704414,
+    "rmsEnvelopeCorrelation": 0.9982779967627532,
+    "medianEnvelopeDifferenceDb": -0.1516209655097857,
+    "p95AbsoluteEnvelopeDifferenceDb": 4.315811821606774
+  }
+}

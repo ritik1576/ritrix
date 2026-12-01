@@ -8,6 +8,7 @@ tmp/previews/
 tmp/render-cache/
 *.rendercache
 engine/voice/.env
+engine/voice/quality_upgrade/samples/
 engine/content_cms/content.sqlite3*
 engine/renderer/_backup_v3_rejected/
 main

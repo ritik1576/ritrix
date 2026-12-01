@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "locale": "en-IN",
+  "purpose": "Owner-approved pronunciation notes for narration synthesis. Display spelling remains the source for captions and posts.",
+  "application": "Reference only until the selected VoiceStudio engine exposes and documents a pronunciation lexicon or phoneme input. Do not silently rewrite narration text.",
+  "entries": [
+    {
+      "term": "API",
+      "spokenForm": "A P I",
+      "strategy": "spell letters",
+      "status": "proposed"
+    },
+    {
+      "term": "SQL",
+      "spokenForm": "S Q L",
+      "alternates": ["sequel"],
+      "strategy": "spell letters unless the owner approves an alternate",
+      "status": "needs owner preference"
+    },
+    {
+      "term": "SLI",
+      "spokenForm": "S L I",
+      "strategy": "spell letters",
+      "status": "proposed"
+    },
+    {
+      "term": "SLO",
+      "spokenForm": "S L O",
+      "strategy": "spell letters",
+      "status": "proposed"
+    },
+    {
+      "term": "Redis",
+      "spokenForm": "RED-iss",
+      "strategy": "phonetic hint",
+      "status": "proposed"
+    },
+    {
+      "term": "Kubernetes",
+      "spokenForm": "koo-ber-NET-eez",
+      "strategy": "phonetic hint",
+      "status": "proposed"
+    },
+    {
+      "term": "PostgreSQL",
+      "spokenForm": "post-gres-cue-ell",
+      "strategy": "phonetic hint",
+      "status": "proposed"
+    },
+    {
+      "term": "OAuth",
+      "spokenForm": "OH-auth",
+      "alternates": ["O-auth"],
+      "strategy": "phonetic hint",
+      "status": "needs owner preference"
+    },
+    {
+      "term": "RITRIX",
+      "spokenForm": null,
+      "strategy": "use owner-confirmed brand pronunciation",
+      "status": "needs owner pronunciation"
+    }
+  ]
+}

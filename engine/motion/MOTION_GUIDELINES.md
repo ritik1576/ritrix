@@ -62,3 +62,7 @@ For scene composition, phrase-anchored visual events, and production export
 labels, follow [`VOICE_LED_STORYTELLING.md`](VOICE_LED_STORYTELLING.md). Event
 times come from imported narration word timestamps; do not substitute estimated
 scene timing in a final video.
+
+### Client, application and human subjects
+
+Choose the client illustration that matches the system boundary. `IsometricClient` represents a laptop/browser and must show a complete screen, a visible app interface, connected hinge/base and readable keyboard. Keep the display at the far edge of the base so the keyboard cannot obscure it. `IsometricMobileApp` represents a phone UI for mobile-first services such as food delivery. `IsometricHuman` represents the person separately from either device. Use labels to make those roles explicit. Check the final vector at a 270-pixel-wide 9:16 preview; interface marks must remain legible as a recognizable app UI without pretending to show readable small text.

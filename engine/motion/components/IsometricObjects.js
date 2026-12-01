@@ -250,7 +250,9 @@ function IsometricClient({
   const baseZ = platformHeight + 2;
   const baseH = 7 * scale;
   const keyboard = isoBox(ox, oy, lx, ly, lw, ld, baseH, baseZ, 5);
-  const screenY = ly + ld * 0.86;
+  // Put the hinge at the far edge of the base so the keyboard cannot cover
+  // the display. The stand remains attached to the keyboard's back edge.
+  const screenY = ly + ld * 0.98;
   const screenBaseZ = baseZ + baseH;
   const screenTopZ = screenBaseZ + 78 * scale;
   const screen = [
@@ -304,6 +306,8 @@ function IsometricClient({
       return React.createElement('circle', { key: `browser-dot-${i}`, cx: p.x, cy: p.y, r: 1.5 * scale, fill: [BrandTokens.accent, BrandTokens.pastelYellow, BrandTokens.pastelGreen][i] });
     }),
     React.createElement('path', { key: 'screen-hero', d: polygonPath(projectScreenRect(0.12, 0.88, 0.37, 0.75)), fill: BrandTokens.pastelPurple }),
+    React.createElement('path', { key: 'app-header', d: polygonPath(projectScreenRect(0.18, 0.56, 0.66, 0.70)), fill: BrandTokens.pastelYellow }),
+    React.createElement('circle', { key: 'app-action', cx: project(ox, oy, lx + lw * 0.77, screenY - 2, screenBaseZ + (screenTopZ-screenBaseZ)*0.33).x, cy: project(ox, oy, lx + lw * 0.77, screenY - 2, screenBaseZ + (screenTopZ-screenBaseZ)*0.33).y, r: 4*scale, fill: BrandTokens.pastelGreen, stroke, strokeWidth: 0.8 }),
     React.createElement('path', { key: 'screen-line-1', d: polygonPath(projectScreenRect(0.12, 0.69, 0.26, 0.30)), fill: BrandTokens.isometric.platformSide }),
     React.createElement('path', { key: 'screen-line-2', d: polygonPath(projectScreenRect(0.12, 0.52, 0.16, 0.20)), fill: BrandTokens.isometric.platformSide }),
     React.createElement('path', { key: 'keyboard-hull', d: keyboard.sides, fill: BrandTokens.isometric.platformSide }),
@@ -327,10 +331,41 @@ function IsometricClient({
   ]);
 }
 
+function IsometricMobileApp({ ox=540, oy=800, x=0, y=0, scale=1, label='Food delivery app', stroke=BrandTokens.ink }) {
+  const platform=isoBox(ox,oy,x,y,220*scale,170*scale,18*scale,0,16*scale);
+  const px=x+70*scale, py=y+35*scale, pw=78*scale, pd=42*scale, base=22*scale;
+  const phone=isoBox(ox,oy,px,py,pw,pd,base,18*scale,9*scale);
+  const screen=isoBox(ox,oy,px+5*scale,py+4*scale,pw-10*scale,pd-8*scale,2*scale,base+18*scale,5*scale);
+  const cx=ox+(px+pw/2-py-pd/2)*cosIso, cy=oy+(px+pw/2+py+pd/2)*sinIso-(base+18*scale);
+  const labelY=project(ox,oy,x+110*scale,y+170*scale,0).y+32*scale;
+  return React.createElement('g',{key:`mobile-app-${x}-${y}`},[
+    React.createElement('path',{key:'platform',d:platform.top,fill:BrandTokens.isometric.platformTop,stroke,strokeWidth:2}),
+    React.createElement('path',{key:'phone-side',d:phone.sides,fill:BrandTokens.isometric.purpleSide1,stroke,strokeWidth:2}),
+    React.createElement('path',{key:'phone-top',d:phone.top,fill:BrandTokens.pastelBlue,stroke,strokeWidth:2}),
+    React.createElement('path',{key:'screen',d:screen.top,fill:BrandTokens.paper,stroke:BrandTokens.secondary,strokeWidth:1.2}),
+    React.createElement('path',{key:'ui-card',d:polygonPath([project(ox,oy,px+12*scale,py+10*scale,base+21*scale),project(ox,oy,px+pw-12*scale,py+10*scale,base+21*scale),project(ox,oy,px+pw-12*scale,py+pd-10*scale,base+21*scale),project(ox,oy,px+12*scale,py+pd-10*scale,base+21*scale)]),fill:BrandTokens.pastelYellow}),
+    React.createElement('circle',{key:'map-pin',cx:cx,cy:cy,r:5*scale,fill:BrandTokens.accent}),
+    React.createElement('text',{key:'label',x:project(ox,oy,x+110*scale,y+85*scale,0).x,y:labelY,textAnchor:'middle',fontSize:22*scale,fontFamily:BrandTokens.fonts.main,fill:BrandTokens.ink},label)
+  ]);
+}
+
+function IsometricHuman({ ox=540, oy=800, x=0, y=0, scale=1, label='Customer', stroke=BrandTokens.ink }) {
+  const head=project(ox,oy,x+42*scale,y+28*scale,58*scale), shoulder=project(ox,oy,x+42*scale,y+58*scale,0);
+  const body=project(ox,oy,x+42*scale,y+70*scale,0), left=project(ox,oy,x+12*scale,y+70*scale,0),right=project(ox,oy,x+72*scale,y+70*scale,0);
+  const labelY=project(ox,oy,x+42*scale,y+105*scale,0).y+24*scale;
+  return React.createElement('g',{key:`human-${x}-${y}`},[
+    React.createElement('circle',{key:'head',cx:head.x,cy:head.y,r:20*scale,fill:BrandTokens.pastelBlue,stroke,strokeWidth:2}),
+    React.createElement('path',{key:'body',d:`M ${left.x} ${left.y} Q ${body.x} ${shoulder.y} ${right.x} ${right.y} L ${right.x} ${right.y+28*scale} L ${left.x} ${left.y+28*scale} Z`,fill:BrandTokens.pastelPurple,stroke,strokeWidth:2,strokeLinejoin:'round'}),
+    React.createElement('text',{key:'label',x:shoulder.x,y:labelY,textAnchor:'middle',fontSize:22*scale,fontFamily:BrandTokens.fonts.main,fill:BrandTokens.ink},label)
+  ]);
+}
+
 module.exports = {
   projectIso: project,
   IsoPlatform,
   IsometricServer,
   IsometricDatabase,
-  IsometricClient
+  IsometricClient,
+  IsometricMobileApp,
+  IsometricHuman
 };

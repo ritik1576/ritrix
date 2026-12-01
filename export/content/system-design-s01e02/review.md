@@ -14,75 +14,69 @@ The teaching flow continues Episode 01's food delivery example. The 99% / two-se
 
 ## Narration and visual storyboard
 
-### 1. “Fast” is not a requirement.
+### 1. How fast is fast?
 
-Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?
+Your client says, "Make the app fast and reliable." But how fast is fast? Welcome to Part 2 of our System Design series. Let's continue with our food delivery app.
 
-**Visual purpose:** Challenge vague goals with a large app illustration.
+**Visual purpose:** Introduce the food-delivery scenario and series/part after the short hook.
 
-- At “fast and reliable”: reveal `fast-reliable` as a complete layer.
-- At “what would you actually build”: reveal `hook-test` as a complete layer.
+- Reveal fast-reliable at “fast and reliable”.
+- Reveal series-intro at “Welcome to Part 2”.
+- Reveal app-intro at “food delivery app”.
 
-[Full-size scene 1](production/visual_preview/scene_01.png)
+### 2. What should the app do?
 
-### 2. What must it do?
+Users should be able to place an order, get a confirmation, and track their delivery. These are functional requirements. They tell us what the app should do.
 
-Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.
+**Visual purpose:** Separate customer, mobile app and order service; reveal the journey in order.
 
-**Visual purpose:** Build the three user-visible behaviors sequentially.
+- Reveal place-order at “place an order”.
+- Reveal confirm-order at “get a confirmation”.
+- Reveal track-delivery at “track their delivery”.
+- Reveal functional-label at “functional requirements”.
 
-- At “place an order”: reveal `place-order` as a complete layer.
-- At “show its confirmation”: reveal `confirm-order` as a complete layer.
-- At “track delivery”: reveal `track-delivery` as a complete layer.
+### 3. How quickly should it work?
 
-[Full-size scene 2](production/visual_preview/scene_02.png)
+Now, how quickly should the app confirm an order? Let's use an example: ninety-nine percent of valid checkout attempts should show confirmation within two seconds, measured over the last thirty days. This is a non-functional requirement. It tells us how well the app should work.
 
-### 3. What does “fast” mean?
+**Visual purpose:** Build the illustrative percentage, latency threshold and rolling window one at a time.
 
-Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.
+- Reveal example-goal at “ninety-nine percent”.
+- Reveal latency-goal at “two seconds”.
+- Reveal measurement-window at “last thirty days”.
+- Reveal quality-label at “non-functional requirement”.
 
-**Visual purpose:** Separate measurement from its agreed target; label numbers illustrative.
+### 4. Measure it. Set a target.
 
-- At “ninety-nine percent”: reveal `example-goal` as a complete layer.
-- At “service level indicator”: reveal `show-sli` as a complete layer.
-- At “service level objective”: reveal `show-slo` as a complete layer.
+The percentage we actually measure is called a service level indicator, or SLI. The target we want to achieve is called a service level objective, or SLO. Our numbers are a teaching example. Agree the real target with your team.
 
-[Full-size scene 3](production/visual_preview/scene_03.png)
+**Visual purpose:** Contrast the measured result with the agreed target, with plain definitions.
 
-### 4. What should a retry do?
+- Reveal show-sli at “service level indicator”.
+- Reveal show-slo at “service level objective”.
+- Reveal illustrative-note at “teaching example”.
 
-Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.
+### 5. What if the response is lost?
 
-**Visual purpose:** Show success, lost response and safe retry as distinct states.
+Now imagine the payment succeeds, but the customer doesn't get a response. If they try the same checkout again, they shouldn't be charged twice. That's an acceptance criterion: a clear result we can test.
 
-- At “payment succeeds”: reveal `paid` as a complete layer.
-- At “response is lost”: reveal `lost-response` as a complete layer.
-- At “should not create a second charge”: reveal `safe-retry` as a complete layer.
+**Visual purpose:** Show successful payment, lost response, same-operation retry and one charge.
 
-[Full-size scene 4](production/visual_preview/scene_04.png)
+- Reveal paid at “payment succeeds”.
+- Reveal lost-response at “doesn't get a response”.
+- Reveal retry at “try the same checkout again”.
+- Reveal safe-retry at “shouldn't be charged twice”.
+- Reveal acceptance at “acceptance criterion”.
 
-### 5. Clarify the boundaries.
+### 6. Start with clear requirements.
 
-Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.
+Before designing a system, understand what it should do, how well it should work, and what happens when something goes wrong. In Part 3, we'll learn how to estimate traffic and storage. Follow RITRIX to learn system design, one part at a time.
 
-**Visual purpose:** Reveal scope, workload and constraints before architecture.
+**Visual purpose:** Recap behavior, quality and failure handling; reveal next part then one follow CTA.
 
-- At “one city”: reveal `city-scope` as a complete layer.
-- At “dinner time”: reveal `peak-scope` as a complete layer.
-- At “budget and dependencies”: reveal `constraints` as a complete layer.
-
-[Full-size scene 5](production/visual_preview/scene_05.png)
-
-### 6. Make the goal testable.
-
-Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against. In Part 3, we'll estimate the traffic and storage our food delivery app needs.
-
-**Visual purpose:** Retain the app while recapping the requirement and revealing Part 03.
-
-- At “behavior”: reveal `requirements-recap` as a complete layer.
-- At “In Part 3”: reveal `next-part` as a complete layer.
-
-[Full-size scene 6](production/visual_preview/scene_06.png)
+- Reveal requirements-recap at “what it should do”.
+- Reveal next-part at “In Part 3”.
+- Reveal follow-cta at “Follow RITRIX”.
 
 ## Instagram publishing draft
 

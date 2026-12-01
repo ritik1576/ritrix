@@ -1,23 +1,16 @@
-A checkout requirement can pass an API test and still fail the customer.
+“Make checkout fast and reliable” sounds clear until the team has to test it.
 
-“Return a successful response within two seconds” leaves several decisions open:
+For a food delivery app, I would write three separate requirements:
 
-• Does confirmation mean payment accepted, order stored, or restaurant acceptance?
-• Where does the clock start and stop: the server, or the customer's screen?
-• Which attempts count in the measurement, and over what window?
-• If payment succeeds but the response is lost, what must a retry do?
+**Behavior:** A customer can place an order, see confirmation and track delivery.
 
-For a food delivery app, I would write three separate statements:
+**Quality goal:** For example, 99% of valid checkout attempts show confirmation within two seconds, measured over 30 days. That is an illustrative target. Product and engineering should agree on a real one.
 
-Behavior: the customer can submit an order and see its status.
-Quality goal: define a confirmation-time threshold, a target proportion and a measurement window. Agree the values with product stakeholders.
-Acceptance criterion: retrying the same checkout after a lost response must not create a second charge.
+**Failure behavior:** If payment succeeds but the response is lost, retrying the same checkout must not charge the customer twice. This is an outcome to test. Idempotency is one possible implementation mechanism, with details the design still needs to settle.
 
-That last statement is a requirement. Idempotency keys are one implementation mechanism; choosing the key, its scope and retention still needs design work.
+A service level indicator (SLI) is what we measure. A service level objective (SLO) is the target we set for that measurement.
 
-These distinctions make architecture decisions reviewable. A diagram cannot resolve a product question that the team has not answered.
+Which would you clarify first: what counts as “confirmed,” the two-second clock, or how a retry should work?
 
-Which ambiguity would you resolve first: confirmation semantics, retry behavior, or peak workload?
-
-RITRIX
-#SystemDesign #SoftwareArchitecture #BackendEngineering #EngineeringPractices
+RITRIX · @ritrrix
+#SystemDesign #SoftwareArchitecture #EngineeringPractices

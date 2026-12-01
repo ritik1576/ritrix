@@ -1,13 +1,12 @@
-“Make it fast” leaves the hard questions unanswered.
+“Make the app fast and reliable.” What does fast mean?
 
-For our food delivery app, separate what it must do from how well it must work. Then define failure behavior and the constraints that shape the design.
+For our food delivery app, we can describe what it must do, how quickly it should respond, and what must happen if a payment response is lost.
 
-The 99% / two-second / 30-day goal in this episode is an illustrative teaching target, not a universal recommendation.
+The 99% within two seconds over 30 days is an example for learning. Your team should agree on a real target that fits its customers.
 
-System Design — From Zero to Scale · Season 01 · Part 02
+System Design · Season 01 · Part 02
 Next: estimate traffic and storage.
 
-Save this checklist before your next architecture sketch.
-RITRIX · @ritrrix
+Follow RITRIX to learn system design, one part at a time.
 
-#SystemDesign #SoftwareArchitecture #BackendEngineering #SoftwareEngineering #RITRIX
+#SystemDesign #SoftwareArchitecture #BackendEngineering #RITRIX

@@ -3,7 +3,7 @@
   "packageId": "system-design-s01e02",
   "seriesId": "system-design-from-zero-to-scale",
   "episodeId": "system-design-from-zero-to-scale-s01e02",
-  "lifecycleStatus": "Script Ready",
+  "lifecycleStatus": "In Production",
   "topic": "Turn Product Requests into Requirements",
   "category": "System Design",
   "targetAudience": "Beginner to intermediate software developers",
@@ -13,7 +13,7 @@
     "linkedin"
   ],
   "generatedAt": "2026-12-01T11:38:17.181981+00:00",
-  "estimatedVideoDurationSeconds": 87.396,
+  "estimatedVideoDurationSeconds": 100.075,
   "actualVideoDurationSeconds": null,
   "files": {
     "topicRequest": "topic_request.json",
@@ -25,18 +25,22 @@
     "review": "review.md"
   },
   "approval": {
-    "status": "pending",
+    "status": "approved",
     "requiredScopes": [
       "script",
       "storyboard"
     ],
-    "approvedBy": null,
-    "approvedAt": null,
-    "approvedFileHashes": {}
+    "approvedBy": "User production authorization in Permanent Content and Presentation Refinements",
+    "approvedAt": "2026-12-01",
+    "approvedFileHashes": {
+      "video_content.json": "f02dafc3e4fbb2bebd57370e788205fc054e5991da68b379c850f66f4b0984f6",
+      "storyboard.json": "40029ea3a7b096cf3bafbfb3657add03c4e10b3cd9f385e90ff71db07c90ff12"
+    },
+    "note": "User explicitly requested these script/component refinements, narration generation and final rendering for one consolidated review. This records production authorization, not final editorial/listening/publishing approval."
   },
   "brand": "RITRIX",
   "instagramHandle": "@ritrrix",
-  "scriptVersion": 1,
+  "scriptVersion": 2,
   "availableProductionAssets": {
     "narrationText": "production/episode02_narration.txt",
     "instagramCaption": "production/instagram_caption.md",
@@ -55,5 +59,10 @@
       "status": "draft",
       "publishedUrl": null
     }
+  },
+  "finalReview": {
+    "editorial": "pending consolidated human review",
+    "listening": "pending",
+    "publishing": "pending"
   }
 }

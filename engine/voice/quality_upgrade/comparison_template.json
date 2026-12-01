@@ -1,0 +1,48 @@
+{
+  "status": "pending_local_voice_service",
+  "script": "engine/voice/quality_upgrade/benchmark_script.txt",
+  "referenceProfileConfirmed": false,
+  "runs": [
+    {
+      "label": "Current approved VoiceStudio configuration",
+      "engine": null,
+      "checkpoint": null,
+      "checkpointRevision": null,
+      "voiceProfileIdStoredPrivately": true,
+      "speed": 0.85,
+      "rawWav": null,
+      "durationSeconds": null,
+      "generationSeconds": null,
+      "speakingRateWpm": null,
+      "peakDbfs": null,
+      "integratedLufs": null,
+      "truePeakDbtp": null,
+      "asrText": null,
+      "missingOrRepeatedWords": null,
+      "peakMemoryMb": null,
+      "subjectiveListening": null
+    },
+    {
+      "label": "Qwen3-TTS 0.6B Base (MLX)",
+      "engine": "mlx-audio",
+      "checkpoint": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit",
+      "checkpointRevision": "50f45ef0047cde7e84c2ef04326acb8ada2436a7",
+      "voiceProfileIdStoredPrivately": true,
+      "speed": 0.85,
+      "licenseAcceptedThroughVoiceStudio": false,
+      "rawWav": null,
+      "durationSeconds": null,
+      "generationSeconds": null,
+      "speakingRateWpm": null,
+      "peakDbfs": null,
+      "integratedLufs": null,
+      "truePeakDbtp": null,
+      "asrText": null,
+      "missingOrRepeatedWords": null,
+      "peakMemoryMb": null,
+      "subjectiveListening": null
+    }
+  ],
+  "ownerListeningApproval": null,
+  "approvedProductionChange": false
+}

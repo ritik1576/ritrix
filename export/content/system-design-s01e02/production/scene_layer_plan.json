@@ -43,7 +43,7 @@
           "props": {
             "data-box": "[72, 140, 936, 165]",
             "data-size": 66,
-            "data-value": "“Fast” is not a requirement.",
+            "data-value": "\u201cFast\u201d is not a requirement.",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -109,7 +109,7 @@
           "props": {
             "data-box": "[72, 140, 936, 165]",
             "data-size": 66,
-            "data-value": "What does “fast” mean?",
+            "data-value": "What does \u201cfast\u201d mean?",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -364,34 +364,27 @@
       "delayMs": 0,
       "role": "illustration",
       "file": "place-order.png",
-      "nodes": [
-        {
-          "component": "g",
-          "props": {
-            "data-fit": "[575, 760, 420, 316]",
-            "data-component": "IsometricServer"
-          },
-          "children": {
-            "component": "IsometricServer",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
             "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
+              "data-fit": "[580,755,400,340]",
+              "data-component": "IsometricMobileApp"
+            },
+            "children": {
+              "component": "IsometricMobileApp",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": "Order in app"
+              }
             }
           }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[575, 1080, 420, 56]",
-            "data-size": 32,
-            "data-value": "Place an order",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
+        ]
+      }
     },
     {
       "sceneIndex": 1,
@@ -1051,7 +1044,7 @@
         "props": {
           "data-box": "[180, 1810, 720, 58]",
           "data-size": 30,
-          "data-value": "RITRIX · @ritrrix",
+          "data-value": "RITRIX \u00b7 @ritrrix",
           "data-align": "middle",
           "fontFamily": "Excalifont",
           "fill": "#171717"

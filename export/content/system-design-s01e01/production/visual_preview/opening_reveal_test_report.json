@@ -1,0 +1,95 @@
+{
+  "audioTrackCount" : 0,
+  "compositionRules" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/event_composition.json",
+  "durationSeconds" : 10.5,
+  "eventCount" : 17,
+  "eventSampleFrames" : [
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/food-delivery-context_00.833.png",
+      "sample" : "before",
+      "targetId" : "food-delivery-context",
+      "timeSeconds" : 0.83333333333333337
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/food-delivery-context_00.867.png",
+      "sample" : "after",
+      "targetId" : "food-delivery-context",
+      "timeSeconds" : 0.8666666666666667
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/opening-question_03.700.png",
+      "sample" : "before",
+      "targetId" : "opening-question",
+      "timeSeconds" : 3.7000000000000002
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/opening-question_03.733.png",
+      "sample" : "after",
+      "targetId" : "opening-question",
+      "timeSeconds" : 3.7333333333333334
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/choice-redis_05.067.png",
+      "sample" : "before",
+      "targetId" : "choice-redis",
+      "timeSeconds" : 5.0666666666666664
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/choice-redis_05.100.png",
+      "sample" : "after",
+      "targetId" : "choice-redis",
+      "timeSeconds" : 5.0999999999999996
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/choice-microservices_06.167.png",
+      "sample" : "before",
+      "targetId" : "choice-microservices",
+      "timeSeconds" : 6.166666666666667
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/choice-microservices_06.200.png",
+      "sample" : "after",
+      "targetId" : "choice-microservices",
+      "timeSeconds" : 6.2000000000000002
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/choice-database_07.500.png",
+      "sample" : "before",
+      "targetId" : "choice-database",
+      "timeSeconds" : 7.5
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/choice-database_07.533.png",
+      "sample" : "after",
+      "targetId" : "choice-database",
+      "timeSeconds" : 7.5333333333333332
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/customer-need_08.867.png",
+      "sample" : "before",
+      "targetId" : "customer-need",
+      "timeSeconds" : 8.8666666666666671
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/customer-need_08.900.png",
+      "sample" : "after",
+      "targetId" : "customer-need",
+      "timeSeconds" : 8.9000000000000004
+    },
+    {
+      "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_test_frames\/frame_zero_0.000.png",
+      "sample" : "initial-state",
+      "targetId" : "frame-zero",
+      "timeSeconds" : 0
+    }
+  ],
+  "eventTiming" : "animation_timeline.json",
+  "fps" : 30.000001907348633,
+  "frameCount" : 315,
+  "height" : 1920,
+  "openingTest" : true,
+  "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e01\/production\/visual_preview\/opening_reveal_test.mp4",
+  "sceneTiming" : "system-design-s01e01_scene_timing.json",
+  "subtitleCueCount" : 28,
+  "width" : 1080
+}

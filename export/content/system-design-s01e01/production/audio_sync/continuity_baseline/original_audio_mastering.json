@@ -1,0 +1,24 @@
+{
+  "input": "export/content/system-design-s01e01/production/audio_sync/system-design-from-zero-to-scale-s01e01_provider_generated.wav",
+  "output": "export/content/system-design-s01e01/production/audio_sync/voiceover_normalized.wav",
+  "duration_seconds": 55.488458333333334,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 2.146749256196008,
+  "maximum_limiter_reduction_db": 2.177552038185689,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -18.28613950978897,
+    "true_peak_dbtp": -1.6790370294507002,
+    "sample_peak_dbfs": -1.7631724086371072
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.31330915566343,
+    "true_peak_dbtp": -1.5001398468653533,
+    "sample_peak_dbfs": -1.7927732595705812
+  }
+}

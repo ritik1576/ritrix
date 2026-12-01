@@ -75,6 +75,17 @@ animation event timeline. Audio-mastering targets remain -16 LUFS with true
 peak below -1 dBTP. Captions use Excalifont, brand colors, short phrase groups,
 and no more than two lines.
 
+## Evaluate a local model or narration change
+
+Keep the approved VoiceStudio model and profile in production until the owner
+approves side-by-side samples. Follow `VOICE_QUALITY_UPGRADE.md`; it records
+the installed-app audit, known chunk seams, model limitations and license
+checks. Use the fixed script and raw-WAV benchmark helper under
+`quality_upgrade/` for every candidate. Do not treat waveform or loudness
+results as a naturalness score, and do not replace the selected model based on
+an unreviewed checkpoint or one synthetic sample. Store listening decisions
+in `quality_upgrade/comparison_template.json` after the files have been heard.
+
 Run continuity checks on the provider WAV, normalized WAV, and a decoded WAV
 export of the final MP4 audio. The validator reports exact-silence runs,
 silence-edge levels, clipping, duration, and (when comparing files) similarity
