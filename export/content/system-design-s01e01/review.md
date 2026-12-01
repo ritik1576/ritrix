@@ -1,6 +1,8 @@
 # Review: System Design Starts with the Problem
 
-**Script and storyboard approved. Episode 01 has been rendered with its approved narration, actual word timestamps, and progressive visual events. Technical validation and decoded-frame review are complete; final subjective listening and manual publishing approval remain.**
+**Script and storyboard approved. Episode 01 has been rendered with its approved narration, actual word timestamps, and progressive visual events. Visuals are approved by the user and technical export checks accepted. The implementation is frozen as the production baseline; final subjective listening and manual publishing approval remain.**
+
+Organized handoff: [Instagram and LinkedIn publishing assets](publishing/README.md).
 
 Current deliverable: [Final MP4](production/final/system_design_s01e01_publishing.mp4) · [Quality report](production/final/QUALITY_REPORT.md) · [Timestamped contact sheet](production/final/production_contact_sheet.png).
 

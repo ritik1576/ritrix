@@ -166,3 +166,7 @@ the review package is pending until a human approves both script and storyboard.
 ## Final production quality pass
 
 Follow [PRODUCTION_QUALITY_STANDARD.md](../../PRODUCTION_QUALITY_STANDARD.md). Run `FFMPEG_BINARY=/path/to/ffmpeg python3 engine/content_pipeline/produce_final.py --package export/content/system-design-s01e01` to build complete layers, render actual narration, validate the encoded output and create a decoded-frame contact sheet. Composition is stored in `production/scene_layer_plan.json`; the same layer execution and gate serve future approved episodes. A passing gate still requires final subjective listening and manual publishing approval.
+
+## Stable operating workflow
+
+Use the root `PRODUCTION_WORKFLOW.md` for routine production. `produce_final.py` automatically enforces approval hashes, the frozen shared implementation and the existing final MP4 quality gate. Episode 01's approved publishing handoff is `export/content/system-design-s01e01/publishing/README.md`. Episode 02 has a curriculum-derived planned brief; research/script/audio are not yet generated. One consolidated final human review follows internal corrections; publishing remains manual.

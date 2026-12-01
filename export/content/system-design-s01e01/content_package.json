@@ -65,7 +65,9 @@
     "audioContinuityReport": "production/audio_sync/audio_continuity_report.md",
     "finalAudioContinuityValidation": "production/final/production_quality_report.json",
     "finalQualitySummary": "production/final/QUALITY_REPORT.md",
-    "finalContactSheet": "production/final/production_contact_sheet.png"
+    "finalContactSheet": "production/final/production_contact_sheet.png",
+    "publishingHandoff": "publishing/README.md",
+    "publishingManifest": "publishing/manifest.json"
   },
   "linkedinProductionSelection": {
     "selectedFormats": [
@@ -85,9 +87,10 @@
   },
   "productionQuality": {
     "automatedStatus": "pass",
-    "visualReview": "decoded frames reviewed",
-    "subjectiveListening": "pending user approval",
-    "publishing": "manual; not published",
-    "videoSha256": "b06e646507b65c9f1a217a9260d73fcef936c646ee77526c472aef6b41c75099"
+    "visualReview": "approved by user",
+    "subjectiveListening": "pending human confirmation",
+    "publishing": "pending human confirmation; manual; not published",
+    "videoSha256": "b06e646507b65c9f1a217a9260d73fcef936c646ee77526c472aef6b41c75099",
+    "technicalChecks": "accepted by user"
   }
 }

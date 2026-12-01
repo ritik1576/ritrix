@@ -1,0 +1,51 @@
+{
+  "episodeId": "system-design-from-zero-to-scale-s01e01",
+  "baseline": "engineering-content-production-v1",
+  "visualApproval": "approved by user",
+  "technicalChecks": "accepted by user",
+  "listeningApproval": "pending human confirmation",
+  "publishingApproval": "pending human confirmation",
+  "publishingMode": "manual",
+  "publishedUrls": {
+    "instagram": null,
+    "linkedin": null
+  },
+  "assets": [
+    {
+      "file": "instagram/reel.mp4",
+      "source": "production/final/system_design_s01e01_publishing.mp4",
+      "sha256": "b06e646507b65c9f1a217a9260d73fcef936c646ee77526c472aef6b41c75099"
+    },
+    {
+      "file": "instagram/cover.png",
+      "source": "production/instagram_reel_cover.png",
+      "sha256": "fb5637aed9e01e94cf4ab17d154866932dc8cf30e73ff1efa63dbd3ee02593ac"
+    },
+    {
+      "file": "instagram/caption.md",
+      "source": "production/instagram_caption.md",
+      "sha256": "11bdcee70b88c6c6149c51eaee11ce552f26ad948fae54032c10ff4580dfce1f"
+    },
+    {
+      "file": "instagram/subtitles.srt",
+      "source": "production/audio_sync/system-design-s01e01_reel_voiceover.srt",
+      "sha256": "f283df9fbb5f273519f2dfd03154e6221dc7216fc67e04e48cd77148a1515a27"
+    },
+    {
+      "file": "linkedin/infographic.png",
+      "source": "production/linkedin/episode01_requirements_before_architecture.png",
+      "sha256": "2a367ac8f43cc2b3671acf40001f09b1fe7ec6f9a60e8fbab09d204164f812d5"
+    },
+    {
+      "file": "linkedin/post.md",
+      "source": "production/linkedin/episode01_text_post.md",
+      "sha256": "1ae4d450e553f2435292eb9746a3bde83e6c72872bdc02e9023146de6edfa3f6"
+    },
+    {
+      "file": "review/contact_sheet.png",
+      "source": "production/final/production_contact_sheet.png",
+      "sha256": "af8adca2ac8dfe78af524528028509a8f118ae4581648304d3d0b6a02c650aa7"
+    }
+  ],
+  "qualityReport": "../production/final/QUALITY_REPORT.md"
+}

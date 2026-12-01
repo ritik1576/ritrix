@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "Planned",
+  "seriesId": "system-design-from-zero-to-scale",
+  "season": "01",
+  "targetAudience": "Beginner to intermediate software developers",
+  "episodeId": "system-design-from-zero-to-scale-s01e02",
+  "number": 2,
+  "title": "Turn Product Requests into Requirements",
+  "learningObjectives": [
+    "Extract functional requirements from a product brief",
+    "Identify quality attributes and measurable service goals",
+    "Ask clarifying questions before drawing architecture"
+  ],
+  "prerequisites": [
+    "Episode 01: system design starts with the problem"
+  ],
+  "keyConcepts": [
+    "functional requirements",
+    "non-functional requirements",
+    "SLI",
+    "SLO",
+    "acceptance criteria"
+  ],
+  "difficulty": "beginner",
+  "previousEpisodeId": "system-design-from-zero-to-scale-s01e01",
+  "nextEpisodeId": "system-design-from-zero-to-scale-s01e03",
+  "continuityExample": "Continue the food delivery application: ordering, confirmation, delivery tracking, peak demand, response time and payment failure.",
+  "platformStrategy": {
+    "instagram": "Sequential teaching following Episode 01; allow multiple parts when needed.",
+    "linkedin": "Independent engineering discussion of clarifying requirements; select text, infographic or carousel according to the explanation."
+  },
+  "productionBaseline": "engineering-content-production-v1",
+  "narration": {
+    "voice": "existing approved reference/profile",
+    "provider": "current configured provider; manual import supported",
+    "reuseEpisode01Audio": false,
+    "timing": "actual generated/imported word timestamps"
+  },
+  "productionState": {
+    "research": "not started",
+    "script": "not generated",
+    "storyboard": "not generated",
+    "audio": "not generated",
+    "finalRender": "not started"
+  },
+  "nextAction": "Research reliable primary sources, then prepare a script/storyboard package using the existing workflow. No curriculum or engine changes required."
+}

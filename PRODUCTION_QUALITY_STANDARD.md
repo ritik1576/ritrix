@@ -56,3 +56,11 @@ For future episodes, use the existing research/script/storyboard approval and au
 ## Release checkpoint
 
 Preserve approved cover/infographic/narration/curriculum hashes, review the decoded evidence, and make a Git checkpoint containing the sources, quality standards, episode records, approved platform assets and validated final MP4. Keep temporary frames, compiler caches and intermediate renders out of Git. Final listening and publishing decisions must be recorded separately from automated results.
+
+## Approved baseline and routine production
+
+The user approved Episode 01 visuals and accepted the technical export checks. The stable baseline is `engineering-content-production-v1`; the original validated MP4 hash remains unchanged. Listening and publishing are still pending human confirmation.
+
+Every `produce_final.py --package ...` invocation now checks recorded script/storyboard approval hashes and verifies the shared implementation against `engine/content_pipeline/production_baseline.json` before rendering. It automatically loads a package's `production/protected_inputs.json` when present, merges any additional protected inputs without allowing overrides, and passes the combined snapshot to the existing mandatory final quality gate. Frozen-file changes fail before rendering; ordinary episode scripts, storyboards, narration and scene plans belong in episode packages, outside the frozen shared implementation. A deliberately approved engine revision requires a new baseline checkpoint and full export validation, not silent hash refreshes.
+
+Routine production ends with one consolidated final human review of the video, listening quality and platform copy. Existing pre-production script/storyboard approval is retained. Agent self-review and corrections occur before delivery; no repetitive approval requests for technical fixes. Do not mark anything published automatically. See `PRODUCTION_WORKFLOW.md` for the operating procedure and Episode 02 handoff.
