@@ -1,0 +1,142 @@
+{
+  "slug": "system-design-s01e02",
+  "title": "Turn Product Requests into Requirements",
+  "format": "vertical educational short-form video",
+  "duration_seconds": 87.396,
+  "frame_rate": 30,
+  "resolution": "1080x1920",
+  "duration_is_estimate": true,
+  "duration_note": "Estimate only. Measured imported narration replaces this duration and the estimated scene boundaries.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 8.604,
+      "scene": "Opening hook",
+      "heading": "“Fast” is not a requirement.",
+      "annotation": "What would you build, measure and test?",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+      "subtitle": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+      "claim_ids": [],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "Turn Product Requests into Requirements",
+        "functional requirements",
+        "order"
+      ]
+    },
+    {
+      "start": 8.604,
+      "end": 19.019,
+      "scene": "What must it do?",
+      "heading": "What must it do?",
+      "annotation": "What must it do?",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.",
+      "subtitle": "Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.",
+      "claim_ids": [
+        "functional-behavior"
+      ],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "functional requirements",
+        "order",
+        "confirmation"
+      ]
+    },
+    {
+      "start": 19.019,
+      "end": 44.83,
+      "scene": "What does “fast” mean?",
+      "heading": "What does “fast” mean?",
+      "annotation": "What does “fast” mean?",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.",
+      "subtitle": "Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.",
+      "claim_ids": [
+        "measurable-quality"
+      ],
+      "source_ids": [
+        "google-slo"
+      ],
+      "key_terms": [
+        "SLI",
+        "SLO",
+        "illustrative target"
+      ]
+    },
+    {
+      "start": 44.83,
+      "end": 59.774,
+      "scene": "What should a retry do?",
+      "heading": "What should a retry do?",
+      "annotation": "What should a retry do?",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.",
+      "subtitle": "Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.",
+      "claim_ids": [
+        "failure-criterion"
+      ],
+      "source_ids": [
+        "stripe-retries"
+      ],
+      "key_terms": [
+        "acceptance criterion",
+        "safe retry"
+      ]
+    },
+    {
+      "start": 59.774,
+      "end": 72.906,
+      "scene": "Clarify the boundaries.",
+      "heading": "Clarify the boundaries.",
+      "annotation": "Clarify the boundaries.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.",
+      "subtitle": "Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.",
+      "claim_ids": [
+        "scope-constraints"
+      ],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "scope",
+        "constraints",
+        "unknowns"
+      ]
+    },
+    {
+      "start": 72.906,
+      "end": 87.396,
+      "scene": "The takeaway",
+      "heading": "Make the goal testable.",
+      "annotation": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against. In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
+      "subtitle": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against. In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
+      "claim_ids": [
+        "functional-behavior",
+        "measurable-quality",
+        "failure-criterion",
+        "scope-constraints"
+      ],
+      "source_ids": [
+        "google-slo",
+        "microsoft-nfr",
+        "stripe-retries"
+      ],
+      "key_terms": [
+        "functional requirements",
+        "order",
+        "confirmation",
+        "SLI",
+        "SLO"
+      ]
+    }
+  ]
+}

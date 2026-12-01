@@ -1,0 +1,20 @@
+{
+  "seriesId": "system-design-from-zero-to-scale",
+  "episodeId": "system-design-from-zero-to-scale-s01e02",
+  "resolution": "1080x1920",
+  "frameRate": 30,
+  "visualSystem": "engineering_whiteboard",
+  "typography": "Excalifont",
+  "renderer": "existing renderer adapter",
+  "audioInput": {
+    "mode": "provider_generated_or_manual_import",
+    "provider": "voicestudio",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "apiCallEnabled": true
+  },
+  "approvalRequiredBeforeRender": true,
+  "actualDurationSeconds": null,
+  "estimatedDurationSeconds": 87.396,
+  "subtitleSource": "actual imported narration timestamps",
+  "backgroundMusic": false
+}

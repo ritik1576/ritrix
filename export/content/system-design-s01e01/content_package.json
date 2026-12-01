@@ -3,7 +3,7 @@
   "packageId": "system-design-s01e01",
   "seriesId": "system-design-from-zero-to-scale",
   "episodeId": "system-design-from-zero-to-scale-s01e01",
-  "lifecycleStatus": "Ready to Publish",
+  "lifecycleStatus": "Published",
   "topic": "System Design Starts with the Problem",
   "category": "System Design",
   "targetAudience": "Beginner to intermediate software developers",
@@ -89,8 +89,27 @@
     "automatedStatus": "pass",
     "visualReview": "approved by user",
     "subjectiveListening": "pending human confirmation",
-    "publishing": "pending human confirmation; manual; not published",
+    "publishing": "Instagram published manually (user confirmed); LinkedIn pending",
     "videoSha256": "b06e646507b65c9f1a217a9260d73fcef936c646ee77526c472aef6b41c75099",
     "technicalChecks": "accepted by user"
-  }
+  },
+  "platformPublishing": {
+    "instagram": {
+      "status": "Published",
+      "url": "https://www.instagram.com/reel/DgZ3Y1NB7Iw/",
+      "publishedAt": null,
+      "confirmationSource": "user supplied published Reel URL",
+      "reportedOn": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "publicationTimezone": "Asia/Kolkata",
+      "datePrecision": "day"
+    },
+    "linkedin": {
+      "status": "Ready to Publish",
+      "approval": "pending human confirmation",
+      "url": null
+    }
+  },
+  "brand": "RITRIX",
+  "instagramHandle": "@ritrrix"
 }

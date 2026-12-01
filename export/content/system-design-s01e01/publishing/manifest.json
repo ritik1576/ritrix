@@ -4,10 +4,10 @@
   "visualApproval": "approved by user",
   "technicalChecks": "accepted by user",
   "listeningApproval": "pending human confirmation",
-  "publishingApproval": "pending human confirmation",
+  "publishingApproval": "Instagram publication confirmed by user; LinkedIn pending human confirmation",
   "publishingMode": "manual",
   "publishedUrls": {
-    "instagram": null,
+    "instagram": "https://www.instagram.com/reel/DgZ3Y1NB7Iw/",
     "linkedin": null
   },
   "assets": [
@@ -47,5 +47,24 @@
       "sha256": "af8adca2ac8dfe78af524528028509a8f118ae4581648304d3d0b6a02c650aa7"
     }
   ],
-  "qualityReport": "../production/final/QUALITY_REPORT.md"
+  "qualityReport": "../production/final/QUALITY_REPORT.md",
+  "platformPublishing": {
+    "instagram": {
+      "status": "Published",
+      "url": "https://www.instagram.com/reel/DgZ3Y1NB7Iw/",
+      "publishedAt": null,
+      "confirmationSource": "user supplied published Reel URL",
+      "reportedOn": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "publicationTimezone": "Asia/Kolkata",
+      "datePrecision": "day"
+    },
+    "linkedin": {
+      "status": "Ready to Publish",
+      "approval": "pending human confirmation",
+      "url": null
+    }
+  },
+  "brand": "RITRIX",
+  "instagramHandle": "@ritrrix"
 }

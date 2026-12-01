@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "packageId": "system-design-s01e02",
+  "seriesId": "system-design-from-zero-to-scale",
+  "episodeId": "system-design-from-zero-to-scale-s01e02",
+  "lifecycleStatus": "Script Ready",
+  "topic": "Turn Product Requests into Requirements",
+  "category": "System Design",
+  "targetAudience": "Beginner to intermediate software developers",
+  "difficulty": "beginner",
+  "platforms": [
+    "instagram_reels",
+    "linkedin"
+  ],
+  "generatedAt": "2026-12-01T11:38:17.181981+00:00",
+  "estimatedVideoDurationSeconds": 87.396,
+  "actualVideoDurationSeconds": null,
+  "files": {
+    "topicRequest": "topic_request.json",
+    "research": "research.json",
+    "videoContent": "video_content.json",
+    "storyboard": "storyboard.json",
+    "platformAssets": "platform_assets.json",
+    "reelConfig": "reel_config.json",
+    "review": "review.md"
+  },
+  "approval": {
+    "status": "pending",
+    "requiredScopes": [
+      "script",
+      "storyboard"
+    ],
+    "approvedBy": null,
+    "approvedAt": null,
+    "approvedFileHashes": {}
+  },
+  "brand": "RITRIX",
+  "instagramHandle": "@ritrrix",
+  "scriptVersion": 1,
+  "availableProductionAssets": {
+    "narrationText": "production/episode02_narration.txt",
+    "instagramCaption": "production/instagram_caption.md",
+    "instagramCover": "production/instagram_reel_cover.svg",
+    "instagramCoverPng": "production/instagram_reel_cover.png",
+    "linkedinPost": "production/linkedin/post.md",
+    "storyboardContactSheet": "production/visual_preview/storyboard_contact_sheet.png",
+    "sceneLayerPlan": "production/scene_layer_plan.json"
+  },
+  "platformPublishing": {
+    "instagram_reels": {
+      "status": "draft",
+      "publishedUrl": null
+    },
+    "linkedin": {
+      "status": "draft",
+      "publishedUrl": null
+    }
+  }
+}

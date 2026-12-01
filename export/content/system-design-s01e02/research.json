@@ -1,0 +1,188 @@
+{
+  "topic": "Turn Product Requests into Requirements",
+  "researchedAt": "2026-12-01",
+  "sources": [
+    {
+      "id": "microsoft-nfr",
+      "title": "Non-Functional Requirements Capture",
+      "publisher": "Microsoft Engineering Fundamentals Playbook",
+      "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/",
+      "sourceType": "official_documentation"
+    },
+    {
+      "id": "google-slo",
+      "title": "Implementing SLOs",
+      "publisher": "Google SRE",
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "sourceType": "official_documentation"
+    },
+    {
+      "id": "stripe-retries",
+      "title": "Idempotent requests",
+      "publisher": "Stripe",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "sourceType": "official_api_documentation"
+    }
+  ],
+  "claims": [
+    {
+      "id": "functional-behavior",
+      "concept": "What must it do?",
+      "heading": "What must it do?",
+      "verifiedFact": "Functional behavior and operational quality attributes should be made specific and testable.",
+      "plainLanguage": "What must it do?",
+      "narration": "Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.",
+      "keyTerms": [
+        "functional requirements",
+        "order",
+        "confirmation"
+      ],
+      "sourceIds": [
+        "microsoft-nfr"
+      ],
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "place an order",
+          "target": "place-order"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "show its confirmation",
+          "target": "confirm-order"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "track delivery",
+          "target": "track-delivery"
+        }
+      ]
+    },
+    {
+      "id": "measurable-quality",
+      "concept": "What does “fast” mean?",
+      "heading": "What does “fast” mean?",
+      "verifiedFact": "An SLI measures service outcomes; an SLO sets a target over a defined period. Food-delivery numbers here are illustrative, not source claims.",
+      "plainLanguage": "What does “fast” mean?",
+      "narration": "Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.",
+      "keyTerms": [
+        "SLI",
+        "SLO",
+        "illustrative target"
+      ],
+      "sourceIds": [
+        "google-slo"
+      ],
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "ninety-nine percent",
+          "target": "example-goal"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "service level indicator",
+          "target": "show-sli"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "service level objective",
+          "target": "show-slo"
+        }
+      ]
+    },
+    {
+      "id": "failure-criterion",
+      "concept": "What should a retry do?",
+      "heading": "What should a retry do?",
+      "verifiedFact": "Stripe documents idempotency keys for safely retrying a request without performing an operation twice. The scene states the desired behavior, not a complete implementation.",
+      "plainLanguage": "What should a retry do?",
+      "narration": "Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.",
+      "keyTerms": [
+        "acceptance criterion",
+        "safe retry"
+      ],
+      "sourceIds": [
+        "stripe-retries"
+      ],
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "payment succeeds",
+          "target": "paid"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "response is lost",
+          "target": "lost-response"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "should not create a second charge",
+          "target": "safe-retry"
+        }
+      ]
+    },
+    {
+      "id": "scope-constraints",
+      "concept": "Clarify the boundaries.",
+      "heading": "Clarify the boundaries.",
+      "verifiedFact": "Quality requirements should reflect business priorities, constraints and explicit scope.",
+      "plainLanguage": "Clarify the boundaries.",
+      "narration": "Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.",
+      "keyTerms": [
+        "scope",
+        "constraints",
+        "unknowns"
+      ],
+      "sourceIds": [
+        "microsoft-nfr"
+      ],
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "one city",
+          "target": "city-scope"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "dinner time",
+          "target": "peak-scope"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "budget and dependencies",
+          "target": "constraints"
+        }
+      ]
+    }
+  ]
+}

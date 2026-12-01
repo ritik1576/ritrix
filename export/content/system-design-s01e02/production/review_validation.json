@@ -1,0 +1,15 @@
+{
+  "status": "review_assets_validated",
+  "sharedFrozenInputsVerified": 75,
+  "wholeLayersMeasured": 31,
+  "fontLoaded": true,
+  "textAndComponentBounds": "pass",
+  "cover": "1080x1920; embedded fonts, text/crop/badge bounds validated by existing Chrome exporter",
+  "storyboard": "6 PNGs plus contact sheet rendered and visually inspected",
+  "phraseAnchors": "all match narration; actual timestamps pending audio",
+  "humanApproval": "pending",
+  "audioAndVideoValidation": "not applicable yet; narration not generated and final MP4 not rendered",
+  "selectedLinkedInFormat": "text_post",
+  "sourceResearch": "Microsoft, Google SRE and Stripe primary documentation",
+  "infrastructureModified": false
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "system-design-s01e02",
+  "topic": "Turn Product Requests into Requirements",
+  "category": "System Design",
+  "targetAudience": "Beginner to intermediate software developers",
+  "difficulty": "beginner",
+  "platforms": [
+    "instagram_reels",
+    "linkedin"
+  ],
+  "seriesId": "system-design-from-zero-to-scale",
+  "episodeId": "system-design-from-zero-to-scale-s01e02",
+  "linkedinMode": "episode_linked",
+  "linkedinCategory": "engineering_insights",
+  "hookHeading": "“Fast” is not a requirement.",
+  "hook": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+  "hookAnnotation": "What would you build, measure and test?",
+  "coverTitle": "Turn ideas into requirements",
+  "episodeLabel": "SEASON 01 · PART 02",
+  "seriesLabel": "SYSTEM DESIGN · FROM ZERO TO SCALE",
+  "claimOrder": [
+    "functional-behavior",
+    "measurable-quality",
+    "failure-criterion",
+    "scope-constraints"
+  ],
+  "takeaway": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+  "takeawayHeading": "Make the goal testable.",
+  "callToAction": "In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
+  "nextEpisodeTeaser": "In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
+  "discussionPrompt": "Which ambiguity would you resolve first: confirmation timing, retry behavior, or peak workload?",
+  "brand": "RITRIX",
+  "hashtags": [
+    "#SystemDesign",
+    "#SoftwareArchitecture",
+    "#BackendEngineering",
+    "#RITRIX"
+  ],
+  "hookVisualEvent": {
+    "action": "reveal",
+    "anchorPhrase": "fast and reliable",
+    "target": "fast-reliable"
+  },
+  "takeawayVisualEvent": {
+    "action": "highlight",
+    "anchorPhrase": "behavior",
+    "target": "requirements-recap"
+  }
+}

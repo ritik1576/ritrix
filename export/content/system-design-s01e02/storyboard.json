@@ -1,0 +1,852 @@
+{
+  "visualSystem": "engineering_whiteboard",
+  "rendererIndependent": true,
+  "renderer": "Resolve component IDs through the existing motion library and selected renderer adapter.",
+  "scenes": [
+    {
+      "sceneIndex": 0,
+      "scene": "Opening hook",
+      "heading": "“Fast” is not a requirement.",
+      "annotation": "What would you build, measure and test?",
+      "visualTemplate": "vague_goal_question",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "fast and reliable",
+          "target": "fast-reliable",
+          "targetId": "fast-reliable",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "what would you actually build",
+          "target": "hook-test",
+          "targetId": "hook-test",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "microsoft-nfr"
+      ],
+      "composition": {
+        "purpose": "Challenge vague goals with a large app illustration.",
+        "layout": "vague_goal_question",
+        "previewSubheading": "“Fast” is not a requirement.",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_01.png"
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "What must it do?",
+      "heading": "What must it do?",
+      "annotation": "What must it do?",
+      "visualTemplate": "progressive_user_journey",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term",
+        "database"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight",
+        "database_iso"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "database_iso",
+          "export": "IsometricDatabase",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "database",
+            "persistent_storage"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "place an order",
+          "target": "place-order",
+          "targetId": "place-order",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "show its confirmation",
+          "target": "confirm-order",
+          "targetId": "confirm-order",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "track delivery",
+          "target": "track-delivery",
+          "targetId": "track-delivery",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "microsoft-nfr"
+      ],
+      "composition": {
+        "purpose": "Build the three user-visible behaviors sequentially.",
+        "layout": "progressive_user_journey",
+        "previewSubheading": "What must it do?",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_02.png"
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "What does “fast” mean?",
+      "heading": "What does “fast” mean?",
+      "annotation": "What does “fast” mean?",
+      "visualTemplate": "sli_slo_comparison",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "ninety-nine percent",
+          "target": "example-goal",
+          "targetId": "example-goal",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "service level indicator",
+          "target": "show-sli",
+          "targetId": "show-sli",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "service level objective",
+          "target": "show-slo",
+          "targetId": "show-slo",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "google-slo"
+      ],
+      "composition": {
+        "purpose": "Separate measurement from its agreed target; label numbers illustrative.",
+        "layout": "sli_slo_comparison",
+        "previewSubheading": "What does “fast” mean?",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_03.png"
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "What should a retry do?",
+      "heading": "What should a retry do?",
+      "annotation": "What should a retry do?",
+      "visualTemplate": "payment_retry_acceptance",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "payment succeeds",
+          "target": "paid",
+          "targetId": "paid",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "response is lost",
+          "target": "lost-response",
+          "targetId": "lost-response",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "should not create a second charge",
+          "target": "safe-retry",
+          "targetId": "safe-retry",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "stripe-retries"
+      ],
+      "composition": {
+        "purpose": "Show success, lost response and safe retry as distinct states.",
+        "layout": "payment_retry_acceptance",
+        "previewSubheading": "What should a retry do?",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_04.png"
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Clarify the boundaries.",
+      "heading": "Clarify the boundaries.",
+      "annotation": "Clarify the boundaries.",
+      "visualTemplate": "scope_workload_constraints",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "one city",
+          "target": "city-scope",
+          "targetId": "city-scope",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "dinner time",
+          "target": "peak-scope",
+          "targetId": "peak-scope",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "budget and dependencies",
+          "target": "constraints",
+          "targetId": "constraints",
+          "sequence": 3,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "microsoft-nfr"
+      ],
+      "composition": {
+        "purpose": "Reveal scope, workload and constraints before architecture.",
+        "layout": "scope_workload_constraints",
+        "previewSubheading": "Clarify the boundaries.",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_05.png"
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "The takeaway",
+      "heading": "Make the goal testable.",
+      "annotation": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+      "visualTemplate": "requirements_recap_teaser",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "highlight",
+          "anchorPhrase": "behavior",
+          "target": "requirements-recap",
+          "targetId": "requirements-recap",
+          "sequence": 1,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "In Part 3",
+          "target": "next-part",
+          "targetId": "next-part",
+          "sequence": 2,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "motionCue": "Reveal the complete target layer, then hold for reading.",
+          "transitionDurationMs": 420
+        }
+      ],
+      "sourceIds": [
+        "google-slo",
+        "microsoft-nfr",
+        "stripe-retries"
+      ],
+      "composition": {
+        "purpose": "Retain the app while recapping the requirement and revealing Part 03.",
+        "layout": "requirements_recap_teaser",
+        "previewSubheading": "Make the goal testable.",
+        "timingSource": "imported_narration_phrase_timestamps"
+      },
+      "reviewFrame": "production/visual_preview/scene_06.png"
+    }
+  ]
+}

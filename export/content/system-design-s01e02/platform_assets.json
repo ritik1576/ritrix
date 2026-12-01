@@ -1,0 +1,230 @@
+{
+  "topic": "Turn Product Requests into Requirements",
+  "linkedin": {
+    "contentStrategy": "engineering_insights",
+    "postMode": "episode_linked",
+    "seriesId": "system-design-from-zero-to-scale",
+    "episodeId": "system-design-from-zero-to-scale-s01e02",
+    "formats": {
+      "text_post": {
+        "hook": "A checkout requirement can pass an API test and still fail the customer.",
+        "caption": "Clarify confirmation semantics before designing checkout.",
+        "body": "A checkout requirement can pass an API test and still fail the customer.\n\n“Return a successful response within two seconds” leaves several decisions open:\n\n• Does confirmation mean payment accepted, order stored, or restaurant acceptance?\n• Where does the clock start and stop: the server, or the customer's screen?\n• Which attempts count in the measurement, and over what window?\n• If payment succeeds but the response is lost, what must a retry do?\n\nFor a food delivery app, I would write three separate statements:\n\nBehavior: the customer can submit an order and see its status.\nQuality goal: define a confirmation-time threshold, a target proportion and a measurement window. Agree the values with product stakeholders.\nAcceptance criterion: retrying the same checkout after a lost response must not create a second charge.\n\nThat last statement is a requirement. Idempotency keys are one implementation mechanism; choosing the key, its scope and retention still needs design work.\n\nThese distinctions make architecture decisions reviewable. A diagram cannot resolve a product question that the team has not answered.\n\nWhich ambiguity would you resolve first: confirmation semantics, retry behavior, or peak workload?\n\nRITRIX\n#SystemDesign #SoftwareArchitecture #BackendEngineering #EngineeringPractices\n",
+        "discussionPrompt": "Which ambiguity would you resolve first: confirmation semantics, retry behavior, or peak workload?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#RITRIX"
+        ],
+        "sourceLinks": [
+          {
+            "title": "Non-Functional Requirements Capture",
+            "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/"
+          },
+          {
+            "title": "Implementing SLOs",
+            "url": "https://sre.google/workbook/implementing-slos/"
+          },
+          {
+            "title": "Idempotent requests",
+            "url": "https://docs.stripe.com/api/idempotent_requests"
+          }
+        ]
+      },
+      "whiteboard_infographic": {
+        "title": "Turn Product Requests into Requirements",
+        "hook": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+        "caption": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+        "discussionPrompt": "Which ambiguity would you resolve first: confirmation timing, retry behavior, or peak workload?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#RITRIX"
+        ],
+        "keyPoints": [
+          "What must it do?",
+          "What does “fast” mean?",
+          "What should a retry do?",
+          "Clarify the boundaries."
+        ],
+        "componentIds": [
+          "client_iso",
+          "connector_packet",
+          "handwritten_reveal",
+          "marker_highlight",
+          "paper_canvas",
+          "server_iso",
+          "underline"
+        ]
+      },
+      "pdf_carousel": {
+        "hook": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+        "caption": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+        "discussionPrompt": "Which ambiguity would you resolve first: confirmation timing, retry behavior, or peak workload?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#RITRIX"
+        ],
+        "slides": [
+          {
+            "slide": 1,
+            "title": "Turn Product Requests into Requirements",
+            "body": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ]
+          },
+          {
+            "slide": 2,
+            "title": "What must it do?",
+            "body": "What must it do?",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ],
+            "sourceIds": [
+              "microsoft-nfr"
+            ]
+          },
+          {
+            "slide": 3,
+            "title": "What does “fast” mean?",
+            "body": "What does “fast” mean?",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ],
+            "sourceIds": [
+              "google-slo"
+            ]
+          },
+          {
+            "slide": 4,
+            "title": "What should a retry do?",
+            "body": "What should a retry do?",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ],
+            "sourceIds": [
+              "stripe-retries"
+            ]
+          },
+          {
+            "slide": 5,
+            "title": "Clarify the boundaries.",
+            "body": "Clarify the boundaries.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ],
+            "sourceIds": [
+              "microsoft-nfr"
+            ]
+          },
+          {
+            "slide": 6,
+            "title": "The takeaway",
+            "body": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+            "componentIds": [
+              "paper_canvas",
+              "handwritten_reveal",
+              "client_iso",
+              "server_iso",
+              "connector_packet",
+              "underline",
+              "marker_highlight"
+            ]
+          }
+        ],
+        "sourceLinks": [
+          {
+            "title": "Non-Functional Requirements Capture",
+            "url": "https://microsoft.github.io/code-with-engineering-playbook/design/design-patterns/non-functional-requirements-capture-guide/"
+          },
+          {
+            "title": "Implementing SLOs",
+            "url": "https://sre.google/workbook/implementing-slos/"
+          },
+          {
+            "title": "Idempotent requests",
+            "url": "https://docs.stripe.com/api/idempotent_requests"
+          }
+        ]
+      },
+      "technical_video": {
+        "scriptRef": "video_content.json",
+        "storyboardRef": "storyboard.json",
+        "hook": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+        "caption": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test? Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
+        "discussionPrompt": "Which ambiguity would you resolve first: confirmation timing, retry behavior, or peak workload?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#RITRIX"
+        ]
+      }
+    },
+    "productionSelection": {
+      "selectedFormats": [
+        "text_post"
+      ],
+      "rationale": "Independent professional discussion; text-only avoids repeating the Reel."
+    }
+  },
+  "instagram_reels": {
+    "seriesId": "system-design-from-zero-to-scale",
+    "episodeId": "system-design-from-zero-to-scale-s01e02",
+    "sequenceMode": "structured_series",
+    "episodeTitle": "Turn Product Requests into Requirements",
+    "hook": "Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?",
+    "caption": "“Make it fast” leaves the hard questions unanswered.\n\nFor our food delivery app, separate what it must do from how well it must work. Then define failure behavior and the constraints that shape the design.\n\nThe 99% / two-second / 30-day goal in this episode is an illustrative teaching target, not a universal recommendation.\n\nSystem Design — From Zero to Scale · Season 01 · Part 02\nNext: estimate traffic and storage.\n\nSave this checklist before your next architecture sketch.\nRITRIX · @ritrrix\n\n#SystemDesign #SoftwareArchitecture #BackendEngineering #SoftwareEngineering #RITRIX\n",
+    "description": "A step-by-step explanation of Turn Product Requests into Requirements.",
+    "hashtags": [
+      "#SystemDesign",
+      "#SoftwareArchitecture",
+      "#BackendEngineering",
+      "#RITRIX"
+    ],
+    "nextEpisodeTeaser": "In Part 3, we'll estimate the traffic and storage our food delivery app needs.",
+    "coverImage": {
+      "path": "assets/reel_cover.svg",
+      "title": "Turn ideas into requirements",
+      "seriesLabel": "SYSTEM DESIGN · FROM ZERO TO SCALE",
+      "episodeLabel": "SEASON 01 · PART 02",
+      "visualSystem": "engineering_whiteboard",
+      "dimensions": "1080x1920"
+    }
+  }
+}

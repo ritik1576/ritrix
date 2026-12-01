@@ -1,0 +1,11 @@
+Make our food delivery app fast and reliable. Sounds reasonable. But what would you actually build, measure, and test?
+
+Start with what the app must do: place an order, show its confirmation, and track delivery. These are functional requirements. They describe behavior.
+
+Next, define how well it should work. For teaching, imagine a target: ninety-nine percent of valid checkout attempts show confirmation within two seconds, over a rolling thirty days. The measured percentage is a service level indicator, or SLI. The target is a service level objective, or SLO. Agree these numbers with stakeholders; they're not universal defaults.
+
+Make failure behavior testable too. If payment succeeds but the response is lost, retrying the same checkout should not create a second charge. That's an acceptance criterion: an observable result you can test.
+
+Then clarify the boundaries. Are we launching in one city? What traffic must we support at dinner time? What budget and dependencies constrain us? Record unknowns instead of guessing.
+
+Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against. In Part 3, we'll estimate the traffic and storage our food delivery app needs.

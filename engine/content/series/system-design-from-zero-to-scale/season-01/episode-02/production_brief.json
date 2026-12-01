@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "Planned",
+  "status": "Script Ready",
   "seriesId": "system-design-from-zero-to-scale",
   "season": "01",
   "targetAudience": "Beginner to intermediate software developers",
@@ -38,11 +38,14 @@
     "timing": "actual generated/imported word timestamps"
   },
   "productionState": {
-    "research": "not started",
-    "script": "not generated",
-    "storyboard": "not generated",
+    "research": "primary sources reviewed",
+    "script": "draft v1; pending human approval",
+    "storyboard": "six scenes rendered for review",
     "audio": "not generated",
     "finalRender": "not started"
   },
-  "nextAction": "Research reliable primary sources, then prepare a script/storyboard package using the existing workflow. No curriculum or engine changes required."
+  "nextAction": "One consolidated script/storyboard/platform asset review, then new narration and audio-aligned production.",
+  "brand": "RITRIX",
+  "instagramHandle": "@ritrrix",
+  "reviewPackage": "export/content/system-design-s01e02/review.md"
 }
