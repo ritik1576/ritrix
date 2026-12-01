@@ -1,82 +1,98 @@
-# Reel narration pipeline
+# Narration and subtitle pipeline
 
-`generate_reel_voiceover.py` reads scene narration from
-`engine/content/how_load_balancer_works.json`, generates speech with ElevenLabs
-using the exact configured `ELEVENLABS_VOICE_ID`, measures the returned audio,
-and asks the configured ASR endpoint for word timestamps. VoiceStudio is used
-for local transcription only. The generation pipeline will not select a
-fallback provider or voice.
+`generate_reel_voiceover.py` reads the approved scene narration, generates audio
+through the configured provider, measures the actual WAV, obtains word-level
+timestamps from the configured ASR endpoint, and writes synchronized scene
+timings and SRT captions. Provider choice does not change the script, visual
+composition, or renderer.
 
-The reusable voice, speed, pause, and duration policy is documented in
-`engine/voice/narration_guidelines.json` and
-`engine/motion/MOTION_GUIDELINES.md`. The starting speed is 0.85x. Sentence
-breaks default to 500 ms and major-concept/scene breaks to 850 ms. Generated
-effective pace is measured against the 125–140 WPM target. Total video length
-follows the actual narration duration plus its closing hold; it is not fixed at
-30 seconds. Pacing markup is added to the provider request only, so spoken
-content stays as authored.
+## Providers and voice identity
 
-The pipeline writes the narration script, voiceover WAV, scene timing JSON,
-word-derived phrase cues, and SRT into `export/`. If the full-track transcript
-misses a line, that line is re-transcribed with its own scene text as context.
-Only missing words are interpolated across the recognized audio span. Set
-`ASR_REFINE_SCENES=0` to turn off the extra scene passes.
+VoiceStudio is the default local provider. It needs no account, paid
+subscription, or API key when accessed at `http://127.0.0.1:3900/v1`. The
+project's approved reference clone is selected with `VOICESTUDIO_VOICE_ID`;
+keep the same profile ID across episodes for voice continuity. The generator
+tries one provider request for the full script. If VoiceStudio's per-request
+compute limit requires it, it groups complete scenes into requests no longer
+than the configured character cap, then adds a short 300 ms join pause. This
+keeps the number of synthesized takes low; it never adds the previous 850 ms
+pause after every scene. Sentence cadence within each request comes from
+natural provider prosody. The old
+Load Balancer MP3 may be used only as voice-reference material; it is never
+used as Episode 01 narration audio.
 
-`audio_mastering.json` defines the reusable mastering target (-16 LUFS and
-below -1 dBTP). `normalize_audio.py` writes a separate normalized WAV and a
-measurement report, leaving the generated source WAV intact. Subtitle rules
-are configured in the same timing JSON (font size, phrase word limits, wrap
-width, and two-line cap).
+ElevenLabs remains an optional provider. To use it in a future run, set
+`TTS_PROVIDER=elevenlabs`, `ELEVENLABS_API_KEY`, and the exact approved
+`ELEVENLABS_VOICE_ID` in the private environment. The pipeline never chooses a
+voice automatically. Manual audio import remains available when no provider is
+reachable.
 
-## Run the Load Balancer integration
-
-Set `ELEVENLABS_API_KEY` and the exact approved `ELEVENLABS_VOICE_ID` in the
-render environment. Do not store the API key in the repository. Start
-VoiceStudio locally for word-level transcription. Copy `.env.example` to the
-git-ignored `.env`, fill the key and exact Voice ID there, then source `.env`
-and generate the first 0.85x take:
+Configuration lives in `narration_guidelines.json`; private values belong in
+the ignored `engine/voice/.env` file or shell environment, not source code.
+Copy `.env.example` once, keep it private, then load it for a local session:
 
 ```sh
 cp engine/voice/.env.example engine/voice/.env
-# One-time setup: edit engine/voice/.env with the exact Voice ID and API key.
-# On later runs, skip the copy so your private values remain in place.
 set -a
 source engine/voice/.env
 set +a
-python3 engine/voice/generate_reel_voiceover.py
-python3 engine/voice/normalize_audio.py \
-  --input export/how_load_balancer_works_voiceover.wav \
-  --output export/how_load_balancer_works_voiceover_normalized.wav \
-  --report export/how_load_balancer_works_audio_mastering.json
-python3 engine/voice/generate_reel_voiceover.py \
-  --reuse-audio export/how_load_balancer_works_voiceover_normalized.wav
 ```
 
-Render the existing composition with its audio-derived timing and mix the
-generated voiceover into the MP4:
+VoiceStudio's `tts-1` alias uses the active local engine and supports profile
+voice IDs, provider-native speed, WAV output, and style instructions. Start the
+VoiceStudio desktop app before generating. The approved starting speed is
+0.85x; measured speaking pace should be 125–140 words per minute. If the
+generated audio falls outside that range, adjust `TTS_SPEED` and regenerate
+through the provider. Never time-stretch narration to fit a preset video
+duration.
+
+## Generate and synchronize a Reel
 
 ```sh
-swiftc -module-cache-path /private/tmp/swift-module-cache \
-  engine/renderer/render_load_balancer_reel.swift \
-  -o /private/tmp/render_load_balancer_reel_refined
-
-LOAD_BALANCER_TIMING_JSON=export/how_load_balancer_works_scene_timing.json \
-LOAD_BALANCER_OUTPUT_PATH=export/how_load_balancer_works_reel_voiceover_refined_visual.mp4 \
-/private/tmp/render_load_balancer_reel_refined
-
-swiftc -module-cache-path /private/tmp/swift-module-cache \
-  engine/renderer/mux_reel_audio.swift \
-  -o /private/tmp/mux_reel_audio_refined
-
-LOAD_BALANCER_TIMING_JSON=export/how_load_balancer_works_scene_timing.json \
-MUX_VIDEO_PATH=export/how_load_balancer_works_reel_voiceover_refined_visual.mp4 \
-VOICEOVER_AUDIO_PATH=export/how_load_balancer_works_voiceover_normalized.wav \
-MUX_OUTPUT_PATH=export/how_load_balancer_works_reel_voiceover_refined.mp4 \
-/private/tmp/mux_reel_audio_refined
+python3 engine/voice/generate_reel_voiceover.py \
+  --content export/content/system-design-s01e01/video_content.json \
+  --export-dir export/content/system-design-s01e01/production/audio_sync
 ```
 
-Optional music is off by default. Set `BACKGROUND_MUSIC_PATH` and adjust
-`BACKGROUND_MUSIC_VOLUME` and `BACKGROUND_MUSIC_DUCKED_VOLUME` to enable it.
-`ELEVENLABS_MODEL` defaults to `eleven_multilingual_v2`, which supports the
-configured speed and SSML breaks. Keep the ElevenLabs key and exact voice ID in
-environment variables; `ASR_BASE_URL` can remain pointed at local VoiceStudio.
+The command writes a new provider-generated WAV, transcription JSON, actual
+word-aligned SRT and timing JSON. Scene changes use the actual voiceover
+timestamps. Sentence and concept cadence comes from natural provider
+punctuation and paragraph prosody. The final visual
+hold defaults to 2.4 seconds, so total Reel duration follows the narration.
+
+For a manually recorded or externally generated track, use the existing import
+path instead:
+
+```sh
+python3 engine/content_pipeline/import_audio.py \
+  --package export/content/system-design-s01e01 \
+  --audio /path/to/approved_voiceover.wav
+```
+
+Import canonicalizes and normalizes audio, obtains real word-level ASR
+timestamps, aligns storyboard anchor phrases and creates subtitles and the
+animation event timeline. Audio-mastering targets remain -16 LUFS with true
+peak below -1 dBTP. Captions use Excalifont, brand colors, short phrase groups,
+and no more than two lines.
+
+Run continuity checks on the provider WAV, normalized WAV, and a decoded WAV
+export of the final MP4 audio. The validator reports exact-silence runs,
+silence-edge levels, clipping, duration, and (when comparing files) similarity
+of their 10 ms loudness envelopes. It does not alter audio or treat ordinary
+speech pauses as errors:
+
+```sh
+python3 engine/voice/validate_audio_continuity.py /path/to/narration.wav \
+  --report /path/to/narration_continuity.json
+python3 engine/voice/validate_audio_continuity.py /path/to/normalized.wav \
+  --compare /path/to/final_mp4_audio_decoded.wav \
+  --report /path/to/final_continuity.json
+```
+
+## Existing Load Balancer integration renderer
+
+The same timing generator supports `engine/content/how_load_balancer_works.json`.
+Compile and render with its current adapter, then mux audio as documented in
+the project's content production workflow. The Episode 01 renderer uses the
+existing whiteboard composition and voice timing adapter; no rendering engine
+or visual component is introduced here.

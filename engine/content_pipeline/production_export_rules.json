@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "system": "Engineering Whiteboard",
+  "editableSources": true,
+  "instagramCover": {
+    "svg": "self_contained_embedded_fonts",
+    "png": { "width": 1080, "height": 1920 },
+    "profileGridSafeY": [420, 1500]
+  },
+  "linkedinInfographic": {
+    "svg": "self_contained_embedded_fonts",
+    "png": { "width": 1080, "height": 1350 },
+    "checkMeasuredTextBounds": true
+  },
+  "linkedinCarousel": {
+    "pdf": "generate_only_when_selected",
+    "requiredSource": "selected_slides",
+    "missingSelectedSourceIsError": true
+  },
+  "storyboardReview": {
+    "contactSheet": "single_png",
+    "columns": 2,
+    "includeSceneNumbersHeadingsAndEstimatedTime": true
+  },
+  "silentPreview": {
+    "mp4": { "width": 1080, "height": 1920, "fps": 30 },
+    "durationSource": "estimated_scene_timing",
+    "requiredLabels": ["SILENT PREVIEW", "ESTIMATED TIMING", "NO AUDIO"],
+    "audioTrackCount": 0
+  },
+  "finalReel": {
+    "mp4": { "width": 1080, "height": 1920, "fps": 30 },
+    "prerequisites": ["approved_script", "approved_storyboard", "manually_imported_approved_voiceover"],
+    "neverUseSilentOrUnrelatedAudio": true,
+    "forbiddenLabels": ["SILENT PREVIEW", "ESTIMATED TIMING", "NO AUDIO", "KEYFRAME PREVIEW"]
+  },
+  "textExports": ["txt", "md"],
+  "validationRequiredBeforeReady": [
+    "embedded-fonts",
+    "no-external-svg-dependencies",
+    "measured-text-bounds",
+    "profile-grid-safe-area",
+    "png-canvas-dimensions",
+    "contact-sheet-scene-count",
+    "mp4-resolution-fps-duration-and-audio-track-count"
+  ]
+}

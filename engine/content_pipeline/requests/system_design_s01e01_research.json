@@ -1,0 +1,185 @@
+{
+  "topic": "System Design Starts with the Problem",
+  "researchedAt": "2026-11-30",
+  "sources": [
+    {
+      "id": "google-nals-workbook",
+      "title": "Non-Abstract Large Scale Design Workbook",
+      "publisher": "Google SRE",
+      "url": "https://sre.google/static/pdf/nalsd-workbook-letter.pdf",
+      "sourceType": "official_documentation",
+      "sections": [
+        "Assumptions, constraints and SLOs",
+        "Getting to an initial high-level design"
+      ]
+    },
+    {
+      "id": "aws-definitions",
+      "title": "Definitions — AWS Well-Architected Framework",
+      "publisher": "Amazon Web Services",
+      "url": "https://docs.aws.amazon.com/wellarchitected/2024-06-27/framework/definitions.html",
+      "sourceType": "official_documentation",
+      "sections": [
+        "Architecture",
+        "Components",
+        "Pillars",
+        "Trade-offs"
+      ]
+    },
+    {
+      "id": "google-slos",
+      "title": "Implementing SLOs — Site Reliability Workbook",
+      "publisher": "Google SRE",
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "sourceType": "official_documentation",
+      "sections": [
+        "SLOs",
+        "SLIs",
+        "Engineering trade-offs"
+      ]
+    },
+    {
+      "id": "stripe-idempotent-requests",
+      "title": "Idempotent requests",
+      "publisher": "Stripe",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "sourceType": "official_api_documentation",
+      "sections": [
+        "Idempotency keys",
+        "Safe retries after connection errors"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "start-with-user-needs",
+      "concept": "Start with what the user needs",
+      "heading": "What does the user need?",
+      "verifiedFact": "Google's large-scale design workbook recommends understanding what the system is supposed to do before moving into an initial high-level design.",
+      "plainLanguage": "For a food delivery app, users need to place an order, receive confirmation, and track delivery.",
+      "narration": "First, understand what your users need. They should be able to place an order, receive confirmation, and track their delivery.",
+      "keyTerms": [
+        "user needs",
+        "order",
+        "confirmation",
+        "delivery tracking"
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "send_packet",
+          "anchorPhrase": "place an order",
+          "target": "Order request"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "receive confirmation, and track their delivery",
+          "target": "Customer outcomes"
+        }
+      ]
+    },
+    {
+      "id": "make-constraints-explicit",
+      "concept": "Ask what the system must handle",
+      "heading": "Make the questions concrete",
+      "verifiedFact": "Google's design workbook recommends identifying expected workload, performance objectives, failure modes, and constraints as inputs to a high-level design.",
+      "plainLanguage": "Estimate peak order volume, decide how quickly the app should respond, and decide what users should see when payment fails.",
+      "narration": "Next, ask the important questions. How many orders can arrive during peak hours? How quickly should the system respond? What happens if a payment fails?",
+      "keyTerms": [
+        "peak workload",
+        "response time",
+        "payment failure"
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "visualTags": [
+        "metric",
+        "latency",
+        "server",
+        "heading",
+        "key_term"
+      ],
+      "visualEvents": [
+        {
+          "action": "show_component",
+          "anchorPhrase": "orders can arrive during peak hours",
+          "target": "Peak order volume"
+        },
+        {
+          "action": "highlight",
+          "anchorPhrase": "What happens if a payment fails",
+          "target": "Payment failure path"
+        }
+      ]
+    },
+    {
+      "id": "requirements-guide-architecture",
+      "concept": "Use requirements to guide architecture",
+      "heading": "Requirements guide the design",
+      "verifiedFact": "Google's design workbook treats requirements, workload, SLOs, and constraints as inputs to the initial high-level design.",
+      "plainLanguage": "User needs and operating constraints become design inputs; they help teams explain why an architecture fits.",
+      "narration": "These requirements and constraints guide your architecture.",
+      "keyTerms": [
+        "requirements",
+        "constraints",
+        "architecture"
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "visualTags": [
+        "metric",
+        "heading",
+        "key_term",
+        "connection"
+      ],
+      "visualEvents": [
+        {
+          "action": "draw_connector",
+          "anchorPhrase": "requirements and constraints guide your architecture",
+          "target": "Design inputs"
+        }
+      ]
+    },
+    {
+      "id": "choose-technologies-last",
+      "concept": "Choose technologies after understanding the problem",
+      "heading": "Choose components with a reason",
+      "verifiedFact": "AWS describes architecture decisions as trade-offs among workload goals and business context; Google's SRE workbook explains that reliability investment competes with other engineering priorities.",
+      "plainLanguage": "Choose technologies and components after the user journey and system constraints are understood.",
+      "narration": "Only then should you decide which technologies and components to use.",
+      "keyTerms": [
+        "technologies",
+        "components",
+        "architecture decisions"
+      ],
+      "sourceIds": [
+        "aws-definitions",
+        "google-slos"
+      ],
+      "visualTags": [
+        "server",
+        "database",
+        "connection",
+        "heading"
+      ],
+      "visualEvents": [
+        {
+          "action": "show_component",
+          "anchorPhrase": "technologies and components to use",
+          "target": "Technology choices"
+        }
+      ]
+    }
+  ]
+}

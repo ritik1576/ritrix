@@ -1,0 +1,31 @@
+{
+  "file": "export/content/system-design-s01e01/production/audio_sync/system-design-from-zero-to-scale-s01e01_provider_generated.wav",
+  "durationSeconds": 52.713,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -1.8783002960944342,
+  "rmsDbfs": -19.796488258184862,
+  "exactSilenceRunsOverThreshold": [
+    {
+      "start": 17.035875,
+      "end": 17.335875,
+      "duration": 0.3,
+      "edgePeakDbfs": -61.365572995989595,
+      "rms200msBeforeDbfs": -29.58226115127796,
+      "rms200msAfterDbfs": -27.467069895303453,
+      "rmsChangeDb": 2.1134659636778514
+    },
+    {
+      "start": 37.53304166666667,
+      "end": 37.83304166666667,
+      "duration": 0.3,
+      "edgePeakDbfs": -63.07417690248212,
+      "rms200msBeforeDbfs": -32.50802360627545,
+      "rms200msAfterDbfs": -26.282143285165574,
+      "rmsChangeDb": 6.22016079891451
+    }
+  ],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3
+}

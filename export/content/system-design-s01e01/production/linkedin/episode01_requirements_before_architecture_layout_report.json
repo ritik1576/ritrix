@@ -1,0 +1,156 @@
+{
+  "source": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e01/production/linkedin/episode01_requirements_before_architecture.svg",
+  "width": 1080,
+  "height": 1350,
+  "fontMetricsMeasured": true,
+  "textElements": 21,
+  "textBounds": [
+    {
+      "text": "SYSTEM DESIGN  /  PART 01",
+      "x": 96,
+      "y": 77,
+      "width": 300,
+      "height": 25
+    },
+    {
+      "text": "Requirements before",
+      "x": 64,
+      "y": 124,
+      "width": 535.302,
+      "height": 67.5
+    },
+    {
+      "text": "architecture.",
+      "x": 64,
+      "y": 183,
+      "width": 335.934,
+      "height": 67.5
+    },
+    {
+      "text": "A food delivery app makes the design questions concrete.",
+      "x": 66,
+      "y": 269,
+      "width": 585.466,
+      "height": 38.75
+    },
+    {
+      "text": "USER JOURNEY",
+      "x": 66,
+      "y": 315,
+      "width": 165.6,
+      "height": 28.75
+    },
+    {
+      "text": "Place an order",
+      "x": 85.392,
+      "y": 527,
+      "width": 189.216,
+      "height": 33.75
+    },
+    {
+      "text": "Confirm it",
+      "x": 470.632,
+      "y": 527,
+      "width": 128.736,
+      "height": 33.75
+    },
+    {
+      "text": "Track delivery",
+      "x": 808.8905,
+      "y": 527,
+      "width": 186.219,
+      "height": 33.75
+    },
+    {
+      "text": "PEAK DEMAND",
+      "x": 66,
+      "y": 627,
+      "width": 151.8,
+      "height": 28.75
+    },
+    {
+      "text": "How many orders arrive at once?",
+      "x": 66,
+      "y": 673,
+      "width": 487.878,
+      "height": 38.75
+    },
+    {
+      "text": "Set a workload target. Plan for the surge.",
+      "x": 66,
+      "y": 721,
+      "width": 398.076,
+      "height": 35
+    },
+    {
+      "text": "orders",
+      "x": 843.8,
+      "y": 805,
+      "width": 68.4,
+      "height": 23.75
+    },
+    {
+      "text": "Traffic shapes capacity and response time.",
+      "x": 351.097,
+      "y": 861,
+      "width": 377.806,
+      "height": 32.5
+    },
+    {
+      "text": "PAYMENT FAILURE",
+      "x": 66,
+      "y": 938,
+      "width": 207,
+      "height": 28.75
+    },
+    {
+      "text": "Can a retry charge twice?",
+      "x": 66,
+      "y": 985,
+      "width": 399.968,
+      "height": 40
+    },
+    {
+      "text": "Protect order state. Design safe recovery.",
+      "x": 66,
+      "y": 1034,
+      "width": 395.668,
+      "height": 35
+    },
+    {
+      "text": "PAYMENT",
+      "x": 665,
+      "y": 1068,
+      "width": 84,
+      "height": 25
+    },
+    {
+      "text": "same request key",
+      "x": 809.8,
+      "y": 1095,
+      "width": 182.4,
+      "height": 23.75
+    },
+    {
+      "text": "These answers constrain the architecture.",
+      "x": 185.839,
+      "y": 1186,
+      "width": 708.322,
+      "height": 42.5
+    },
+    {
+      "text": "Then choose components that fit.",
+      "x": 287.34000000000003,
+      "y": 1232,
+      "width": 505.32,
+      "height": 37.5
+    },
+    {
+      "text": "Engineering Whiteboard  ·  @ritik1842ba22a",
+      "x": 262.8,
+      "y": 1286,
+      "width": 554.4,
+      "height": 27.5
+    }
+  ]
+}

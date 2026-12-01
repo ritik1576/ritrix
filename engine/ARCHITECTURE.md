@@ -10,8 +10,8 @@ flowchart TD
     C --> G[Platform assets]
     F --> H[Human script/storyboard approval]
     G --> I[Content CMS ledger]
-    H --> J[Manual voiceover import]
-    J --> K[Existing normalize, transcription, subtitle timing]
+    H --> J[VoiceStudio generation or manual import]
+    J --> K[Normalize, transcribe, align subtitles and events]
     K --> L[Renderer adapter using existing motion library]
     I --> M[Manual approval, calendar, publication record, metrics]
     L --> I
@@ -28,10 +28,14 @@ flowchart TD
 - `engine/content_pipeline/manage_content.py` records human script and
   storyboard approval against SHA-256 hashes. A changed script or storyboard
   invalidates the approval.
-- `engine/content_pipeline/import_audio.py` accepts manually supplied
-  narration after approval, then uses the current normalization, transcription,
-  subtitle, and scene timing pipeline. Imported audio duration sets the actual
-  timeline; estimated duration is never treated as measured audio.
+- `engine/voice/generate_reel_voiceover.py` uses provider-independent
+  configuration with local VoiceStudio as the default, optional ElevenLabs,
+  and manual audio import as a fallback.
+- `engine/content_pipeline/import_audio.py` accepts provider-generated or
+  manually supplied narration after approval, then uses the current
+  normalization, transcription, subtitle, and scene/event timing pipeline.
+  Measured audio duration sets the actual timeline; estimated duration is never
+  treated as measured audio.
 - `engine/content_cms/` stores platform-specific drafts, versions, assets,
   approvals, independent calendar dates, manual publication records, and
   metrics in SQLite. It makes no network calls to social platforms.

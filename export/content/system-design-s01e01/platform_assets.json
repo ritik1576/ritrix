@@ -1,0 +1,165 @@
+{
+  "topic": "System Design Starts with the Problem",
+  "linkedin": {
+    "contentStrategy": "technical_education",
+    "postMode": "episode_linked",
+    "seriesId": "system-design-from-zero-to-scale",
+    "episodeId": "system-design-from-zero-to-scale-s01e01",
+    "formats": {
+      "text_post": {
+        "productionStatus": "selected",
+        "copySource": "linkedin_original_editorial_copy",
+        "hook": "An architecture review for a food delivery app should not begin with “Redis or Postgres?”",
+        "caption": "An architecture review for a food delivery app should not begin with “Redis or Postgres?”\n\nStart by making the product constraints concrete:\n• When is an order considered confirmed?\n• How much checkout traffic might arrive at peak?\n• How quickly should confirmation reach the customer?\n• If payment times out, how will a retry avoid repeating the same charge?\n\nA timeout does not tell a client whether the server completed the operation. Give retries a stable identity: Stripe's API documentation describes idempotency keys for safely repeating a request without performing the same operation twice.\n\nThose answers shape order state, idempotency, capacity planning, and service boundaries. They also make later technology choices explainable.\n\nWhich would you clarify first: order confirmation, peak traffic, or payment retries?\n\n#SystemDesign #SoftwareArchitecture #BackendEngineering #Engineering",
+        "body": "An architecture review for a food delivery app should not begin with “Redis or Postgres?”\n\nStart by making the product constraints concrete:\n• When is an order considered confirmed?\n• How much checkout traffic might arrive at peak?\n• How quickly should confirmation reach the customer?\n• If payment times out, how will a retry avoid repeating the same charge?\n\nA timeout does not tell a client whether the server completed the operation. Give retries a stable identity: Stripe's API documentation describes idempotency keys for safely repeating a request without performing the same operation twice.\n\nThose answers shape order state, idempotency, capacity planning, and service boundaries. They also make later technology choices explainable.\n\nWhich would you clarify first: order confirmation, peak traffic, or payment retries?\n\n#SystemDesign #SoftwareArchitecture #BackendEngineering #Engineering",
+        "discussionPrompt": "Which would you clarify first in a food delivery design: order confirmation, peak traffic, or payment retries?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#Engineering"
+        ],
+        "sourceLinks": [
+          {
+            "title": "Non-Abstract Large Scale Design Workbook",
+            "url": "https://sre.google/static/pdf/nalsd-workbook-letter.pdf"
+          },
+          {
+            "title": "Definitions — AWS Well-Architected Framework",
+            "url": "https://docs.aws.amazon.com/wellarchitected/2024-06-27/framework/definitions.html"
+          },
+          {
+            "title": "Implementing SLOs — Site Reliability Workbook",
+            "url": "https://sre.google/workbook/implementing-slos/"
+          },
+          {
+            "title": "Idempotent requests",
+            "url": "https://docs.stripe.com/api/idempotent_requests"
+          }
+        ]
+      },
+      "whiteboard_infographic": {
+        "productionStatus": "selected",
+        "title": "Requirements Before Architecture",
+        "hook": "Start with the decisions the food delivery product has to get right.",
+        "caption": "A clear user journey, workload expectation, and payment-failure policy are design inputs. They tell you what the architecture needs to support before you pick components.",
+        "discussionPrompt": "Which would you clarify first in a food delivery design: order confirmation, peak traffic, or payment retries?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#Engineering"
+        ],
+        "keyPoints": [
+          "Place an order, confirm it, and track delivery.",
+          "Estimate peak demand and the response time users need.",
+          "Make payment retry behavior safe before selecting components."
+        ],
+        "componentIds": [
+          "client_iso",
+          "server_iso",
+          "database_iso",
+          "connector_packet",
+          "metric_graph",
+          "marker_highlight",
+          "paper_canvas"
+        ],
+        "assetPath": "production/linkedin/episode01_requirements_before_architecture.svg",
+        "sourceLinks": [
+          {
+            "title": "Non-Abstract Large Scale Design Workbook",
+            "url": "https://sre.google/static/pdf/nalsd-workbook-letter.pdf"
+          },
+          {
+            "title": "Definitions — AWS Well-Architected Framework",
+            "url": "https://docs.aws.amazon.com/wellarchitected/2024-06-27/framework/definitions.html"
+          },
+          {
+            "title": "Implementing SLOs — Site Reliability Workbook",
+            "url": "https://sre.google/workbook/implementing-slos/"
+          },
+          {
+            "title": "Idempotent requests",
+            "url": "https://docs.stripe.com/api/idempotent_requests"
+          }
+        ]
+      },
+      "pdf_carousel": {
+        "productionStatus": "not_selected",
+        "selectionNote": "The topic is one decision map; the single infographic is clearer than splitting the same material across pages.",
+        "hook": "",
+        "caption": "",
+        "discussionPrompt": "Which would you clarify first in a food delivery design: order confirmation, peak traffic, or payment retries?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#Engineering"
+        ],
+        "slides": [],
+        "sourceLinks": [
+          {
+            "title": "Non-Abstract Large Scale Design Workbook",
+            "url": "https://sre.google/static/pdf/nalsd-workbook-letter.pdf"
+          },
+          {
+            "title": "Definitions — AWS Well-Architected Framework",
+            "url": "https://docs.aws.amazon.com/wellarchitected/2024-06-27/framework/definitions.html"
+          },
+          {
+            "title": "Implementing SLOs — Site Reliability Workbook",
+            "url": "https://sre.google/workbook/implementing-slos/"
+          }
+        ]
+      },
+      "technical_video": {
+        "productionStatus": "not_selected",
+        "selectionNote": "The Instagram narration is the only Episode 01 video script. A second video format would duplicate it.",
+        "scriptRef": "",
+        "storyboardRef": "",
+        "hook": "",
+        "caption": "",
+        "discussionPrompt": "Which would you clarify first in a food delivery design: order confirmation, peak traffic, or payment retries?",
+        "hashtags": [
+          "#SystemDesign",
+          "#SoftwareArchitecture",
+          "#BackendEngineering",
+          "#Engineering"
+        ]
+      }
+    },
+    "copySource": "linkedin_original_editorial_copy",
+    "productionSelection": {
+      "selectedFormats": [
+        "text_post",
+        "whiteboard_infographic"
+      ],
+      "selectionReason": "One practical architecture decision reads well as text and is clarified by a single relationship map; a carousel and video would repeat the same point."
+    }
+  },
+  "instagram_reels": {
+    "seriesId": "system-design-from-zero-to-scale",
+    "episodeId": "system-design-from-zero-to-scale-s01e01",
+    "sequenceMode": "structured_series",
+    "episodeTitle": "System Design Starts with the Problem",
+    "hook": "Imagine you're building a food delivery app. Where would you start? With Redis? Microservices? Or a database? Not yet.",
+    "caption": "Before choosing Redis or microservices, define the user outcome. For a food delivery app, that means ordering, confirmation, and delivery tracking—then clarifying peak demand and payment failure behavior.\n\nPart 01/15 · System Design — From Zero to Scale\n\nNext: turn this product idea into actual system requirements.",
+    "description": "A step-by-step explanation of System Design Starts with the Problem.",
+    "hashtags": [
+      "#SystemDesign",
+      "#SoftwareArchitecture",
+      "#Engineering",
+      "#SoftwareEngineering",
+      "#TechEducation"
+    ],
+    "nextEpisodeTeaser": "In Part 2, we'll turn this food delivery app idea into actual system requirements.",
+    "coverImage": {
+      "path": "assets/reel_cover.svg",
+      "title": "Start with the User Problem",
+      "seriesLabel": "SYSTEM DESIGN — FROM ZERO TO SCALE",
+      "episodeLabel": "SEASON 01 · EPISODE 01",
+      "visualSystem": "engineering_whiteboard",
+      "dimensions": "1080x1920"
+    }
+  }
+}

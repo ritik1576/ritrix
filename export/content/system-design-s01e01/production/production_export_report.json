@@ -1,0 +1,107 @@
+{
+  "estimatedDurationSeconds": 52.075,
+  "exports": [
+    {
+      "fonts": {
+        "fontsEmbedded": true,
+        "renderer": "Chrome headless"
+      },
+      "height": 1920,
+      "png": "assets/reel_cover.png",
+      "source": "assets/reel_cover.svg",
+      "width": 1080
+    },
+    {
+      "fonts": {
+        "fontsEmbedded": true,
+        "renderer": "Chrome headless"
+      },
+      "height": 1350,
+      "png": "production/linkedin/episode01_requirements_before_architecture.png",
+      "source": "production/linkedin/episode01_requirements_before_architecture.svg",
+      "width": 1080
+    }
+  ],
+  "finalReel": {
+    "status": "ready_to_publish",
+    "path": "production/final/system_design_s01e01_final.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "durationSeconds": 57.9,
+    "audioGenerated": true,
+    "audioProvider": "voicestudio",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "audioDurationSeconds": 55.48833333333334,
+    "rendered": true,
+    "subtitles": "production/audio_sync/system-design-s01e01_reel_voiceover.srt",
+    "timing": "production/audio_sync/system-design-s01e01_scene_timing.json",
+    "audioMastering": "production/audio_sync/audio_mastering.json",
+    "backgroundMusic": false,
+    "sha256": "7dd6970b5b850308b3dfe49dc07bc101f231bc9626dead4977019b80357fe41f",
+    "fileSizeBytes": 13159958
+  },
+  "linkedinCarouselPdf": "not_selected",
+  "linkedinSelectedFormats": [
+    "text_post",
+    "whiteboard_infographic"
+  ],
+  "packageId": "system-design-s01e01",
+  "storytellingUpdate": {
+    "eventDirection": "phrase_anchored_in_storyboard_json",
+    "renderedWithActualEpisode01Audio": true,
+    "renderStatus": "complete",
+    "actualEventCount": 17,
+    "actualSubtitlePhraseCount": 28
+  },
+  "silentVisualPreview": {
+    "audioTrackCount": 0,
+    "durationSeconds": 52.1,
+    "fps": 30,
+    "frameCount": 1563,
+    "height": 1920,
+    "label": "SILENT PREVIEW · ESTIMATED TIMING",
+    "path": "production/visual_preview/episode01_silent_preview.mp4",
+    "sampledFramePaths": [
+      "production/visual_preview/validation_frame_01.png",
+      "production/visual_preview/validation_frame_02.png",
+      "production/visual_preview/validation_frame_03.png",
+      "production/visual_preview/validation_frame_04.png",
+      "production/visual_preview/validation_frame_05.png",
+      "production/visual_preview/validation_frame_06.png"
+    ],
+    "width": 1080,
+    "status": "superseded_static_preview_not_synced_to_episode01_event_storyboard"
+  },
+  "storyboardContactSheet": {
+    "height": 3545,
+    "path": "production/visual_preview/storyboard_contact_sheet.png",
+    "sceneCount": 6,
+    "width": 1328
+  },
+  "actualDurationSeconds": 57.88845833333333,
+  "finalRenderValidation": {
+    "audioTrackCount": 0,
+    "durationSeconds": 57.9,
+    "eventCount": 17,
+    "eventTiming": "animation_timeline.json",
+    "fps": 30,
+    "frameCount": 1737,
+    "height": 1920,
+    "path": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e01/production/audio_sync/episode01_visual_timed.mp4",
+    "sampleTimes": [
+      1.2,
+      10.5,
+      24.1,
+      28.5,
+      34,
+      38.2,
+      45.2,
+      51,
+      56.6
+    ],
+    "sceneTiming": "system-design-s01e01_scene_timing.json",
+    "subtitleCueCount": 28,
+    "width": 1080
+  },
+  "finalMp4Validation": "production/audio_sync/final_mp4_validation.json"
+}

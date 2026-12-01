@@ -1,0 +1,228 @@
+{
+  "type": "static_scene_keyframes_with_phrase_anchored_motion_plan",
+  "resolution": "1080x1920",
+  "scenes": [
+    {
+      "name": "scene_01.svg",
+      "heading": "Start with the user.",
+      "layout": "technology_choice_to_user_outcome",
+      "purpose": "A visual question stack of Redis, microservices, and database choices collapses toward the customer and the unmet need.",
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "Imagine you're building a food delivery app",
+          "target": "Food-delivery premise",
+          "targetId": "food-delivery-context",
+          "motionCue": "quick marker sketch with restrained scale-in",
+          "sequence": 1,
+          "transitionDurationMs": 650,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "write",
+          "anchorPhrase": "Where would you start?",
+          "target": "Opening question",
+          "targetId": "opening-question",
+          "motionCue": "handwritten reveal",
+          "sequence": 2,
+          "transitionDurationMs": 520,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "With Redis?",
+          "target": "First technology option",
+          "targetId": "choice-redis",
+          "motionCue": "small marker card appears",
+          "sequence": 3,
+          "transitionDurationMs": 340,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Microservices?",
+          "target": "Second technology option",
+          "targetId": "choice-microservices",
+          "motionCue": "small marker card appears",
+          "sequence": 4,
+          "transitionDurationMs": 340,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Or a database?",
+          "target": "Third technology option",
+          "targetId": "choice-database",
+          "motionCue": "small marker card appears",
+          "sequence": 5,
+          "transitionDurationMs": 340,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "dismiss_and_reveal",
+          "anchorPhrase": "Not yet.",
+          "target": "Choices recede; customer need becomes the focal point",
+          "targetId": "customer-need",
+          "motionCue": "soft retreat then handwritten focus reveal",
+          "sequence": 6,
+          "transitionDurationMs": 620,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ]
+    },
+    {
+      "name": "scene_02.svg",
+      "heading": "Show the user journey.",
+      "layout": "left_to_right_customer_journey",
+      "purpose": "A customer places an order, the application confirms it, and the customer can track delivery.",
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "place an order",
+          "target": "Customer initiates an order",
+          "targetId": "order-request",
+          "motionCue": "draw connector from client to order app; packet follows the line",
+          "sequence": 1,
+          "transitionDurationMs": 640,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "receive confirmation",
+          "target": "Order confirmation returns to customer",
+          "targetId": "order-confirmation",
+          "motionCue": "draw return connector and mark the receiving client",
+          "sequence": 2,
+          "transitionDurationMs": 580,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "track their delivery",
+          "target": "Delivery tracking state appears",
+          "targetId": "delivery-tracking",
+          "motionCue": "draw route to location pin and reveal the pin",
+          "sequence": 3,
+          "transitionDurationMs": 620,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ]
+    },
+    {
+      "name": "scene_03.svg",
+      "heading": "Ask what can go wrong.",
+      "layout": "peak_load_capacity",
+      "purpose": "A rising stream of orders meets a capacity and latency view.",
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "peak hours",
+          "target": "A burst of incoming orders",
+          "targetId": "peak-orders",
+          "motionCue": "sequential request strokes converge on the order app",
+          "sequence": 1,
+          "transitionDurationMs": 620,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "animate_metric",
+          "anchorPhrase": "system respond",
+          "target": "Response-time constraint",
+          "targetId": "response-time",
+          "motionCue": "draw the existing latency graph as the response target is discussed",
+          "sequence": 2,
+          "transitionDurationMs": 720,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "failure_then_recovery",
+          "anchorPhrase": "payment fails",
+          "target": "Payment failure and recovery decision",
+          "targetId": "payment-failure-recovery",
+          "motionCue": "show payment attempt, failure mark, then an unresolved recovery branch",
+          "sequence": 3,
+          "transitionDurationMs": 820,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ]
+    },
+    {
+      "name": "scene_04.svg",
+      "heading": "Requirements guide the design.",
+      "layout": "latency_and_payment_failure_split",
+      "purpose": "Response time and a failed-payment branch are shown as two related but distinct system constraints.",
+      "visualEvents": [
+        {
+          "action": "connect_requirements",
+          "anchorPhrase": "guide your architecture",
+          "target": "Requirement labels connect to design inputs",
+          "targetId": "requirement-links",
+          "motionCue": "draw the existing connectors from user journey, workload, and response-time needs",
+          "sequence": 1,
+          "transitionDurationMs": 720,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ]
+    },
+    {
+      "name": "scene_05.svg",
+      "heading": "Choose components with a reason.",
+      "layout": "requirements_to_component_choices",
+      "purpose": "User needs and constraints map to the components that must support them.",
+      "visualEvents": [
+        {
+          "action": "reveal_choices",
+          "anchorPhrase": "technologies and components to use",
+          "target": "Existing components appear as justified choices",
+          "targetId": "component-choices",
+          "motionCue": "reveal component groups after their requirement links",
+          "sequence": 1,
+          "transitionDurationMs": 700,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ]
+    },
+    {
+      "name": "scene_06.svg",
+      "heading": "Solve problems first.",
+      "layout": "resolved_architecture_takeaway",
+      "purpose": "The customer journey and constraints resolve into one legible system picture.",
+      "visualEvents": [
+        {
+          "action": "resolve_architecture",
+          "anchorPhrase": "solving problems",
+          "target": "The food-delivery architecture resolves into one view",
+          "targetId": "resolved-architecture",
+          "motionCue": "draw the client-to-app and app-to-data paths in sequence",
+          "sequence": 1,
+          "transitionDurationMs": 780,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "highlight_takeaway",
+          "anchorPhrase": "Welcome to System Design",
+          "target": "Series identity and takeaway settle over the architecture",
+          "targetId": "series-brand",
+          "motionCue": "marker highlight and restrained handwritten reveal",
+          "sequence": 2,
+          "transitionDurationMs": 560,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal_teaser",
+          "anchorPhrase": "In Part 2",
+          "target": "Part 02 requirements teaser",
+          "targetId": "part-02-teaser",
+          "motionCue": "reveal a compact teaser while retaining the full architecture",
+          "sequence": 3,
+          "transitionDurationMs": 560,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ]
+    }
+  ],
+  "audioSynchronized": false,
+  "exactEventTimesAvailable": false,
+  "finalMp4Rendered": false,
+  "priorSilentPreviewIsSuperseded": true
+}

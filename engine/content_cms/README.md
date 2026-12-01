@@ -25,6 +25,11 @@ multi-page PDF carousels, and technical video posts. Each supports a hook,
 caption, discussion prompt, and relevant hashtags. Its episode relationship is
 stored independently from Instagram's series sequence.
 
+LinkedIn copy is authored independently from Instagram narration. Use the
+format that suits the idea instead of producing every format by default. See
+[`LINKEDIN_WRITING_GUIDELINES.md`](LINKEDIN_WRITING_GUIDELINES.md) for the
+editorial, format-selection, and personal-experience rules.
+
 Professional-experience and build-in-public items require an
 experienceEvidence object explicitly supplied by Ritik. The pipeline refuses
 those categories without it. It must never invent projects, achievements,
@@ -46,6 +51,34 @@ Publishing remains manual. The current module only prepares records and
 calendar entries. It does not post, comment, like, or message. A future
 platform adapter may be added only after explicit platform authorization and
 must use this same approval and publishing ledger.
+
+### Series and episode registry
+
+Initialize the same SQLite ledger, register a curriculum, and validate the
+ordered episode records before production:
+
+    python3 engine/content_cms/manage.py init
+    python3 engine/content_cms/manage.py import-curriculum --curriculum engine/content/series/system-design-from-zero-to-scale/season-01/curriculum.json
+    python3 engine/content_pipeline/validate_series.py --curriculum engine/content/series/system-design-from-zero-to-scale/season-01/curriculum.json --db engine/content_cms/content.sqlite3
+
+The database enforces unique episode IDs, numbering within a series, and a
+content fingerprint. Advance episode lifecycle one step at a time. `Script
+Ready` requires both reviewed source paths; `Approved` remains a human action:
+
+    python3 engine/content_cms/manage.py episode-status --episode-id system-design-from-zero-to-scale-s01e01 --status Researched
+    python3 engine/content_cms/manage.py episode-status --episode-id system-design-from-zero-to-scale-s01e01 --status 'Script Ready' --script-path export/content/system-design-s01e01/video_content.json --storyboard-path export/content/system-design-s01e01/storyboard.json
+
+After the package approver records both hash-verified approvals, advance the
+series record with the approved package path:
+
+    python3 engine/content_pipeline/manage_content.py approve --package export/content/<episode-slug> --approver "Reviewer Name" --approve-script --approve-storyboard
+    python3 engine/content_cms/manage.py episode-status --episode-id <episode-id> --status Approved --approval-package export/content/<episode-slug>
+
+After approval, import the platform drafts for the episode package. The import
+requires its curriculum episode to exist and creates separate Instagram and
+LinkedIn records linked by series and episode IDs. Existing content version,
+asset, platform approval, schedule, publication, and metrics records remain in
+the same ledger.
 
 ## CLI
 

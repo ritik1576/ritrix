@@ -1,0 +1,17 @@
+SCENE 1: Opening hook
+Imagine you're building a food delivery app. Where would you start? With Redis? Microservices? Or a database? Not yet.
+
+SCENE 2: Start with what the user needs
+First, understand what your users need. They should be able to place an order, receive confirmation, and track their delivery.
+
+SCENE 3: Ask what the system must handle
+Next, ask the important questions. How many orders can arrive during peak hours? How quickly should the system respond? What happens if a payment fails?
+
+SCENE 4: Use requirements to guide architecture
+These requirements and constraints guide your architecture.
+
+SCENE 5: Choose technologies after understanding the problem
+Only then should you decide which technologies and components to use.
+
+SCENE 6: The takeaway
+That's what system design is about — solving problems, not collecting technologies. Welcome to System Design: From Zero to Scale. In Part 2, we'll turn this food delivery app idea into actual system requirements.

@@ -7,25 +7,30 @@ educational content.
 
 ## Narration identity and generation
 
-- Generate narration through the configured ElevenLabs account and the exact
-  approved voice ID in `ELEVENLABS_VOICE_ID`. Never infer an ID from an audio
-  filename, select another voice, or silently fall back to another provider.
-- Keep `ELEVENLABS_API_KEY` in the render environment. Do not commit API keys.
+- Use VoiceStudio as the local default with the approved voice profile ID in
+  `VOICESTUDIO_VOICE_ID`. Keep that profile consistent across episodes. Never
+  infer an ID from a filename, choose another voice, or reuse unrelated
+  narration as a new video's audio.
+- VoiceStudio's local endpoint requires no paid subscription or API key.
+  ElevenLabs remains optional; when selected, keep its API key and exact
+  approved voice ID in environment variables.
 - Start with provider speed `0.85x`; do not slow existing audio with time
-  stretching. Use a speed-capable model that also supports natural pause
-  controls. The default `eleven_multilingual_v2` supports both settings.
+  stretching. Measure actual duration and effective words per minute after
+  each generated take.
 - Measure the generated narration duration and report effective words per
-  minute. Target 125–140 WPM, including the planned pauses. If the generated
-  take is outside that range, adjust the provider speed and regenerate through
-  ElevenLabs; do not alter playback speed after generation.
+  minute. Target 125–140 WPM, including planned pauses. If a take is outside
+  that range, adjust the selected provider's native speed and regenerate; do
+  not alter playback speed after generation.
 
 ## Pauses and comprehension time
 
-- Use a natural 400–600 ms pause between sentences (default 500 ms).
+- Preserve natural sentence pauses. VoiceStudio uses provider-native
+  punctuation; providers that support explicit pause controls use 400–600 ms
+  between sentences (default 500 ms).
 - Use a 700–1000 ms pause between major concepts (default 850 ms). A scene
   boundary is a major-concept boundary unless a scene explicitly overrides it.
-- Send pause markup as provider instructions, not spoken text. Preserve the
-  authored narration words exactly.
+- Apply pauses as provider settings or silence between scene requests, never
+  as spoken text. Preserve the authored narration words exactly.
 - Pause placement should leave enough time for viewers to read the relevant
   diagram state and observe its motion.
 
@@ -52,3 +57,8 @@ pause ranges, and dynamic-duration rules. `engine/voice/.env.example` lists the
 environment variables used by the generation pipeline. Keep all per-video
 voiceover text in its existing content file; pacing markup is added only when
 building the provider request.
+
+For scene composition, phrase-anchored visual events, and production export
+labels, follow [`VOICE_LED_STORYTELLING.md`](VOICE_LED_STORYTELLING.md). Event
+times come from imported narration word timestamps; do not substitute estimated
+scene timing in a final video.

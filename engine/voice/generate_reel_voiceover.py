@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Generate narration, audio-derived word timings, scene timing, and SRT.
-
-ElevenLabs is the default speech provider. ASR remains independently
-configurable and defaults to the local VoiceStudio endpoint.
-"""
+"""Generate narration, audio-derived word timings, scene timing, and SRT."""
 
 from __future__ import annotations
 
@@ -21,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from elevenlabs_tts import build_paced_markup, request_audio, write_pcm24_wav
+from voicestudio_tts import write_scene_audio
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -276,6 +273,8 @@ def main() -> None:
     parser.add_argument("--narration-config", type=Path, default=DEFAULT_NARRATION_CONFIG)
     parser.add_argument("--reuse-audio", type=Path, help="Align an existing WAV without calling TTS")
     parser.add_argument("--reuse-transcription", type=Path, help="Reuse a saved verbose_json word alignment")
+    parser.add_argument("--audio-output", type=Path, help="Optional generated WAV output path")
+    parser.add_argument("--generate-only", action="store_true", help="Generate the provider WAV without ASR/timing (for the import pipeline)")
     args = parser.parse_args()
 
     content = json.loads(args.content.read_text())
@@ -285,7 +284,7 @@ def main() -> None:
     scene_texts = [scene["voiceover"].strip() for scene in scenes]
     script = "\n\n".join(scene_texts)
     args.export_dir.mkdir(parents=True, exist_ok=True)
-    audio_path = args.export_dir / f"{file_slug}_voiceover.wav"
+    audio_path = args.audio_output.resolve() if args.audio_output else args.export_dir / f"{file_slug}_voiceover.wav"
     narration_path = args.export_dir / f"{file_slug}_narration.txt"
     narration_path.write_text("\n\n".join(
         f"SCENE {index + 1}: {scene['scene']}\n{scene_texts[index]}"
@@ -293,23 +292,25 @@ def main() -> None:
     ) + "\n")
 
     provider = os.environ.get("TTS_PROVIDER", narration_config["provider"]).lower()
-    if provider != "elevenlabs":
-        raise SystemExit(
-            "This technical narration pipeline requires ElevenLabs and the approved voice ID; "
-            "it will not switch providers or voices."
-        )
+    if provider not in {"voicestudio", "elevenlabs"}:
+        raise SystemExit("TTS_PROVIDER must be 'voicestudio' or 'elevenlabs'.")
     asr_base = os.environ.get("ASR_BASE_URL", "http://127.0.0.1:3900/v1").rstrip("/")
-    voice_id = os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
-    model = os.environ.get("ELEVENLABS_MODEL", narration_config["model"])
+    voice_config = narration_config["providers"][provider]
+    voice_id = os.environ.get(voice_config["voiceIdEnvironmentVariable"], voice_config.get("voiceId", "")).strip()
+    model = os.environ.get(voice_config["modelEnvironmentVariable"], voice_config["model"])
     language = os.environ.get("TTS_LANGUAGE", "en")
     speed = float(os.environ.get("TTS_SPEED", str(narration_config["speed"])))
-    tts_key = os.environ.get("ELEVENLABS_API_KEY", "")
+    tts_key = os.environ.get(voice_config.get("apiKeyEnvironmentVariable", ""), "") if voice_config.get("apiKeyEnvironmentVariable") else ""
+    instructions = os.environ.get("TTS_INSTRUCTIONS", narration_config["styleInstructions"])
     asr_key = os.environ.get("ASR_API_KEY", "")
     sentence_pause_ms = int(os.environ.get(
         "NARRATION_SENTENCE_PAUSE_MS", str(narration_config["pausesMs"]["sentenceDefault"])
     ))
     concept_pause_ms = int(os.environ.get(
         "NARRATION_CONCEPT_PAUSE_MS", str(narration_config["pausesMs"]["conceptDefault"])
+    ))
+    join_pause_ms = int(os.environ.get(
+        "NARRATION_JOIN_PAUSE_MS", str(narration_config.get("audioContinuity", {}).get("groupJoinPauseMs", 300))
     ))
     wpm_min = int(os.environ.get(
         "NARRATION_WPM_MIN", str(narration_config["targetWordsPerMinute"]["minimum"])
@@ -321,17 +322,29 @@ def main() -> None:
     if args.reuse_audio:
         audio_path = args.reuse_audio.resolve()
     else:
-        paced_markup = build_paced_markup(scenes, sentence_pause_ms, concept_pause_ms)
+        if not voice_id:
+            raise SystemExit(f"Set {voice_config['voiceIdEnvironmentVariable']} to the selected provider voice.")
         print(
-            f"Generating with ElevenLabs, approved voice={voice_id or '(missing ID)'}, "
-            f"model={model}, speed={speed:.2f}x; pauses={sentence_pause_ms}ms/{concept_pause_ms}ms",
+            f"Generating with {provider}, approved voice={voice_id}, model={model}, "
+            f"speed={speed:.2f}x; continuous scene narration",
             flush=True,
         )
-        pcm = request_audio(voice_id, tts_key, model, speed, paced_markup, "pcm_24000")
-        write_pcm24_wav(audio_path, pcm)
+        if provider == "voicestudio":
+            write_scene_audio(
+                scenes, audio_path, voice_id=voice_id, model=model, speed=speed,
+                language=language, instructions=instructions, join_pause_ms=join_pause_ms,
+            )
+        else:
+            paced_markup = build_paced_markup(scenes, sentence_pause_ms, concept_pause_ms)
+            pcm = request_audio(voice_id, tts_key, model, speed, paced_markup, "pcm_24000")
+            write_pcm24_wav(audio_path, pcm)
 
     audio_duration = read_wav_duration(audio_path)
     print(f"Audio duration: {audio_duration:.3f}s ({audio_path})", flush=True)
+    if args.generate_only:
+        if args.reuse_audio:
+            raise SystemExit("--generate-only cannot be combined with --reuse-audio.")
+        return
     if args.reuse_transcription:
         transcript = json.loads(args.reuse_transcription.read_text())
     else:
@@ -364,6 +377,7 @@ def main() -> None:
     # Audio times define each scene boundary. The existing composition is
     # retimed piecewise into these intervals, keeping its motion intact.
     scene_records: list[dict[str, Any]] = []
+    word_timings: list[dict[str, Any]] = []
     cursor = 0
     for index, scene in enumerate(scenes):
         count = len(norm_tokens(scene_texts[index]))
@@ -382,6 +396,13 @@ def main() -> None:
             "baselineStart": float(scene["start"]),
             "baselineEnd": float(scene["end"]),
         })
+        word_timings.extend({
+            "word": str(word["word"]),
+            "start": float(word["start"]),
+            "end": float(word["end"]),
+            "sceneIndex": index,
+            "alignmentSource": str(word.get("source", "aligned_audio")),
+        } for word in segment_words)
         cursor += count
 
     # Word-aligned phrase captions stay within their scene, and all subtitle
@@ -453,13 +474,15 @@ def main() -> None:
             "fadeSeconds": float(os.environ.get("SUBTITLE_FADE_SECONDS", "0.12")),
         },
         "sceneTimings": scene_records,
+        "wordTimings": word_timings,
         "subtitleCues": subtitle_cues,
         "alignment": "Configured ASR word timestamps mapped to the approved narration input",
         "narrationPacing": {
             "targetWordsPerMinute": {"minimum": wpm_min, "maximum": wpm_max},
             "measuredWordsPerMinute": round(expected_count * 60 / audio_duration, 1),
             "sentencePauseMs": sentence_pause_ms if provider == "elevenlabs" and not args.reuse_audio else None,
-            "conceptPauseMs": concept_pause_ms if provider == "elevenlabs" and not args.reuse_audio else None,
+            "sentencePauseStrategy": "provider-native punctuation" if provider == "voicestudio" and not args.reuse_audio else "provider markup" if not args.reuse_audio else None,
+            "conceptPauseMs": concept_pause_ms if not args.reuse_audio else None,
             "providerGeneratedAtSpeed": speed if not args.reuse_audio else None,
             "measuredDurationSeconds": audio_duration,
         },

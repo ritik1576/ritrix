@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "packageId": "system-design-s01e01",
+  "seriesId": "system-design-from-zero-to-scale",
+  "episodeId": "system-design-from-zero-to-scale-s01e01",
+  "lifecycleStatus": "Ready to Publish",
+  "topic": "System Design Starts with the Problem",
+  "category": "System Design",
+  "targetAudience": "Beginner to intermediate software developers",
+  "difficulty": "beginner",
+  "platforms": [
+    "instagram_reels",
+    "linkedin"
+  ],
+  "generatedAt": "2026-11-30T10:41:44.475208+00:00",
+  "estimatedVideoDurationSeconds": 52.075,
+  "actualVideoDurationSeconds": 55.134,
+  "files": {
+    "topicRequest": "topic_request.json",
+    "research": "research.json",
+    "videoContent": "video_content.json",
+    "storyboard": "storyboard.json",
+    "platformAssets": "platform_assets.json",
+    "reelConfig": "reel_config.json",
+    "review": "review.md",
+    "narrationText": "production/episode01_narration.txt"
+  },
+  "approval": {
+    "status": "approved",
+    "requiredScopes": [
+      "script",
+      "storyboard"
+    ],
+    "approvedBy": "user request to produce Episode 01",
+    "approvedAt": "2026-11-30T12:48:40.302790+00:00",
+    "approvedFileHashes": {
+      "video_content.json": "28ab8e45fce96e14ca7873b9511ed729d01e7112115175fd7e9e115f66d7d279",
+      "storyboard.json": "5321edea4ae53de02d7c1871c6bd3c79d2aff5058ed37a23ec6a80fd821ece49"
+    },
+    "note": "Script and phrase-anchored storyboard approved under the user request to generate narration, align events, and render Episode 01."
+  },
+  "availableProductionAssets": {
+    "instagramCaption": "production/instagram_caption.md",
+    "instagramCover": "production/instagram_reel_cover.svg",
+    "instagramCoverPng": "production/instagram_reel_cover.png",
+    "visualPreview": "production/visual_preview/index.html",
+    "storyboardContactSheet": "production/visual_preview/storyboard_contact_sheet.png",
+    "previousStaticSilentPreviewMp4": "production/visual_preview/episode01_silent_preview.mp4",
+    "phraseAnchoredAnimationStoryboard": "storyboard.json",
+    "animationEventPlan": "production/visual_preview/preview_manifest.json",
+    "linkedinPost": "production/linkedin/episode01_text_post.md",
+    "linkedinInfographic": "production/linkedin/episode01_requirements_before_architecture.svg",
+    "linkedinInfographicPng": "production/linkedin/episode01_requirements_before_architecture.png",
+    "productionExportReport": "production/production_export_report.json",
+    "narrationText": "production/episode01_narration.txt",
+    "voiceoverAudio": "production/audio_sync/system-design-from-zero-to-scale-s01e01_provider_generated.wav",
+    "normalizedVoiceoverAudio": "production/audio_sync/voiceover_normalized.wav",
+    "voiceoverSubtitlesSrt": "production/audio_sync/system-design-s01e01_reel_voiceover.srt",
+    "sceneTiming": "production/audio_sync/system-design-s01e01_scene_timing.json",
+    "animationTimeline": "production/audio_sync/animation_timeline.json",
+    "narrationMetadata": "production/audio_sync/narration_metadata.json",
+    "finalReelMp4": "production/final/system_design_s01e01_publishing.mp4",
+    "finalRenderReport": "production/final/render_evidence.json",
+    "finalMp4Validation": "production/final/production_quality_report.json",
+    "audioContinuityReport": "production/audio_sync/audio_continuity_report.md",
+    "finalAudioContinuityValidation": "production/final/production_quality_report.json",
+    "finalQualitySummary": "production/final/QUALITY_REPORT.md",
+    "finalContactSheet": "production/final/production_contact_sheet.png"
+  },
+  "linkedinProductionSelection": {
+    "selectedFormats": [
+      "text_post",
+      "whiteboard_infographic"
+    ],
+    "copySource": "independent editorial draft",
+    "otherFormats": "not selected"
+  },
+  "manualVoiceover": {
+    "source": "production/audio_sync/system-design-from-zero-to-scale-s01e01_provider_generated.wav",
+    "normalized": "production/audio_sync/voiceover_normalized.wav",
+    "timingManifest": "production/audio_sync/animation_timeline.json",
+    "provider": "voicestudio",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "voiceId": "2354abd1"
+  },
+  "productionQuality": {
+    "automatedStatus": "pass",
+    "visualReview": "decoded frames reviewed",
+    "subjectiveListening": "pending user approval",
+    "publishing": "manual; not published",
+    "videoSha256": "b06e646507b65c9f1a217a9260d73fcef936c646ee77526c472aef6b41c75099"
+  }
+}

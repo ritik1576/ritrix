@@ -7,6 +7,9 @@
   "properties": {
     "schemaVersion": {"type": "integer", "const": 1},
     "packageId": {"type": "string"},
+    "seriesId": {"type": ["string", "null"]},
+    "episodeId": {"type": ["string", "null"]},
+    "lifecycleStatus": {"type": ["string", "null"], "enum": ["Planned", "Researched", "Script Ready", "Approved", "In Production", "Ready to Publish", "Published", null]},
     "topic": {"type": "string"},
     "category": {"type": "string"},
     "targetAudience": {"type": "string"},

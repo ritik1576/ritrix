@@ -1,0 +1,145 @@
+{
+  "slug": "system-design-s01e01",
+  "title": "System Design Starts with the Problem",
+  "format": "vertical educational short-form video",
+  "duration_seconds": 52.075,
+  "frame_rate": 30,
+  "resolution": "1080x1920",
+  "duration_is_estimate": true,
+  "duration_note": "Estimate only. Measured imported narration replaces this duration and the estimated scene boundaries.",
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 8.604,
+      "scene": "Opening hook",
+      "heading": "Start with the user.",
+      "annotation": "Redis? Microservices? Database? First, learn what the user needs.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Imagine you're building a food delivery app. Where would you start? With Redis? Microservices? Or a database? Not yet.",
+      "subtitle": "Imagine you're building a food delivery app. Where would you start? With Redis? Microservices? Or a database? Not yet.",
+      "claim_ids": [],
+      "source_ids": [
+        "google-nals-workbook"
+      ],
+      "key_terms": [
+        "System Design Starts with the Problem",
+        "user needs",
+        "order"
+      ]
+    },
+    {
+      "start": 8.604,
+      "end": 17.66,
+      "scene": "Start with what the user needs",
+      "heading": "Show the user journey.",
+      "annotation": "For a food delivery app, users need to place an order, receive confirmation, and track delivery.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "First, understand what your users need. They should be able to place an order, receive confirmation, and track their delivery.",
+      "subtitle": "First, understand what your users need. They should be able to place an order, receive confirmation, and track their delivery.",
+      "claim_ids": [
+        "start-with-user-needs"
+      ],
+      "source_ids": [
+        "google-nals-workbook"
+      ],
+      "key_terms": [
+        "user needs",
+        "order",
+        "confirmation",
+        "delivery tracking"
+      ]
+    },
+    {
+      "start": 17.66,
+      "end": 28.981,
+      "scene": "Ask what the system must handle",
+      "heading": "Ask what can go wrong.",
+      "annotation": "Estimate peak order volume, decide how quickly the app should respond, and decide what users should see when payment fails.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Next, ask the important questions. How many orders can arrive during peak hours? How quickly should the system respond? What happens if a payment fails?",
+      "subtitle": "Next, ask the important questions. How many orders can arrive during peak hours? How quickly should the system respond? What happens if a payment fails?",
+      "claim_ids": [
+        "make-constraints-explicit"
+      ],
+      "source_ids": [
+        "google-nals-workbook"
+      ],
+      "key_terms": [
+        "peak workload",
+        "response time",
+        "payment failure"
+      ]
+    },
+    {
+      "start": 28.981,
+      "end": 32.151,
+      "scene": "Use requirements to guide architecture",
+      "heading": "Requirements guide the design.",
+      "annotation": "User needs and operating constraints become design inputs; they help teams explain why an architecture fits.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "These requirements and constraints guide your architecture.",
+      "subtitle": "These requirements and constraints guide your architecture.",
+      "claim_ids": [
+        "requirements-guide-architecture"
+      ],
+      "source_ids": [
+        "google-nals-workbook"
+      ],
+      "key_terms": [
+        "requirements",
+        "constraints",
+        "architecture"
+      ]
+    },
+    {
+      "start": 32.151,
+      "end": 37.132,
+      "scene": "Choose technologies after understanding the problem",
+      "heading": "Choose components with a reason.",
+      "annotation": "Choose technologies and components after the user journey and system constraints are understood.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Only then should you decide which technologies and components to use.",
+      "subtitle": "Only then should you decide which technologies and components to use.",
+      "claim_ids": [
+        "choose-technologies-last"
+      ],
+      "source_ids": [
+        "aws-definitions",
+        "google-slos"
+      ],
+      "key_terms": [
+        "technologies",
+        "components",
+        "architecture decisions"
+      ]
+    },
+    {
+      "start": 37.132,
+      "end": 52.075,
+      "scene": "The takeaway",
+      "heading": "Solve problems first.",
+      "annotation": "That's what system design is about — solving problems, not collecting technologies.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "That's what system design is about — solving problems, not collecting technologies. Welcome to System Design: From Zero to Scale. In Part 2, we'll turn this food delivery app idea into actual system requirements.",
+      "subtitle": "That's what system design is about — solving problems, not collecting technologies. Welcome to System Design: From Zero to Scale. In Part 2, we'll turn this food delivery app idea into actual system requirements.",
+      "claim_ids": [
+        "start-with-user-needs",
+        "make-constraints-explicit",
+        "requirements-guide-architecture",
+        "choose-technologies-last"
+      ],
+      "source_ids": [
+        "aws-definitions",
+        "google-nals-workbook",
+        "google-slos"
+      ],
+      "key_terms": [
+        "user needs",
+        "order",
+        "confirmation",
+        "delivery tracking",
+        "peak workload"
+      ]
+    }
+  ]
+}

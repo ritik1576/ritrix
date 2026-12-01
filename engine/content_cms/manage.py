@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -65,6 +66,15 @@ def import_package(connection: sqlite3.Connection, directory: Path, created_by: 
     research = read_json(directory / manifest["files"]["research"])
     assets = read_json(directory / manifest["files"]["platformAssets"])
     topic_id = manifest["packageId"]
+    linked_assets = assets.get("linkedin", {})
+    episode_id = linked_assets.get("episodeId")
+    if episode_id:
+        exists = connection.execute("SELECT 1 FROM series_episodes WHERE episode_id=? AND series_id=?", (episode_id, linked_assets.get("seriesId"))).fetchone()
+        if not exists:
+            raise SystemExit(f"Register the curriculum before importing its episode package: {episode_id}")
+        imported = connection.execute("SELECT 1 FROM content_items WHERE episode_id=? LIMIT 1", (episode_id,)).fetchone()
+        if imported:
+            raise SystemExit(f"Episode content is already registered; revise its existing versions instead: {episode_id}")
     connection.execute(
         """INSERT OR IGNORE INTO knowledge_topics
         (knowledge_topic_id, topic, category, target_audience, difficulty, research_json, created_at)
@@ -110,6 +120,67 @@ def import_package(connection: sqlite3.Connection, directory: Path, created_by: 
         created.append(content_id)
     connection.commit()
     return created
+
+
+EPISODE_LIFECYCLE = ["Planned", "Researched", "Script Ready", "Approved", "In Production", "Ready to Publish", "Published"]
+
+
+def import_curriculum(connection: sqlite3.Connection, curriculum_path: Path) -> int:
+    data = read_json(curriculum_path)
+    if connection.execute("SELECT 1 FROM content_series WHERE series_id=?", (data.get("seriesId"),)).fetchone():
+        raise SystemExit(f"Series already registered; edit its curriculum instead of importing a duplicate: {data.get('seriesId')}")
+    episodes = data.get("episodes") or []
+    if len(episodes) != data.get("episodeCount") or [x.get("number") for x in episodes] != list(range(1, len(episodes) + 1)):
+        raise SystemExit("Curriculum must contain exactly episodeCount records numbered 1..N in order")
+    titles: set[str] = set()
+    fps: set[str] = set()
+    normalize = lambda text: re.sub(r"\W+", " ", text.lower()).strip()
+    for episode in episodes:
+        normalized_title = normalize(episode["title"])
+        fp_data = {"title": normalized_title, "objectives": sorted(normalize(x) for x in episode["learningObjectives"]), "concepts": sorted(normalize(x) for x in episode["keyConcepts"])}
+        fp = hashlib.sha256(json.dumps(fp_data, sort_keys=True).encode()).hexdigest()
+        if normalized_title in titles or fp in fps:
+            raise SystemExit(f"Repeated episode content: {episode['episodeId']}")
+        titles.add(normalized_title); fps.add(fp)
+    timestamp = now()
+    connection.execute(
+        "INSERT INTO content_series(series_id,name,season,target_audience,episode_count,format,curriculum_path,created_at) VALUES(?,?,?,?,?,?,?,?)",
+        (data["seriesId"], data["name"], data["season"], data["targetAudience"], data["episodeCount"], data["format"], str(curriculum_path.resolve()), timestamp)
+    )
+    for episode in episodes:
+        fp_data = {"title": normalize(episode["title"]), "objectives": sorted(normalize(x) for x in episode["learningObjectives"]), "concepts": sorted(normalize(x) for x in episode["keyConcepts"])}
+        fp = hashlib.sha256(json.dumps(fp_data, sort_keys=True).encode()).hexdigest()
+        connection.execute(
+            """INSERT INTO series_episodes(episode_id,series_id,episode_number,title,content_fingerprint,
+               learning_objectives_json,prerequisites_json,key_concepts_json,difficulty,previous_episode_id,
+               next_episode_id,lifecycle_status,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,'Planned',?,?)""",
+            (episode["episodeId"], data["seriesId"], episode["number"], episode["title"], fp,
+             json.dumps(episode["learningObjectives"], ensure_ascii=False), json.dumps(episode["prerequisites"], ensure_ascii=False),
+             json.dumps(episode["keyConcepts"], ensure_ascii=False), episode["difficulty"], episode["previousEpisodeId"],
+             episode["nextEpisodeId"], timestamp, timestamp)
+        )
+    connection.commit()
+    return len(episodes)
+
+
+def set_episode_status(connection: sqlite3.Connection, episode_id: str, status: str, script_path: str | None, storyboard_path: str | None, approval_package: Path | None = None) -> None:
+    row = connection.execute("SELECT lifecycle_status FROM series_episodes WHERE episode_id=?", (episode_id,)).fetchone()
+    if row is None: raise SystemExit(f"Unknown series episode: {episode_id}")
+    current = row["lifecycle_status"]
+    if status not in EPISODE_LIFECYCLE: raise SystemExit(f"Unknown lifecycle status: {status}")
+    if EPISODE_LIFECYCLE.index(status) not in {EPISODE_LIFECYCLE.index(current), EPISODE_LIFECYCLE.index(current) + 1}:
+        raise SystemExit(f"Invalid lifecycle transition: {current} → {status}")
+    if status == "Script Ready" and not (script_path and storyboard_path):
+        raise SystemExit("Script Ready requires both script and storyboard paths")
+    if status == "Approved":
+        if approval_package is None: raise SystemExit("Approved requires --approval-package and hash-verified script/storyboard approval")
+        import sys
+        pipeline_dir = str(ROOT / "engine/content_pipeline")
+        if pipeline_dir not in sys.path: sys.path.insert(0, pipeline_dir)
+        from manage_content import require_approved
+        require_approved(approval_package.resolve())
+    connection.execute("UPDATE series_episodes SET lifecycle_status=?,script_path=COALESCE(?,script_path),storyboard_path=COALESCE(?,storyboard_path),updated_at=? WHERE episode_id=?", (status, script_path, storyboard_path, now(), episode_id))
+    connection.commit()
 
 
 def fetch_content(connection: sqlite3.Connection, content_id: str) -> sqlite3.Row:
@@ -212,6 +283,14 @@ def main() -> None:
     imp = sub.add_parser("import-package", help="Create draft platform records from a generated package")
     imp.add_argument("--package", type=Path, required=True)
     imp.add_argument("--created-by", default="content-pipeline")
+    series = sub.add_parser("import-curriculum", help="Register a unique ordered series curriculum")
+    series.add_argument("--curriculum", type=Path, required=True)
+    status = sub.add_parser("episode-status", help="Advance one episode through the production lifecycle")
+    status.add_argument("--episode-id", required=True)
+    status.add_argument("--status", required=True, choices=EPISODE_LIFECYCLE)
+    status.add_argument("--script-path")
+    status.add_argument("--storyboard-path")
+    status.add_argument("--approval-package", type=Path)
     approval = sub.add_parser("approve", help="Manually approve a platform/version")
     approval.add_argument("--content-id", required=True)
     approval.add_argument("--approver", required=True)
@@ -258,6 +337,12 @@ def main() -> None:
     elif args.command == "import-package":
         ids = import_package(connection, args.package.resolve(), args.created_by)
         print(json.dumps({"createdDrafts": ids, "count": len(ids)}, indent=2))
+    elif args.command == "import-curriculum":
+        count = import_curriculum(connection, args.curriculum.resolve())
+        print(f"Registered {count} planned episodes from {args.curriculum}")
+    elif args.command == "episode-status":
+        set_episode_status(connection, args.episode_id, args.status, args.script_path, args.storyboard_path, args.approval_package)
+        print(f"Updated {args.episode_id}: {args.status}")
     elif args.command == "approve":
         approve(connection, args.content_id, args.approver, args.notes)
         print(f"Approved {args.content_id}; publishing remains manual.")

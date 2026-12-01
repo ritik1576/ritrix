@@ -1,0 +1,894 @@
+{
+  "visualSystem": "engineering_whiteboard",
+  "rendererIndependent": true,
+  "renderer": "Resolve component IDs through the existing motion library and selected renderer adapter.",
+  "scenes": [
+    {
+      "sceneIndex": 0,
+      "scene": "Opening hook",
+      "heading": "Start with the user.",
+      "annotation": "Redis? Microservices? Database? First, learn what the user needs.",
+      "visualTemplate": "technology_choice_to_user_outcome",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "Imagine you're building a food delivery app",
+          "target": "Food-delivery premise",
+          "targetId": "food-delivery-context",
+          "motionCue": "quick marker sketch with restrained scale-in",
+          "sequence": 1,
+          "transitionDurationMs": 650,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "write",
+          "anchorPhrase": "Where would you start?",
+          "target": "Opening question",
+          "targetId": "opening-question",
+          "motionCue": "handwritten reveal",
+          "sequence": 2,
+          "transitionDurationMs": 520,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "With Redis?",
+          "target": "First technology option",
+          "targetId": "choice-redis",
+          "motionCue": "small marker card appears",
+          "sequence": 3,
+          "transitionDurationMs": 340,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Microservices?",
+          "target": "Second technology option",
+          "targetId": "choice-microservices",
+          "motionCue": "small marker card appears",
+          "sequence": 4,
+          "transitionDurationMs": 340,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Or a database?",
+          "target": "Third technology option",
+          "targetId": "choice-database",
+          "motionCue": "small marker card appears",
+          "sequence": 5,
+          "transitionDurationMs": 340,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "dismiss_and_reveal",
+          "anchorPhrase": "Not yet.",
+          "target": "Choices recede; customer need becomes the focal point",
+          "targetId": "customer-need",
+          "motionCue": "soft retreat then handwritten focus reveal",
+          "sequence": 6,
+          "transitionDurationMs": 620,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "composition": {
+        "purpose": "A visual question stack of Redis, microservices, and database choices collapses toward the customer and the unmet need.",
+        "layout": "Begin on the technology labels; pull focus down to the customer. Keep technology options visually secondary.",
+        "timingSource": "imported_narration_phrase_timestamps",
+        "previewSubheading": "The app starts with a customer need.",
+        "animationPlan": {
+          "initialState": "paper and one food-delivery cue; no complete diagram on frame one",
+          "sequence": "one technology option per spoken question, then clear the options on “Not yet”",
+          "focus": "customer need",
+          "avoid": "static row of all choices before narration"
+        }
+      }
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "Start with what the user needs",
+      "heading": "Show the user journey.",
+      "annotation": "For a food delivery app, users need to place an order, receive confirmation, and track delivery.",
+      "visualTemplate": "left_to_right_customer_journey",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "place an order",
+          "target": "Customer initiates an order",
+          "targetId": "order-request",
+          "motionCue": "draw connector from client to order app; packet follows the line",
+          "sequence": 1,
+          "transitionDurationMs": 640,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "receive confirmation",
+          "target": "Order confirmation returns to customer",
+          "targetId": "order-confirmation",
+          "motionCue": "draw return connector and mark the receiving client",
+          "sequence": 2,
+          "transitionDurationMs": 580,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "track their delivery",
+          "target": "Delivery tracking state appears",
+          "targetId": "delivery-tracking",
+          "motionCue": "draw route to location pin and reveal the pin",
+          "sequence": 3,
+          "transitionDurationMs": 620,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "composition": {
+        "purpose": "A customer places an order, the application confirms it, and the customer can track delivery.",
+        "layout": "Use a horizontal three-stop journey. Animate one request to the app and a distinct confirmation path back toward the customer.",
+        "timingSource": "imported_narration_phrase_timestamps",
+        "previewSubheading": "Place an order → confirm → track delivery.",
+        "animationPlan": {
+          "initialState": "customer only; app, data store, route, and outcome labels hidden",
+          "sequence": "place order → confirm it → track delivery, one narration phrase at a time",
+          "focus": "make each receiving component visible at the moment the request reaches it",
+          "objectScale": "enlarge existing isometric components within the safe frame"
+        }
+      }
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "Ask what the system must handle",
+      "heading": "Ask what can go wrong.",
+      "annotation": "Estimate peak order volume, decide how quickly the app should respond, and decide what users should see when payment fails.",
+      "visualTemplate": "peak_load_capacity",
+      "visualTags": [
+        "metric",
+        "latency",
+        "server",
+        "heading",
+        "key_term"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "metric_pill",
+        "metric_graph",
+        "server_iso",
+        "underline",
+        "marker_highlight"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "metric_pill",
+          "export": "DynamicMetricPill",
+          "source": "engine/motion/components/LiveMetricGraph.js",
+          "tags": [
+            "metric",
+            "status"
+          ]
+        },
+        {
+          "id": "metric_graph",
+          "export": "DynamicGraph",
+          "source": "engine/motion/components/LiveMetricGraph.js",
+          "tags": [
+            "latency",
+            "traffic",
+            "metric_graph"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "peak hours",
+          "target": "A burst of incoming orders",
+          "targetId": "peak-orders",
+          "motionCue": "sequential request strokes converge on the order app",
+          "sequence": 1,
+          "transitionDurationMs": 620,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "animate_metric",
+          "anchorPhrase": "system respond",
+          "target": "Response-time constraint",
+          "targetId": "response-time",
+          "motionCue": "draw the existing latency graph as the response target is discussed",
+          "sequence": 2,
+          "transitionDurationMs": 720,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "failure_then_recovery",
+          "anchorPhrase": "payment fails",
+          "target": "Payment failure and recovery decision",
+          "targetId": "payment-failure-recovery",
+          "motionCue": "show payment attempt, failure mark, then an unresolved recovery branch",
+          "sequence": 3,
+          "transitionDurationMs": 820,
+          "timingSource": "imported_narration_phrase_timestamps",
+          "beats": [
+            {
+              "step": "attempt",
+              "visual": "payment request reaches payment node"
+            },
+            {
+              "step": "failure",
+              "visual": "failure indicator draws on the receiving component"
+            },
+            {
+              "step": "recovery_choice",
+              "visual": "branch to retry or report status appears as an open design decision"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "composition": {
+        "purpose": "A rising stream of orders meets a capacity and latency view.",
+        "layout": "Build upward from the application node into a visible request burst; keep a latency graph as a separate lower focal area.",
+        "timingSource": "imported_narration_phrase_timestamps",
+        "previewSubheading": "More requests change the workload.",
+        "animationPlan": {
+          "initialState": "quiet order app; metrics and payment branch hidden",
+          "sequence": "order surge → response-time curve → payment failure and recovery decision",
+          "focus": "each drawing changes the question being answered; do not leave packet motion as the only activity",
+          "preserveContent": "recovery is presented as a design question, without asserting a retry policy"
+        }
+      }
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Use requirements to guide architecture",
+      "heading": "Requirements guide the design.",
+      "annotation": "User needs and operating constraints become design inputs; they help teams explain why an architecture fits.",
+      "visualTemplate": "latency_and_payment_failure_split",
+      "visualTags": [
+        "metric",
+        "heading",
+        "key_term",
+        "connection"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "metric_pill",
+        "underline",
+        "marker_highlight",
+        "connector_packet"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "metric_pill",
+          "export": "DynamicMetricPill",
+          "source": "engine/motion/components/LiveMetricGraph.js",
+          "tags": [
+            "metric",
+            "status"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "connect_requirements",
+          "anchorPhrase": "guide your architecture",
+          "target": "Requirement labels connect to design inputs",
+          "targetId": "requirement-links",
+          "motionCue": "draw the existing connectors from user journey, workload, and response-time needs",
+          "sequence": 1,
+          "transitionDurationMs": 720,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ],
+      "sourceIds": [
+        "google-nals-workbook"
+      ],
+      "composition": {
+        "purpose": "Response time and a failed-payment branch are shown as two related but distinct system constraints.",
+        "layout": "Split the canvas vertically: latency trend on the left, payment failure and safe retry path on the right; highlight the failure receiver.",
+        "timingSource": "imported_narration_phrase_timestamps",
+        "previewSubheading": "Latency and payment failures need clear rules.",
+        "animationPlan": {
+          "initialState": "requirements are visible but unconnected",
+          "sequence": "draw a separate relationship into the architecture as each constraint becomes relevant",
+          "focus": "show cause and consequence rather than repeating the whole architecture"
+        }
+      }
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Choose technologies after understanding the problem",
+      "heading": "Choose components with a reason.",
+      "annotation": "Choose technologies and components after the user journey and system constraints are understood.",
+      "visualTemplate": "requirements_to_component_choices",
+      "visualTags": [
+        "server",
+        "database",
+        "connection",
+        "heading"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "database_iso",
+          "export": "IsometricDatabase",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "database",
+            "persistent_storage"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal_choices",
+          "anchorPhrase": "technologies and components to use",
+          "target": "Existing components appear as justified choices",
+          "targetId": "component-choices",
+          "motionCue": "reveal component groups after their requirement links",
+          "sequence": 1,
+          "transitionDurationMs": 700,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ],
+      "sourceIds": [
+        "aws-definitions",
+        "google-slos"
+      ],
+      "composition": {
+        "purpose": "User needs and constraints map to the components that must support them.",
+        "layout": "Arrange three decision rows with a requirement on the left and its relevant existing server/database component on the right.",
+        "timingSource": "imported_narration_phrase_timestamps",
+        "previewSubheading": "Requirements point to the components you need.",
+        "animationPlan": {
+          "initialState": "only requirement labels",
+          "sequence": "reveal the existing database and service objects after their relevant requirement",
+          "focus": "make each component appear as a consequence of a requirement"
+        }
+      }
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "The takeaway",
+      "heading": "Solve problems first.",
+      "annotation": "That's what system design is about — solving problems, not collecting technologies.",
+      "visualTemplate": "resolved_architecture_takeaway",
+      "visualTags": [
+        "client",
+        "server",
+        "connection",
+        "heading",
+        "key_term",
+        "metric",
+        "latency",
+        "database"
+      ],
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "client_iso",
+        "server_iso",
+        "connector_packet",
+        "underline",
+        "marker_highlight",
+        "metric_pill",
+        "metric_graph",
+        "database_iso"
+      ],
+      "components": [
+        {
+          "id": "paper_canvas",
+          "export": "WhiteboardMotionCanvas",
+          "source": "engine/motion/components/WhiteboardMotionCanvas.js",
+          "tags": [
+            "canvas",
+            "paper",
+            "engineering_whiteboard"
+          ]
+        },
+        {
+          "id": "handwritten_reveal",
+          "export": "HandwrittenReveal",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "annotation",
+            "label",
+            "reveal",
+            "handwritten"
+          ]
+        },
+        {
+          "id": "client_iso",
+          "export": "IsometricClient",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "client",
+            "browser",
+            "device",
+            "request_origin"
+          ]
+        },
+        {
+          "id": "server_iso",
+          "export": "IsometricServer",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "server",
+            "resolver",
+            "nameserver",
+            "authority",
+            "cache_node"
+          ]
+        },
+        {
+          "id": "connector_packet",
+          "export": "AnimatedConnector",
+          "source": "engine/motion/components/AnimatedConnector.js",
+          "tags": [
+            "connection",
+            "query",
+            "response",
+            "packet",
+            "referral"
+          ]
+        },
+        {
+          "id": "underline",
+          "export": "AnimatedUnderline",
+          "source": "engine/motion/components/HandwrittenReveal.js",
+          "tags": [
+            "heading",
+            "underline"
+          ]
+        },
+        {
+          "id": "marker_highlight",
+          "export": "MarkerHighlightWipe",
+          "source": "engine/motion/components/MarkerHighlightWipe.js",
+          "tags": [
+            "highlight",
+            "key_term",
+            "emphasis"
+          ]
+        },
+        {
+          "id": "metric_pill",
+          "export": "DynamicMetricPill",
+          "source": "engine/motion/components/LiveMetricGraph.js",
+          "tags": [
+            "metric",
+            "status"
+          ]
+        },
+        {
+          "id": "metric_graph",
+          "export": "DynamicGraph",
+          "source": "engine/motion/components/LiveMetricGraph.js",
+          "tags": [
+            "latency",
+            "traffic",
+            "metric_graph"
+          ]
+        },
+        {
+          "id": "database_iso",
+          "export": "IsometricDatabase",
+          "source": "engine/motion/components/IsometricObjects.js",
+          "tags": [
+            "database",
+            "persistent_storage"
+          ]
+        }
+      ],
+      "visualEvents": [
+        {
+          "action": "resolve_architecture",
+          "anchorPhrase": "solving problems",
+          "target": "The food-delivery architecture resolves into one view",
+          "targetId": "resolved-architecture",
+          "motionCue": "draw the client-to-app and app-to-data paths in sequence",
+          "sequence": 1,
+          "transitionDurationMs": 780,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "highlight_takeaway",
+          "anchorPhrase": "Welcome to System Design",
+          "target": "Series identity and takeaway settle over the architecture",
+          "targetId": "series-brand",
+          "motionCue": "marker highlight and restrained handwritten reveal",
+          "sequence": 2,
+          "transitionDurationMs": 560,
+          "timingSource": "imported_narration_phrase_timestamps"
+        },
+        {
+          "action": "reveal_teaser",
+          "anchorPhrase": "In Part 2",
+          "target": "Part 02 requirements teaser",
+          "targetId": "part-02-teaser",
+          "motionCue": "reveal a compact teaser while retaining the full architecture",
+          "sequence": 3,
+          "transitionDurationMs": 560,
+          "timingSource": "imported_narration_phrase_timestamps"
+        }
+      ],
+      "sourceIds": [
+        "aws-definitions",
+        "google-nals-workbook",
+        "google-slos"
+      ],
+      "composition": {
+        "purpose": "The customer journey and constraints resolve into one legible system picture.",
+        "layout": "Bring the client, application, and data store together across the middle; preserve the diagram during the branded takeaway hold.",
+        "timingSource": "imported_narration_phrase_timestamps",
+        "previewSubheading": "Keep the user journey visible through the takeaway.",
+        "animationPlan": {
+          "initialState": "retain the resolved architecture; do not clear the canvas",
+          "sequence": "architecture resolves → takeaway and brand → Part 02 teaser on its spoken phrase",
+          "hold": "continue subtle path/marker motion through the voiceover and short closing hold",
+          "focus": "keep customer, order app, and order state visible"
+        }
+      }
+    }
+  ]
+}

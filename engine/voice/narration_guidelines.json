@@ -1,8 +1,26 @@
 {
-  "provider": "elevenlabs",
-  "voiceIdEnvironmentVariable": "ELEVENLABS_VOICE_ID",
-  "apiKeyEnvironmentVariable": "ELEVENLABS_API_KEY",
-  "model": "eleven_multilingual_v2",
+  "provider": "voicestudio",
+  "providerIndependent": true,
+  "manualAudioImportSupported": true,
+  "voiceIdentity": "Lyan (approved sample, clean reference)",
+  "styleInstructions": "Calm, conversational technical teaching. Preserve the selected approved reference voice identity and accent, including its English pronunciation style. Speak clearly and naturally; avoid announcer delivery or exaggerated emphasis.",
+  "providers": {
+    "voicestudio": {
+      "voiceIdEnvironmentVariable": "VOICESTUDIO_VOICE_ID",
+      "modelEnvironmentVariable": "VOICESTUDIO_MODEL",
+      "model": "tts-1",
+      "baseUrlEnvironmentVariable": "VOICESTUDIO_BASE_URL",
+      "baseUrl": "http://127.0.0.1:3900/v1",
+      "localNoKeyRequired": true,
+      "referenceProfile": "Lyan (approved sample, clean reference)"
+    },
+    "elevenlabs": {
+      "voiceIdEnvironmentVariable": "ELEVENLABS_VOICE_ID",
+      "apiKeyEnvironmentVariable": "ELEVENLABS_API_KEY",
+      "modelEnvironmentVariable": "ELEVENLABS_MODEL",
+      "model": "eleven_multilingual_v2"
+    }
+  },
   "speed": 0.85,
   "targetWordsPerMinute": {
     "minimum": 125,
@@ -14,9 +32,18 @@
     "sentenceDefault": 500,
     "conceptRange": [700, 1000],
     "conceptDefault": 850,
-    "sceneBoundaryUsesConceptPause": true
+    "sceneBoundaryUsesConceptPause": false
   },
-  "outputFormat": "pcm_24000",
+  "audioContinuity": {
+    "synthesizeSceneNarrationInOneProviderRequestWhenProviderBudgetAllows": true,
+    "groupAtSceneBoundariesWhenRequiredByProviderBudget": true,
+    "maximumCharactersPerVoiceStudioRequest": 300,
+    "groupJoinPauseMs": 300,
+    "insertLongDigitalSilenceBetweenSceneRequests": false,
+    "validateRawNormalizedAndRenderedAudio": true,
+    "preserveNaturalProviderPauses": true
+  },
+  "outputFormat": "wav",
   "timing": {
     "measureGeneratedAudio": true,
     "alignScenesAndSubtitlesToGeneratedAudio": true,

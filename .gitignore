@@ -29,5 +29,9 @@ engine/renderer/verify_exported_previews
 *.mp4
 !export/final/
 !export/final/*.mp4
+!export/content/*/production/visual_preview/*.mp4
 *.mp3
 *.mov
+
+# Rebuild production layers from the versioned scene_layer_plan.json.
+export/content/*/production/render_layers/

@@ -10,8 +10,9 @@ workflow. Content generation is data-driven and separate from visual rendering.
 - `engine/motion/`: Engineering Whiteboard theme, Excalifont-based visual
   components, and motion guidelines.
 - `engine/renderer/`: existing video and whiteboard rendering implementations.
-- `engine/voice/`: approved ElevenLabs configuration, audio normalization,
-  transcription, subtitle timing, and narration guidelines.
+- `engine/voice/`: provider-independent narration with VoiceStudio as the local
+  default, optional ElevenLabs, audio normalization, transcription, subtitle
+  timing, and narration guidelines.
 - `engine/content_pipeline/`: topic/research schemas, component selection,
   platform draft generation, review approval, and manual narration import.
 - `engine/content_cms/`: SQLite content ledger for per-platform versions,
@@ -57,6 +58,11 @@ require experience details supplied by Ritik.
 Publishing is manual. The CMS does not post, comment, like, or message. See
 `engine/content_pipeline/README.md`, `engine/content_cms/README.md`, and
 `engine/ARCHITECTURE.md` for the production flow and CLI.
+
+The first sequential series curriculum is
+`engine/content/series/system-design-from-zero-to-scale/season-01/curriculum.json`.
+Episode 01 review assets are in `export/content/system-design-s01e01/`; its
+script and storyboard are pending human approval.
 
 ## Design and rendering
 

@@ -1,0 +1,21 @@
+{
+  "export/content/system-design-s01e01/video_content.json": "28ab8e45fce96e14ca7873b9511ed729d01e7112115175fd7e9e115f66d7d279",
+  "export/content/system-design-s01e01/storyboard.json": "5321edea4ae53de02d7c1871c6bd3c79d2aff5058ed37a23ec6a80fd821ece49",
+  "export/content/system-design-s01e01/production/episode01_narration.txt": "a89ed70c6378205f475ffb2f83e66ecb3b4c83139c287405c6b92885eff9c09c",
+  "export/content/system-design-s01e01/production/audio_sync/voiceover_normalized.wav": "77532647554dd79904f42ac96bca3474a2fc965dbc11f3ab3fbd9ddda3eb4297",
+  "export/content/system-design-s01e01/production/instagram_reel_cover.svg": "648423751c5f568992cafc5e653d62ed8f564ab4488e12a69c92aa4e0d99dad0",
+  "export/content/system-design-s01e01/production/instagram_reel_cover.png": "fb5637aed9e01e94cf4ab17d154866932dc8cf30e73ff1efa63dbd3ee02593ac",
+  "export/content/system-design-s01e01/production/linkedin/episode01_requirements_before_architecture.png": "2a367ac8f43cc2b3671acf40001f09b1fe7ec6f9a60e8fbab09d204164f812d5",
+  "export/content/system-design-s01e01/production/linkedin/episode01_requirements_before_architecture_layout_report.json": "d9301ad8e6189056f24ef807b53a2a27fbdb0a725808d5a27f9a2a74845ffcbc",
+  "export/content/system-design-s01e01/production/linkedin/episode01_requirements_before_architecture.svg": "50e4493ecae0b6b0ee8177379e72fdce4ddcd5465fe664236f314aface5b978b",
+  "export/content/system-design-s01e01/production/linkedin/episode01_text_post.md": "1ae4d450e553f2435292eb9746a3bde83e6c72872bdc02e9023146de6edfa3f6",
+  "engine/content/series/system-design-from-zero-to-scale/season-01/curriculum.md": "dfff1c8837312d74648dc4d2ff6c1f1125cdbc2c1235de7fce3d3b79b2b73295",
+  "engine/content/series/system-design-from-zero-to-scale/season-01/curriculum.json": "e08ce3a47281ba26c5210267cfc615ab633bcce1e8e5a6e503ed4822f1a7ff33",
+  "engine/motion/components/OrganicShapeDraw.js": "05e157e4544258572ae50b6b3ee6c6edfb74e4282a304b64ff76f14363d452f1",
+  "engine/motion/components/HandwrittenReveal.js": "ff75085efd86590a6c62f91bbb088c98761a9050ca7b103a027e1abfe892f5a7",
+  "engine/motion/components/LiveMetricGraph.js": "2873b43f21124eeb0c769cbc292cd982b1cdf551c3b9d0f9c1a5e7dfb9f147c4",
+  "engine/motion/components/IsometricObjects.js": "e07e507fe2ff5cb034889742bd5afbfc5fd08a6c5644d6c4cca44aefda7733d2",
+  "engine/motion/components/AnimatedConnector.js": "be217ae5e830404e6e9657360d34aec3ecaee3dd753197bc42d406bad3812eed",
+  "engine/motion/components/WhiteboardMotionCanvas.js": "fa116b63cde1a13c4348dcec05c4b6b72dd04858b9fce9a94dd855171df278ce",
+  "engine/motion/components/MarkerHighlightWipe.js": "41f308e7c6bf196ecb2c7ae4dd864317f10a63aef1ca0fd2ab636c2a10764239"
+}

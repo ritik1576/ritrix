@@ -3,7 +3,7 @@
 Viral Reel Studio — Master Video Engine
 Automates high-retention tech video creation using:
 - 3D Blueprint & Bento Motion Architecture
-- ElevenLabs narration at the approved voice identity and pace
+- Provider-independent narration with an approved voice identity and pace
 - Subtitles & Word Timing
 - Hardware-accelerated Video Export
 """
@@ -30,7 +30,7 @@ def print_banner():
     print("""
 ===================================================================
 🎬  VIRAL REEL STUDIO — VIDEO ENGINE v1.0
-⚡  Architecture: Google Antigravity + HyperFrames + ElevenLabs + Whisper
+⚡  Architecture: Engineering Whiteboard + local/optional TTS + Whisper
 ===================================================================
 """)
 

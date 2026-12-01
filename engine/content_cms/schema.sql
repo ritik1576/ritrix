@@ -1,5 +1,38 @@
 PRAGMA foreign_keys = ON;
 
+CREATE TABLE IF NOT EXISTS content_series (
+  series_id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  season TEXT NOT NULL,
+  target_audience TEXT NOT NULL,
+  episode_count INTEGER NOT NULL CHECK (episode_count > 0),
+  format TEXT NOT NULL,
+  curriculum_path TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  UNIQUE (name, season)
+);
+
+CREATE TABLE IF NOT EXISTS series_episodes (
+  episode_id TEXT PRIMARY KEY,
+  series_id TEXT NOT NULL REFERENCES content_series(series_id) ON DELETE CASCADE,
+  episode_number INTEGER NOT NULL CHECK (episode_number > 0),
+  title TEXT NOT NULL,
+  content_fingerprint TEXT NOT NULL,
+  learning_objectives_json TEXT NOT NULL,
+  prerequisites_json TEXT NOT NULL,
+  key_concepts_json TEXT NOT NULL,
+  difficulty TEXT NOT NULL CHECK (difficulty IN ('beginner', 'intermediate')),
+  previous_episode_id TEXT,
+  next_episode_id TEXT,
+  lifecycle_status TEXT NOT NULL DEFAULT 'Planned' CHECK (lifecycle_status IN ('Planned', 'Researched', 'Script Ready', 'Approved', 'In Production', 'Ready to Publish', 'Published')),
+  script_path TEXT,
+  storyboard_path TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  UNIQUE (series_id, episode_number),
+  UNIQUE (series_id, content_fingerprint)
+);
+
 CREATE TABLE IF NOT EXISTS knowledge_topics (
   knowledge_topic_id TEXT PRIMARY KEY,
   topic TEXT NOT NULL,
@@ -76,6 +109,9 @@ CREATE TABLE IF NOT EXISTS publishing_metrics (
 );
 
 CREATE INDEX IF NOT EXISTS idx_content_calendar ON content_items(scheduled_at, platform);
+CREATE INDEX IF NOT EXISTS idx_episode_series_order ON series_episodes(series_id, episode_number);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_episode_platform_format_unique
+  ON content_items(episode_id, platform, content_format) WHERE episode_id IS NOT NULL;
 CREATE INDEX IF NOT EXISTS idx_content_strategy ON content_items(strategy_category, created_at);
 CREATE INDEX IF NOT EXISTS idx_content_topic ON content_items(knowledge_topic_id, platform);
 

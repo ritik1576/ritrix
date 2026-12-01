@@ -12,14 +12,53 @@
       "minItems": 3,
       "items": {
         "type": "object",
-        "required": ["sceneIndex", "scene", "visualTemplate", "componentIds", "visualEvents", "sourceIds"],
+        "required": ["sceneIndex", "scene", "visualTemplate", "componentIds", "visualEvents", "sourceIds", "composition"],
         "properties": {
           "sceneIndex": {"type": "integer", "minimum": 0},
           "scene": {"type": "string"},
           "visualTemplate": {"type": "string"},
           "componentIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
-          "visualEvents": {"type": "array", "items": {"type": "object"}},
-          "sourceIds": {"type": "array", "items": {"type": "string"}}
+          "visualEvents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["action", "anchorPhrase", "target"],
+              "properties": {
+                "action": {"type": "string", "minLength": 1},
+                "anchorPhrase": {"type": "string", "minLength": 1},
+                "target": {"type": "string", "minLength": 1},
+                "targetId": {"type": "string"},
+                "motionCue": {"type": "string"},
+                "sequence": {"type": "integer", "minimum": 1},
+                "transitionDurationMs": {"type": "integer", "minimum": 180, "maximum": 1200},
+                "timingSource": {"enum": ["imported_narration_phrase_timestamps", "editorial_scene_transition"]},
+                "beats": {"type": "array", "items": {"type": "object", "required": ["step", "visual"]}}
+              }
+            }
+          },
+          "sourceIds": {"type": "array", "items": {"type": "string"}},
+          "composition": {
+            "type": "object",
+            "required": ["purpose", "layout", "previewSubheading", "timingSource"],
+            "properties": {
+              "purpose": {"type": "string", "minLength": 10},
+              "layout": {"type": "string", "minLength": 10},
+              "previewSubheading": {"type": "string", "minLength": 8},
+              "timingSource": {"const": "imported_narration_phrase_timestamps"},
+              "animationPlan": {
+                "type": "object",
+                "properties": {
+                  "initialState": {"type": "string"},
+                  "sequence": {"type": "string"},
+                  "focus": {"type": "string"},
+                  "avoid": {"type": "string"},
+                  "objectScale": {"type": "string"},
+                  "hold": {"type": "string"},
+                  "preserveContent": {"type": "string"}
+                }
+              }
+            }
+          }
         }
       }
     }

@@ -17,6 +17,7 @@
     "always": ["paper_canvas", "handwritten_reveal"],
     "byTag": {
       "client": ["client_iso"],
+      "server": ["server_iso"],
       "device": ["client_iso"],
       "resolver": ["server_iso"],
       "cache": ["server_iso"],
@@ -25,6 +26,7 @@
       "cache_node": ["server_iso"],
       "database": ["database_iso"],
       "query": ["connector_packet"],
+      "connection": ["connector_packet"],
       "response": ["connector_packet"],
       "referral": ["connector_packet"],
       "packet": ["connector_packet"],

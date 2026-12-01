@@ -1,0 +1,23 @@
+{
+  "provider": "voicestudio",
+  "model": "tts-1",
+  "voiceId": "2354abd1",
+  "voiceIdentity": "Lyan (approved sample, clean reference)",
+  "referenceAudio": "../../../../../ElevenLabs_2026-11-25T06_59_16_Lyan - Female Genuine Casual Ads_pvc_s50_sim100_v4.mp3",
+  "referenceSha256": "475b5baa4b075c11f01298269d21e810f02246345ca81ebe8935cf0a515c004e",
+  "referenceUse": "voice conditioning only; not used as Episode 01 narration",
+  "generatedAudio": "system-design-from-zero-to-scale-s01e01_provider_generated.wav",
+  "generatedAudioSha256": "27c7830e47e185a2e99417670b8fad2f2354d434860660f94a793e7efdfbbcc9",
+  "speed": 0.85,
+  "language": "en",
+  "measuredDurationSeconds": 52.713,
+  "measuredWordsPerMinute": 130.9,
+  "normalizationReport": "audio_mastering.json",
+  "subtitleFile": "system-design-s01e01_reel_voiceover.srt",
+  "sceneTimingFile": "system-design-s01e01_scene_timing.json",
+  "eventTimelineFile": "animation_timeline.json",
+  "generationMode": "VoiceStudio local OpenAI-compatible speech endpoint; three scene-boundary groups because the full-script call exceeded the 305-second local compute budget",
+  "providerRequestCount": 3,
+  "groupJoinPauseMs": 300,
+  "continuityBaseline": "continuity_baseline/original_segmented_provider_audio.wav"
+}

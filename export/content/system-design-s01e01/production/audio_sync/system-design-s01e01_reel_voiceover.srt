@@ -1,0 +1,112 @@
+1
+00:00:00,826 --> 00:00:02,054
+Imagine you're building a
+
+2
+00:00:02,074 --> 00:00:03,100
+food delivery app.
+
+3
+00:00:03,668 --> 00:00:04,500
+Where would you start?
+
+4
+00:00:05,043 --> 00:00:05,807
+With Redis?
+
+5
+00:00:06,129 --> 00:00:07,134
+Microservices?
+
+6
+00:00:07,477 --> 00:00:08,080
+Or a database?
+
+7
+00:00:08,852 --> 00:00:09,320
+Not yet.
+
+8
+00:00:09,884 --> 00:00:11,840
+First, understand what your users need.
+
+9
+00:00:12,262 --> 00:00:12,965
+They should be able
+
+10
+00:00:12,985 --> 00:00:13,968
+to place an order,
+
+11
+00:00:14,169 --> 00:00:16,860
+receive confirmation, and track their
+delivery.
+
+12
+00:00:18,487 --> 00:00:20,680
+Next, ask the important questions.
+
+13
+00:00:21,484 --> 00:00:22,512
+How many orders can
+
+14
+00:00:22,532 --> 00:00:23,800
+arrive during peak hours?
+
+15
+00:00:24,485 --> 00:00:26,120
+How quickly should the system respond?
+
+16
+00:00:26,805 --> 00:00:28,540
+What happens if a payment fails?
+
+17
+00:00:29,546 --> 00:00:31,394
+These requirements and constraints
+
+18
+00:00:31,656 --> 00:00:32,540
+guide your architecture.
+
+19
+00:00:33,423 --> 00:00:35,251
+Only then should you decide which
+
+20
+00:00:35,271 --> 00:00:37,360
+technologies and components to use.
+
+21
+00:00:38,725 --> 00:00:40,038
+That's what system design
+
+22
+00:00:40,058 --> 00:00:42,171
+is about solving problems,
+
+23
+00:00:42,232 --> 00:00:43,340
+not collecting technologies.
+
+24
+00:00:44,082 --> 00:00:45,551
+Welcome to System Design:
+
+25
+00:00:45,874 --> 00:00:46,940
+From Zero to Scale.
+
+26
+00:00:47,522 --> 00:00:48,345
+In Part 2,
+
+27
+00:00:48,365 --> 00:00:50,273
+we'll turn this food delivery app
+
+28
+00:00:50,293 --> 00:00:52,160
+idea into actual system requirements.

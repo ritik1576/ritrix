@@ -1,0 +1,51 @@
+{
+  "file": "export/content/system-design-s01e01/production/audio_sync/voiceover_normalized.wav",
+  "durationSeconds": 52.713,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -1.7973971435288094,
+  "rmsDbfs": -17.2323669839778,
+  "exactSilenceRunsOverThreshold": [
+    {
+      "start": 17.035875,
+      "end": 17.335875,
+      "duration": 0.3,
+      "edgePeakDbfs": -58.713061690497774,
+      "rms200msBeforeDbfs": -26.90321151151975,
+      "rms200msAfterDbfs": -24.787995450620016,
+      "rmsChangeDb": 2.113948382207361
+    },
+    {
+      "start": 37.53304166666667,
+      "end": 37.83304166666667,
+      "duration": 0.3,
+      "edgePeakDbfs": -60.48149974614852,
+      "rms200msBeforeDbfs": -29.828967259768042,
+      "rms200msAfterDbfs": -23.603043560351814,
+      "rmsChangeDb": 6.221721086463199
+    }
+  ],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3,
+  "comparison": {
+    "file": "export/content/system-design-s01e01/production/audio_sync/final_mp4_audio_decoded_for_validation.wav",
+    "durationSeconds": 52.736,
+    "sampleRate": 24000,
+    "channels": 1,
+    "bitsPerSample": 16,
+    "peakDbfs": -1.7830639890583952,
+    "rmsDbfs": -17.24441470283136,
+    "exactSilenceRunsOverThreshold": [],
+    "clippedSampleCount": 0,
+    "silenceThresholdSeconds": 0.3
+  },
+  "comparisonResult": {
+    "windowMs": 10,
+    "windowsCompared": 5271,
+    "durationDifferenceSeconds": 0.022999999999996135,
+    "rmsEnvelopeCorrelation": 0.9999968725505463,
+    "medianEnvelopeDifferenceDb": -0.015698110105625523,
+    "p95AbsoluteEnvelopeDifferenceDb": 0.21045288220094932
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sequential technical education curriculum",
+  "type": "object",
+  "required": ["seriesId", "name", "season", "targetAudience", "format", "episodeCount", "episodes"],
+  "properties": {
+    "seriesId": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "name": {"type": "string", "minLength": 3},
+    "season": {"type": "string", "pattern": "^[0-9]{2}$"},
+    "targetAudience": {"type": "string", "minLength": 10},
+    "format": {"const": "sequential_partwise"},
+    "episodeCount": {"type": "integer", "minimum": 1},
+    "episodes": {
+      "type": "array", "items": {
+        "type": "object",
+        "required": ["episodeId", "number", "title", "learningObjectives", "prerequisites", "keyConcepts", "difficulty", "previousEpisodeId", "nextEpisodeId"],
+        "properties": {
+          "episodeId": {"type": "string"}, "number": {"type": "integer", "minimum": 1},
+          "title": {"type": "string", "minLength": 5},
+          "learningObjectives": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "prerequisites": {"type": "array", "items": {"type": "string"}},
+          "keyConcepts": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "difficulty": {"enum": ["beginner", "intermediate"]},
+          "previousEpisodeId": {"type": ["string", "null"]},
+          "nextEpisodeId": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

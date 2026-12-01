@@ -1,0 +1,790 @@
+{
+  "task": "transcribe",
+  "language": "en",
+  "duration": 52.04,
+  "text": "Imagine you're building a food delivery app. Where would you start? With Redis, microservices, or a database? Not yet. First, understand what your users need. They should be able to place an order, receive confirmation, and track their delivery. Next, ask the important questions. How many orders can arrive during peak hours? How quickly should the system respond? What happens if a payment fails? These requirements and constraints guide your architecture. Only then should you decide which technologies and components to use. That's what system design is about. Solving problems, not collecting technologies. Welcome to System Design. From zero to scale. In part two, we'll turn this food delivery app idea into actual system requirements.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.866,
+      "end": 2.98,
+      "text": " Imagine you're building a food delivery app.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.708,
+      "end": 4.38,
+      "text": " Where would you start?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 5.083,
+      "end": 7.96,
+      "text": " With Redis, microservices, or a database?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 8.892,
+      "end": 9.2,
+      "text": " Not yet.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 9.924,
+      "end": 11.72,
+      "text": " First, understand what your users need.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 12.302,
+      "end": 16.74,
+      "text": " They should be able to place an order, receive confirmation, and track their delivery.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 18.527,
+      "end": 20.56,
+      "text": " Next, ask the important questions.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 21.524,
+      "end": 23.68,
+      "text": " How many orders can arrive during peak hours?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 24.525,
+      "end": 26.0,
+      "text": " How quickly should the system respond?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 26.845,
+      "end": 28.42,
+      "text": " What happens if a payment fails?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 29.586,
+      "end": 32.42,
+      "text": " These requirements and constraints guide your architecture.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 33.463,
+      "end": 37.24,
+      "text": " Only then should you decide which technologies and components to use.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 38.765,
+      "end": 40.32,
+      "text": " That's what system design is about.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 41.143,
+      "end": 43.22,
+      "text": " Solving problems, not collecting technologies.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 44.122,
+      "end": 45.431,
+      "text": " Welcome to System Design.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 45.914,
+      "end": 46.82,
+      "text": "From zero to scale.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 47.562,
+      "end": 52.04,
+      "text": " In part two, we'll turn this food delivery app idea into actual system requirements.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Imagine",
+      "start": 0.866,
+      "end": 1.269
+    },
+    {
+      "word": "you're",
+      "start": 1.309,
+      "end": 1.47
+    },
+    {
+      "word": "building",
+      "start": 1.49,
+      "end": 1.852
+    },
+    {
+      "word": "a",
+      "start": 1.953,
+      "end": 2.014
+    },
+    {
+      "word": "food",
+      "start": 2.114,
+      "end": 2.356
+    },
+    {
+      "word": "delivery",
+      "start": 2.376,
+      "end": 2.839
+    },
+    {
+      "word": "app.",
+      "start": 2.859,
+      "end": 2.98
+    },
+    {
+      "word": "Where",
+      "start": 3.708,
+      "end": 3.871
+    },
+    {
+      "word": "would",
+      "start": 3.891,
+      "end": 4.034
+    },
+    {
+      "word": "you",
+      "start": 4.075,
+      "end": 4.176
+    },
+    {
+      "word": "start?",
+      "start": 4.238,
+      "end": 4.38
+    },
+    {
+      "word": "With",
+      "start": 5.083,
+      "end": 5.224
+    },
+    {
+      "word": "Redis,",
+      "start": 5.304,
+      "end": 5.687
+    },
+    {
+      "word": "microservices,",
+      "start": 6.169,
+      "end": 7.014
+    },
+    {
+      "word": "or",
+      "start": 7.517,
+      "end": 7.598
+    },
+    {
+      "word": "a",
+      "start": 7.618,
+      "end": 7.638
+    },
+    {
+      "word": "database?",
+      "start": 7.718,
+      "end": 7.96
+    },
+    {
+      "word": "Not",
+      "start": 8.892,
+      "end": 9.077
+    },
+    {
+      "word": "yet.",
+      "start": 9.097,
+      "end": 9.2
+    },
+    {
+      "word": "First,",
+      "start": 9.924,
+      "end": 10.227
+    },
+    {
+      "word": "understand",
+      "start": 10.368,
+      "end": 10.873
+    },
+    {
+      "word": "what",
+      "start": 10.933,
+      "end": 11.034
+    },
+    {
+      "word": "your",
+      "start": 11.074,
+      "end": 11.236
+    },
+    {
+      "word": "users",
+      "start": 11.337,
+      "end": 11.599
+    },
+    {
+      "word": "need.",
+      "start": 11.619,
+      "end": 11.72
+    },
+    {
+      "word": "They",
+      "start": 12.302,
+      "end": 12.422
+    },
+    {
+      "word": "should",
+      "start": 12.462,
+      "end": 12.623
+    },
+    {
+      "word": "be",
+      "start": 12.663,
+      "end": 12.763
+    },
+    {
+      "word": "able",
+      "start": 12.824,
+      "end": 12.984
+    },
+    {
+      "word": "to",
+      "start": 13.025,
+      "end": 13.085
+    },
+    {
+      "word": "place",
+      "start": 13.145,
+      "end": 13.366
+    },
+    {
+      "word": "an",
+      "start": 13.406,
+      "end": 13.466
+    },
+    {
+      "word": "order,",
+      "start": 13.607,
+      "end": 13.848
+    },
+    {
+      "word": "receive",
+      "start": 14.209,
+      "end": 14.651
+    },
+    {
+      "word": "confirmation,",
+      "start": 14.712,
+      "end": 15.414
+    },
+    {
+      "word": "and",
+      "start": 15.716,
+      "end": 15.816
+    },
+    {
+      "word": "track",
+      "start": 15.957,
+      "end": 16.278
+    },
+    {
+      "word": "their",
+      "start": 16.318,
+      "end": 16.459
+    },
+    {
+      "word": "delivery.",
+      "start": 16.499,
+      "end": 16.74
+    },
+    {
+      "word": "Next,",
+      "start": 18.527,
+      "end": 18.869
+    },
+    {
+      "word": "ask",
+      "start": 19.453,
+      "end": 19.634
+    },
+    {
+      "word": "the",
+      "start": 19.674,
+      "end": 19.775
+    },
+    {
+      "word": "important",
+      "start": 19.815,
+      "end": 20.278
+    },
+    {
+      "word": "questions.",
+      "start": 20.318,
+      "end": 20.56
+    },
+    {
+      "word": "How",
+      "start": 21.524,
+      "end": 21.665
+    },
+    {
+      "word": "many",
+      "start": 21.685,
+      "end": 21.887
+    },
+    {
+      "word": "orders",
+      "start": 22.048,
+      "end": 22.33
+    },
+    {
+      "word": "can",
+      "start": 22.37,
+      "end": 22.511
+    },
+    {
+      "word": "arrive",
+      "start": 22.572,
+      "end": 22.874
+    },
+    {
+      "word": "during",
+      "start": 22.914,
+      "end": 23.176
+    },
+    {
+      "word": "peak",
+      "start": 23.277,
+      "end": 23.499
+    },
+    {
+      "word": "hours?",
+      "start": 23.519,
+      "end": 23.68
+    },
+    {
+      "word": "How",
+      "start": 24.525,
+      "end": 24.647
+    },
+    {
+      "word": "quickly",
+      "start": 24.768,
+      "end": 25.051
+    },
+    {
+      "word": "should",
+      "start": 25.091,
+      "end": 25.253
+    },
+    {
+      "word": "the",
+      "start": 25.293,
+      "end": 25.374
+    },
+    {
+      "word": "system",
+      "start": 25.434,
+      "end": 25.758
+    },
+    {
+      "word": "respond?",
+      "start": 25.818,
+      "end": 26.0
+    },
+    {
+      "word": "What",
+      "start": 26.845,
+      "end": 27.007
+    },
+    {
+      "word": "happens",
+      "start": 27.067,
+      "end": 27.471
+    },
+    {
+      "word": "if",
+      "start": 27.532,
+      "end": 27.612
+    },
+    {
+      "word": "a",
+      "start": 27.673,
+      "end": 27.713
+    },
+    {
+      "word": "payment",
+      "start": 27.774,
+      "end": 28.238
+    },
+    {
+      "word": "fails?",
+      "start": 28.299,
+      "end": 28.42
+    },
+    {
+      "word": "These",
+      "start": 29.586,
+      "end": 29.807
+    },
+    {
+      "word": "requirements",
+      "start": 29.867,
+      "end": 30.51
+    },
+    {
+      "word": "and",
+      "start": 30.551,
+      "end": 30.651
+    },
+    {
+      "word": "constraints",
+      "start": 30.691,
+      "end": 31.274
+    },
+    {
+      "word": "guide",
+      "start": 31.696,
+      "end": 31.958
+    },
+    {
+      "word": "your",
+      "start": 31.998,
+      "end": 32.098
+    },
+    {
+      "word": "architecture.",
+      "start": 32.118,
+      "end": 32.42
+    },
+    {
+      "word": "Only",
+      "start": 33.463,
+      "end": 33.704
+    },
+    {
+      "word": "then",
+      "start": 33.764,
+      "end": 34.025
+    },
+    {
+      "word": "should",
+      "start": 34.327,
+      "end": 34.508
+    },
+    {
+      "word": "you",
+      "start": 34.528,
+      "end": 34.628
+    },
+    {
+      "word": "decide",
+      "start": 34.668,
+      "end": 35.03
+    },
+    {
+      "word": "which",
+      "start": 35.07,
+      "end": 35.251
+    },
+    {
+      "word": "technologies",
+      "start": 35.311,
+      "end": 36.034
+    },
+    {
+      "word": "and",
+      "start": 36.135,
+      "end": 36.215
+    },
+    {
+      "word": "components",
+      "start": 36.276,
+      "end": 36.838
+    },
+    {
+      "word": "to",
+      "start": 36.898,
+      "end": 36.999
+    },
+    {
+      "word": "use.",
+      "start": 37.16,
+      "end": 37.24
+    },
+    {
+      "word": "That's",
+      "start": 38.765,
+      "end": 39.027
+    },
+    {
+      "word": "what",
+      "start": 39.088,
+      "end": 39.229
+    },
+    {
+      "word": "system",
+      "start": 39.31,
+      "end": 39.674
+    },
+    {
+      "word": "design",
+      "start": 39.694,
+      "end": 40.057
+    },
+    {
+      "word": "is",
+      "start": 40.098,
+      "end": 40.179
+    },
+    {
+      "word": "about.",
+      "start": 40.199,
+      "end": 40.32
+    },
+    {
+      "word": "Solving",
+      "start": 41.143,
+      "end": 41.526
+    },
+    {
+      "word": "problems,",
+      "start": 41.587,
+      "end": 42.051
+    },
+    {
+      "word": "not",
+      "start": 42.272,
+      "end": 42.454
+    },
+    {
+      "word": "collecting",
+      "start": 42.494,
+      "end": 42.938
+    },
+    {
+      "word": "technologies.",
+      "start": 42.958,
+      "end": 43.22
+    },
+    {
+      "word": "Welcome",
+      "start": 44.122,
+      "end": 44.465
+    },
+    {
+      "word": "to",
+      "start": 44.505,
+      "end": 44.585
+    },
+    {
+      "word": "System",
+      "start": 44.646,
+      "end": 44.968
+    },
+    {
+      "word": "Design.",
+      "start": 44.988,
+      "end": 45.431
+    },
+    {
+      "word": "From",
+      "start": 45.914,
+      "end": 46.055
+    },
+    {
+      "word": "zero",
+      "start": 46.135,
+      "end": 46.458
+    },
+    {
+      "word": "to",
+      "start": 46.518,
+      "end": 46.619
+    },
+    {
+      "word": "scale.",
+      "start": 46.679,
+      "end": 46.82
+    },
+    {
+      "word": "In",
+      "start": 47.562,
+      "end": 47.642
+    },
+    {
+      "word": "part",
+      "start": 47.703,
+      "end": 47.944
+    },
+    {
+      "word": "two,",
+      "start": 47.984,
+      "end": 48.265
+    },
+    {
+      "word": "we'll",
+      "start": 48.405,
+      "end": 48.606
+    },
+    {
+      "word": "turn",
+      "start": 48.646,
+      "end": 48.887
+    },
+    {
+      "word": "this",
+      "start": 48.948,
+      "end": 49.108
+    },
+    {
+      "word": "food",
+      "start": 49.209,
+      "end": 49.47
+    },
+    {
+      "word": "delivery",
+      "start": 49.51,
+      "end": 49.952
+    },
+    {
+      "word": "app",
+      "start": 50.092,
+      "end": 50.253
+    },
+    {
+      "word": "idea",
+      "start": 50.333,
+      "end": 50.674
+    },
+    {
+      "word": "into",
+      "start": 50.815,
+      "end": 51.016
+    },
+    {
+      "word": "actual",
+      "start": 51.217,
+      "end": 51.538
+    },
+    {
+      "word": "system",
+      "start": 51.558,
+      "end": 51.739
+    },
+    {
+      "word": "requirements.",
+      "start": 51.759,
+      "end": 52.04
+    }
+  ],
+  "sceneRefinements": []
+}

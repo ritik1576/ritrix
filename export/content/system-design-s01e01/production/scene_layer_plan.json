@@ -1,0 +1,1927 @@
+{
+  "version": 1,
+  "qualityProfile": {
+    "visibilityProbes": [
+      "choice-redis",
+      "choice-microservices",
+      "choice-database",
+      "not-yet"
+    ],
+    "brandingLayerIds": [
+      "creator",
+      "teaser",
+      "ending-architecture"
+    ],
+    "requiredAssets": [
+      {
+        "path": "production/instagram_reel_cover.png",
+        "dimensions": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "path": "production/instagram_reel_cover.svg"
+      },
+      {
+        "path": "production/instagram_caption.md"
+      },
+      {
+        "path": "production/episode01_narration.txt"
+      },
+      {
+        "path": "production/linkedin/episode01_text_post.md"
+      },
+      {
+        "path": "production/linkedin/episode01_requirements_before_architecture.png",
+        "dimensions": [
+          1080,
+          1350
+        ]
+      },
+      {
+        "path": "production/linkedin/episode01_requirements_before_architecture.svg"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "sceneIndex": 0,
+      "id": "s0-heading",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "s0-heading.png",
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[72,140,936,165]",
+            "data-size": 66,
+            "data-value": "Start with the user.",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "line",
+          "props": {
+            "x1": 74,
+            "y1": 308,
+            "x2": 760,
+            "y2": 308,
+            "stroke": "#D64B32",
+            "strokeWidth": 4,
+            "strokeLinecap": "round"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 0,
+      "id": "opening-client",
+      "startEvent": "food-delivery-context",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "opening-client.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
+            "props": {
+              "data-fit": "[208,748,664,508]",
+              "data-component": "IsometricClient"
+            },
+            "children": {
+              "component": "IsometricClient",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[200,1262,680,54]",
+              "data-size": 34,
+              "data-value": "Food delivery customer",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 0,
+      "id": "opening-context",
+      "startEvent": "food-delivery-context",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "opening-context.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[100,1360,880,85]",
+          "data-size": 44,
+          "data-value": "Imagine a food delivery app.",
+          "data-align": "middle",
+          "fontFamily": "Excalifont",
+          "fill": "#171717"
+        }
+      }
+    },
+    {
+      "sceneIndex": 0,
+      "id": "opening-question",
+      "startEvent": "opening-question",
+      "hideEvent": "customer-need",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "opening-question.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[140,380,800,95]",
+          "data-size": 54,
+          "data-value": "Which one first?",
+          "data-align": "middle",
+          "fontFamily": "Excalifont",
+          "fill": "#171717"
+        }
+      }
+    },
+    {
+      "sceneIndex": 0,
+      "id": "choice-redis",
+      "startEvent": "choice-redis",
+      "hideEvent": "customer-need",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "choice-redis.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "rect",
+            "props": {
+              "x": 80,
+              "y": 535,
+              "width": 270,
+              "height": 76,
+              "rx": 24,
+              "fill": "#F7C1C7",
+              "stroke": "#171717",
+              "strokeWidth": 2.4
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[98,547,234,52]",
+              "data-size": 35,
+              "data-value": "Redis?",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 0,
+      "id": "choice-microservices",
+      "startEvent": "choice-microservices",
+      "hideEvent": "customer-need",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "choice-microservices.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "rect",
+            "props": {
+              "x": 370,
+              "y": 535,
+              "width": 340,
+              "height": 76,
+              "rx": 24,
+              "fill": "#D7C4F5",
+              "stroke": "#171717",
+              "strokeWidth": 2.4
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[388,547,304,52]",
+              "data-size": 35,
+              "data-value": "Microservices?",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 0,
+      "id": "choice-database",
+      "startEvent": "choice-database",
+      "hideEvent": "customer-need",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "choice-database.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "rect",
+            "props": {
+              "x": 730,
+              "y": 535,
+              "width": 270,
+              "height": 76,
+              "rx": 24,
+              "fill": "#A9D7F5",
+              "stroke": "#171717",
+              "strokeWidth": 2.4
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[748,547,234,52]",
+              "data-size": 35,
+              "data-value": "Database?",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 0,
+      "id": "not-yet",
+      "startEvent": "customer-need",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "not-yet.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[190,480,700,145]",
+          "data-size": 82,
+          "data-value": "Not yet.",
+          "data-align": "middle",
+          "fontFamily": "Excalifont",
+          "fill": "#D64B32"
+        }
+      }
+    },
+    {
+      "sceneIndex": 1,
+      "id": "s1-heading",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "s1-heading.png",
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[72,140,936,165]",
+            "data-size": 66,
+            "data-value": "Show the user journey.",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "line",
+          "props": {
+            "x1": 74,
+            "y1": 308,
+            "x2": 760,
+            "y2": 308,
+            "stroke": "#D64B32",
+            "strokeWidth": 4,
+            "strokeLinecap": "round"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 1,
+      "id": "journey-customer",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "journey-customer.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
+            "props": {
+              "data-fit": "[88,438,404,268]",
+              "data-component": "IsometricClient"
+            },
+            "children": {
+              "component": "IsometricClient",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[80,712,420,54]",
+              "data-size": 34,
+              "data-value": "Customer",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 1,
+      "id": "journey-order",
+      "startEvent": "order-request",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "journey-order.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[578,768,404,308]",
+                "data-component": "IsometricServer"
+              },
+              "children": {
+                "component": "IsometricServer",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[570,1082,420,54]",
+                "data-size": 34,
+                "data-value": "Order app",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 580,
+                "y": 460,
+                "width": 390,
+                "height": 76,
+                "rx": 24,
+                "fill": "#A9D7F5",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[598,472,354,52]",
+                "data-size": 35,
+                "data-value": "PLACE ORDER",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneIndex": 1,
+      "id": "journey-confirm",
+      "startEvent": "order-confirmation",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "journey-confirm.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "rect",
+            "props": {
+              "x": 90,
+              "y": 960,
+              "width": 365,
+              "height": 76,
+              "rx": 24,
+              "fill": "#BDEBB0",
+              "stroke": "#171717",
+              "strokeWidth": 2.4
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[108,972,329,52]",
+              "data-size": 35,
+              "data-value": "CONFIRMED",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 1,
+      "id": "journey-track",
+      "startEvent": "delivery-tracking",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "journey-track.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[118,1148,314,288]",
+                "data-component": "IsometricDatabase"
+              },
+              "children": {
+                "component": "IsometricDatabase",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[110,1442,330,54]",
+                "data-size": 34,
+                "data-value": "Delivery tracking",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 560,
+                "y": 1390,
+                "width": 430,
+                "height": 76,
+                "rx": 24,
+                "fill": "#FCE79B",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[578,1402,394,52]",
+                "data-size": 35,
+                "data-value": "TRACK DELIVERY",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneIndex": 2,
+      "id": "s2-heading",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "s2-heading.png",
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[72,140,936,165]",
+            "data-size": 66,
+            "data-value": "Ask what can go wrong.",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "line",
+          "props": {
+            "x1": 74,
+            "y1": 308,
+            "x2": 760,
+            "y2": 308,
+            "stroke": "#D64B32",
+            "strokeWidth": 4,
+            "strokeLinecap": "round"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 2,
+      "id": "traffic-server",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "traffic-server.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
+            "props": {
+              "data-fit": "[308,1038,464,378]",
+              "data-component": "IsometricServer"
+            },
+            "children": {
+              "component": "IsometricServer",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[300,1422,480,54]",
+              "data-size": 34,
+              "data-value": "Order service",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 2,
+      "id": "peak-caption",
+      "startEvent": "peak-orders",
+      "hideEvent": "response-time",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "peak-caption.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "rect",
+            "props": {
+              "x": 225,
+              "y": 400,
+              "width": 630,
+              "height": 76,
+              "rx": 24,
+              "fill": "#FCE79B",
+              "stroke": "#171717",
+              "strokeWidth": 2.4
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[243,412,594,52]",
+              "data-size": 35,
+              "data-value": "PEAK ORDERS",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 2,
+      "id": "response-graph",
+      "startEvent": "response-time",
+      "hideEvent": "payment-failure-recovery",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "response-graph.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "rect",
+            "props": {
+              "x": 100,
+              "y": 400,
+              "width": 880,
+              "height": 265,
+              "rx": 24,
+              "fill": "#F4F1E8",
+              "stroke": "#171717",
+              "strokeWidth": 2.4
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[125,423,830,60]",
+              "data-size": 36,
+              "data-value": "How quickly should it respond?",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          },
+          {
+            "component": "path",
+            "props": {
+              "d": "M 145 610 Q 420 605 575 560 T 920 500",
+              "fill": "none",
+              "stroke": "#D64B32",
+              "strokeWidth": 5
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[560,590,350,50]",
+              "data-size": 28,
+              "data-value": "Response time",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 2,
+      "id": "payment-question",
+      "startEvent": "payment-failure-recovery",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "payment-question.png",
+      "nodes": [
+        {
+          "component": "rect",
+          "props": {
+            "x": 100,
+            "y": 405,
+            "width": 880,
+            "height": 260,
+            "rx": 24,
+            "fill": "#F7C1C7",
+            "stroke": "#171717",
+            "strokeWidth": 2.4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[125,430,830,75]",
+            "data-size": 46,
+            "data-value": "What if a payment fails?",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[140,540,800,70]",
+            "data-size": 40,
+            "data-value": "Retry?  Charge again?",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "id": "s3-heading",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "s3-heading.png",
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[72,140,936,165]",
+            "data-size": 66,
+            "data-value": "Requirements guide the design.",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "line",
+          "props": {
+            "x1": 74,
+            "y1": 308,
+            "x2": 760,
+            "y2": 308,
+            "stroke": "#D64B32",
+            "strokeWidth": 4,
+            "strokeLinecap": "round"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "id": "requirements-notes",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "requirements-notes.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 95,
+                "y": 410,
+                "width": 410,
+                "height": 76,
+                "rx": 24,
+                "fill": "#FCE79B",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[113,422,374,52]",
+                "data-size": 35,
+                "data-value": "PEAK DEMAND",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 575,
+                "y": 410,
+                "width": 410,
+                "height": 76,
+                "rx": 24,
+                "fill": "#A9D7F5",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[593,422,374,52]",
+                "data-size": 35,
+                "data-value": "RESPONSE TIME",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "rect",
+          "props": {
+            "x": 95,
+            "y": 540,
+            "width": 890,
+            "height": 170,
+            "rx": 24,
+            "fill": "#F4F1E8",
+            "stroke": "#171717",
+            "strokeWidth": 2.4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[120,565,840,120]",
+            "data-size": 42,
+            "data-value": "Payment failed. What should a retry do?",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "id": "requirements-architecture",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "requirements-architecture.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[88,1058,334,268]",
+                "data-component": "IsometricClient"
+              },
+              "children": {
+                "component": "IsometricClient",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[80,1332,350,54]",
+                "data-size": 34,
+                "data-value": "Customer",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[458,808,384,308]",
+                "data-component": "IsometricServer"
+              },
+              "children": {
+                "component": "IsometricServer",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[450,1122,400,54]",
+                "data-size": 34,
+                "data-value": "Payment",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[758,1218,234,228]",
+                "data-component": "IsometricDatabase"
+              },
+              "children": {
+                "component": "IsometricDatabase",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[750,1452,250,54]",
+                "data-size": 34,
+                "data-value": "Order state",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "id": "s4-heading",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "s4-heading.png",
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[72,140,936,165]",
+            "data-size": 66,
+            "data-value": "Choose components with a reason.",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "line",
+          "props": {
+            "x1": 74,
+            "y1": 308,
+            "x2": 760,
+            "y2": 308,
+            "stroke": "#D64B32",
+            "strokeWidth": 4,
+            "strokeLinecap": "round"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "id": "decision-note-0",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "decision-note-0.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 80,
+                "y": 410,
+                "width": 560,
+                "height": 76,
+                "rx": 24,
+                "fill": "#F7C1C7",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[98,422,524,52]",
+                "data-size": 35,
+                "data-value": "ORDER STATE",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[95,505,535,120]",
+            "data-size": 38,
+            "data-value": "What does “confirmed” mean?",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "id": "decision-object-0",
+      "startEvent": "component-choices",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "decision-object-0.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
+            "props": {
+              "data-fit": "[748,418,254,238]",
+              "data-component": "IsometricDatabase"
+            },
+            "children": {
+              "component": "IsometricDatabase",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[740,662,270,54]",
+              "data-size": 34,
+              "data-value": "Data",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 4,
+      "id": "decision-note-1",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "decision-note-1.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 80,
+                "y": 770,
+                "width": 560,
+                "height": 76,
+                "rx": 24,
+                "fill": "#FCE79B",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[98,782,524,52]",
+                "data-size": 35,
+                "data-value": "PEAK LOAD",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[95,865,535,120]",
+            "data-size": 38,
+            "data-value": "How much work arrives at once?",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "id": "decision-object-1",
+      "startEvent": "component-choices",
+      "hideEvent": null,
+      "delayMs": 170,
+      "role": "illustration",
+      "file": "decision-object-1.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
+            "props": {
+              "data-fit": "[748,778,254,238]",
+              "data-component": "IsometricServer"
+            },
+            "children": {
+              "component": "IsometricServer",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[740,1022,270,54]",
+              "data-size": 34,
+              "data-value": "Capacity",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 4,
+      "id": "decision-note-2",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "decision-note-2.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "rect",
+              "props": {
+                "x": 80,
+                "y": 1130,
+                "width": 560,
+                "height": 76,
+                "rx": 24,
+                "fill": "#A9D7F5",
+                "stroke": "#171717",
+                "strokeWidth": 2.4
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[98,1142,524,52]",
+                "data-size": 35,
+                "data-value": "PAYMENT FAILURE",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[95,1225,535,120]",
+            "data-size": 38,
+            "data-value": "What makes a retry safe?",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "id": "decision-object-2",
+      "startEvent": "component-choices",
+      "hideEvent": null,
+      "delayMs": 340,
+      "role": "illustration",
+      "file": "decision-object-2.png",
+      "nodes": {
+        "component": "g",
+        "props": {},
+        "children": [
+          {
+            "component": "g",
+            "props": {
+              "data-fit": "[748,1138,254,238]",
+              "data-component": "IsometricServer"
+            },
+            "children": {
+              "component": "IsometricServer",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          },
+          {
+            "component": "text",
+            "props": {
+              "data-box": "[740,1382,270,54]",
+              "data-size": 34,
+              "data-value": "Retry logic",
+              "data-align": "middle",
+              "fontFamily": "Excalifont",
+              "fill": "#171717"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "sceneIndex": 5,
+      "id": "ending-heading",
+      "startEvent": null,
+      "hideEvent": "series-brand",
+      "delayMs": 0,
+      "role": "heading",
+      "file": "ending-heading.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[72,140,936,150]",
+          "data-size": 66,
+          "data-value": "Solve problems first.",
+          "data-align": "start",
+          "fontFamily": "Excalifont",
+          "fill": "#171717"
+        }
+      }
+    },
+    {
+      "sceneIndex": 5,
+      "id": "series-heading",
+      "startEvent": "series-brand",
+      "hideEvent": "part-02-teaser",
+      "delayMs": 0,
+      "role": "heading",
+      "file": "series-heading.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[72,140,936,150]",
+          "data-size": 66,
+          "data-value": "System Design",
+          "data-align": "start",
+          "fontFamily": "Excalifont",
+          "fill": "#171717"
+        }
+      }
+    },
+    {
+      "sceneIndex": 5,
+      "id": "teaser-heading",
+      "startEvent": "part-02-teaser",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "teaser-heading.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[72,140,936,150]",
+          "data-size": 66,
+          "data-value": "In Part 02",
+          "data-align": "start",
+          "fontFamily": "Excalifont",
+          "fill": "#171717"
+        }
+      }
+    },
+    {
+      "sceneIndex": 5,
+      "id": "ending-rule",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "heading",
+      "file": "ending-rule.png",
+      "nodes": {
+        "component": "line",
+        "props": {
+          "x1": 74,
+          "y1": 308,
+          "x2": 760,
+          "y2": 308,
+          "stroke": "#D64B32",
+          "strokeWidth": 4,
+          "strokeLinecap": "round"
+        }
+      }
+    },
+    {
+      "sceneIndex": 5,
+      "id": "ending-architecture",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "ending-architecture.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[88,618,344,248]",
+                "data-component": "IsometricClient"
+              },
+              "children": {
+                "component": "IsometricClient",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[80,872,360,54]",
+                "data-size": 34,
+                "data-value": "Customer",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[448,398,384,298]",
+                "data-component": "IsometricServer"
+              },
+              "children": {
+                "component": "IsometricServer",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[440,702,400,54]",
+                "data-size": 34,
+                "data-value": "Order app",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        },
+        {
+          "component": "g",
+          "props": {},
+          "children": [
+            {
+              "component": "g",
+              "props": {
+                "data-fit": "[778,838,214,248]",
+                "data-component": "IsometricDatabase"
+              },
+              "children": {
+                "component": "IsometricDatabase",
+                "props": {
+                  "ox": 0,
+                  "oy": 0,
+                  "label": ""
+                }
+              }
+            },
+            {
+              "component": "text",
+              "props": {
+                "data-box": "[770,1092,230,54]",
+                "data-size": 34,
+                "data-value": "Order state",
+                "data-align": "middle",
+                "fontFamily": "Excalifont",
+                "fill": "#171717"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "id": "takeaway",
+      "startEvent": "resolved-architecture",
+      "hideEvent": "series-brand",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "takeaway.png",
+      "nodes": [
+        {
+          "component": "MarkerHighlightWipe",
+          "props": {
+            "x": 115,
+            "y": 1240,
+            "width": 850,
+            "height": 32,
+            "progress": 1
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[110,1160,860,210]",
+            "data-size": 55,
+            "data-value": "Solve problems.\nDon’t collect technologies.",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "id": "series-title",
+      "startEvent": "series-brand",
+      "hideEvent": "part-02-teaser",
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "series-title.png",
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[100,1150,880,130]",
+            "data-size": 58,
+            "data-value": "From Zero to Scale",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[160,1320,760,85]",
+            "data-size": 34,
+            "data-value": "SEASON 01 · PART 01",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "id": "teaser",
+      "startEvent": "part-02-teaser",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "teaser.png",
+      "nodes": [
+        {
+          "component": "rect",
+          "props": {
+            "x": 80,
+            "y": 1160,
+            "width": 920,
+            "height": 300,
+            "rx": 24,
+            "fill": "#FCE79B",
+            "stroke": "#171717",
+            "strokeWidth": 2.4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[115,1190,850,240]",
+            "data-size": 46,
+            "data-value": "Turn this food delivery app idea into actual system requirements.",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "id": "creator",
+      "startEvent": "series-brand",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "branding",
+      "file": "creator.png",
+      "nodes": {
+        "component": "text",
+        "props": {
+          "data-box": "[180,1810,720,58]",
+          "data-size": 30,
+          "data-value": "@ritik1842ba22a",
+          "data-align": "middle",
+          "fontFamily": "Excalifont",
+          "fill": "#171717"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "sceneIndex": 1,
+      "targetId": "order-request",
+      "start": {
+        "x": 450,
+        "y": 695
+      },
+      "control": {
+        "x": 700,
+        "y": 650
+      },
+      "end": {
+        "x": 765,
+        "y": 760
+      },
+      "color": "accent",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 1,
+      "targetId": "order-confirmation",
+      "start": {
+        "x": 620,
+        "y": 900
+      },
+      "control": {
+        "x": 480,
+        "y": 980
+      },
+      "end": {
+        "x": 310,
+        "y": 780
+      },
+      "color": "green",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 1,
+      "targetId": "delivery-tracking",
+      "start": {
+        "x": 960,
+        "y": 1030
+      },
+      "control": {
+        "x": 1000,
+        "y": 1320
+      },
+      "end": {
+        "x": 440,
+        "y": 1300
+      },
+      "color": "purple",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 2,
+      "targetId": "peak-orders",
+      "start": {
+        "x": 120,
+        "y": 700
+      },
+      "control": {
+        "x": 210,
+        "y": 890
+      },
+      "end": {
+        "x": 435,
+        "y": 1055
+      },
+      "color": "accent",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 2,
+      "targetId": "peak-orders",
+      "start": {
+        "x": 286,
+        "y": 700
+      },
+      "control": {
+        "x": 320,
+        "y": 890
+      },
+      "end": {
+        "x": 477,
+        "y": 1055
+      },
+      "color": "blue",
+      "delayMs": 80
+    },
+    {
+      "sceneIndex": 2,
+      "targetId": "peak-orders",
+      "start": {
+        "x": 452,
+        "y": 700
+      },
+      "control": {
+        "x": 430,
+        "y": 890
+      },
+      "end": {
+        "x": 519,
+        "y": 1055
+      },
+      "color": "accent",
+      "delayMs": 160
+    },
+    {
+      "sceneIndex": 2,
+      "targetId": "peak-orders",
+      "start": {
+        "x": 618,
+        "y": 700
+      },
+      "control": {
+        "x": 540,
+        "y": 890
+      },
+      "end": {
+        "x": 561,
+        "y": 1055
+      },
+      "color": "blue",
+      "delayMs": 240
+    },
+    {
+      "sceneIndex": 2,
+      "targetId": "peak-orders",
+      "start": {
+        "x": 784,
+        "y": 700
+      },
+      "control": {
+        "x": 650,
+        "y": 890
+      },
+      "end": {
+        "x": 603,
+        "y": 1055
+      },
+      "color": "accent",
+      "delayMs": 320
+    },
+    {
+      "sceneIndex": 2,
+      "targetId": "peak-orders",
+      "start": {
+        "x": 950,
+        "y": 700
+      },
+      "control": {
+        "x": 760,
+        "y": 890
+      },
+      "end": {
+        "x": 645,
+        "y": 1055
+      },
+      "color": "blue",
+      "delayMs": 400
+    },
+    {
+      "sceneIndex": 3,
+      "targetId": "requirement-links",
+      "start": {
+        "x": 400,
+        "y": 1190
+      },
+      "control": {
+        "x": 470,
+        "y": 1170
+      },
+      "end": {
+        "x": 515,
+        "y": 1090
+      },
+      "color": "blue",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 3,
+      "targetId": "requirement-links",
+      "start": {
+        "x": 740,
+        "y": 1150
+      },
+      "control": {
+        "x": 850,
+        "y": 1165
+      },
+      "end": {
+        "x": 875,
+        "y": 1210
+      },
+      "color": "accent",
+      "delayMs": 200
+    },
+    {
+      "sceneIndex": 4,
+      "targetId": "component-choices",
+      "start": {
+        "x": 650,
+        "y": 558
+      },
+      "control": {
+        "x": 690,
+        "y": 558
+      },
+      "end": {
+        "x": 735,
+        "y": 558
+      },
+      "color": "accent",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 4,
+      "targetId": "component-choices",
+      "start": {
+        "x": 650,
+        "y": 918
+      },
+      "control": {
+        "x": 690,
+        "y": 918
+      },
+      "end": {
+        "x": 735,
+        "y": 918
+      },
+      "color": "accent",
+      "delayMs": 170
+    },
+    {
+      "sceneIndex": 4,
+      "targetId": "component-choices",
+      "start": {
+        "x": 650,
+        "y": 1278
+      },
+      "control": {
+        "x": 690,
+        "y": 1278
+      },
+      "end": {
+        "x": 735,
+        "y": 1278
+      },
+      "color": "accent",
+      "delayMs": 340
+    },
+    {
+      "sceneIndex": 5,
+      "targetId": "resolved-architecture",
+      "start": {
+        "x": 410,
+        "y": 760
+      },
+      "control": {
+        "x": 450,
+        "y": 740
+      },
+      "end": {
+        "x": 505,
+        "y": 695
+      },
+      "color": "blue",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 5,
+      "targetId": "resolved-architecture",
+      "start": {
+        "x": 730,
+        "y": 735
+      },
+      "control": {
+        "x": 855,
+        "y": 760
+      },
+      "end": {
+        "x": 870,
+        "y": 830
+      },
+      "color": "purple",
+      "delayMs": 200
+    }
+  ]
+}

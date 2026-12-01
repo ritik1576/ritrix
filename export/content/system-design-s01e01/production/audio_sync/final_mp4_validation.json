@@ -1,0 +1,91 @@
+{
+  "finalMp4": "export/content/system-design-s01e01/production/final/system_design_s01e01_final.mp4",
+  "fileSizeBytes": 12917918,
+  "sha256": "9cbd3e99e56a4aa029d2cb1d7ca3ca7861618a8f63bd1e1dcfee54752a2b70e4",
+  "previousFinalMp4": "export/content/system-design-s01e01/production/final/system_design_s01e01_pre_continuity_fix.mp4",
+  "previousFinalSha256": "7dd6970b5b850308b3dfe49dc07bc101f231bc9626dead4977019b80357fe41f",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 55.1333333333,
+    "videoTracks": 1,
+    "audioTracks": 1,
+    "audioDurationSeconds": 52.7116666667,
+    "finalHoldSeconds": 2.4
+  },
+  "narration": {
+    "provider": "voicestudio",
+    "voiceId": "2354abd1",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "speed": 0.85,
+    "wordCount": 115,
+    "measuredWpm": 130.9,
+    "durationSeconds": 52.713,
+    "providerRequests": 3,
+    "providerJoinPauseMs": 300,
+    "sourceSha256": "27c7830e47e185a2e99417670b8fad2f2354d434860660f94a793e7efdfbbcc9",
+    "scriptMatchesApprovedText": true
+  },
+  "alignment": {
+    "directASRWordTimestamps": 114,
+    "interpolatedWords": 1,
+    "subtitleCues": 28,
+    "maxSubtitleLines": 2,
+    "events": 17,
+    "allWordTimestampsWithinAudio": true,
+    "allEventPhrasesAlignedToGeneratedAudio": true
+  },
+  "audioMastering": {
+    "inputLufs": -18.851913956064937,
+    "inputTruePeakDbtp": -1.874948576286788,
+    "normalizedLufs": -16.316333549225014,
+    "normalizedTruePeakDbtp": -1.50009409487763,
+    "finalDecodedLufs": -16.4444077054,
+    "finalDecodedTruePeakDbtp": -1.2600823635,
+    "clippedSamples": 0,
+    "backgroundMusic": false
+  },
+  "continuityValidation": {
+    "report": "final_audio_continuity_validation.json",
+    "rmsEnvelopeCorrelation": 0.9983475186377282,
+    "durationDifferenceSeconds": -0.0013333333333349628,
+    "remainingShortJoinPauses": [
+      {
+        "start": 17.035875,
+        "end": 17.335875,
+        "duration": 0.3,
+        "edgePeakDbfs": -58.713061690497774,
+        "rms200msBeforeDbfs": -26.90321151151975,
+        "rms200msAfterDbfs": -24.787995450620016,
+        "rmsChangeDb": 2.113948382207361
+      },
+      {
+        "start": 37.53304166666667,
+        "end": 37.83304166666667,
+        "duration": 0.3,
+        "edgePeakDbfs": -60.48149974614852,
+        "rms200msBeforeDbfs": -29.828967259768042,
+        "rms200msAfterDbfs": -23.603043560351814,
+        "rmsChangeDb": 6.221721086463199
+      }
+    ],
+    "clickPopEvidence": "No high-level sample discontinuities at the two group join edges; both boundary samples are below -58 dBFS."
+  },
+  "visualInspection": {
+    "sampledFrames": [
+      "1.2",
+      "10.5",
+      "24.1",
+      "28.5",
+      "34.0",
+      "38.2",
+      "45.2",
+      "50.0",
+      "53.5"
+    ],
+    "dimensionsAndFrameRateValid": true
+  },
+  "referenceAudioUsedAsNarration": false,
+  "cmsLifecycle": "Ready to Publish"
+}

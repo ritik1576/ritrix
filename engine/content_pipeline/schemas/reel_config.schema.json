@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Animated Reel production configuration",
+  "type": "object",
+  "required": ["seriesId", "episodeId", "resolution", "frameRate", "visualSystem", "renderer", "audioInput", "approvalRequiredBeforeRender"],
+  "properties": {
+    "seriesId": {"type": "string"},
+    "episodeId": {"type": "string"},
+    "resolution": {"const": "1080x1920"},
+    "frameRate": {"const": 30},
+    "visualSystem": {"const": "engineering_whiteboard"},
+    "typography": {"const": "Excalifont"},
+    "renderer": {"const": "existing renderer adapter"},
+    "audioInput": {"type": "object", "required": ["mode", "provider", "voiceIdentity", "apiCallEnabled"], "properties": {"mode": {"enum": ["provider_generated_or_manual_import", "manual_import"]}, "provider": {"enum": ["voicestudio", "elevenlabs"]}, "voiceIdentity": {"type": "string", "minLength": 1}, "apiCallEnabled": {"type": "boolean"}}},
+    "approvalRequiredBeforeRender": {"const": true},
+    "actualDurationSeconds": {"type": ["number", "null"]}
+  }
+}

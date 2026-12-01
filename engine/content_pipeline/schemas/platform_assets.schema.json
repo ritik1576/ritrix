@@ -20,13 +20,32 @@
           "properties": {
             "text_post": {"type": "object", "required": ["hook", "caption", "discussionPrompt", "hashtags"]},
             "whiteboard_infographic": {"type": "object", "required": ["title", "hook", "caption", "discussionPrompt", "hashtags", "keyPoints", "componentIds"]},
-            "pdf_carousel": {"type": "object", "required": ["hook", "caption", "discussionPrompt", "hashtags", "slides"]},
+            "pdf_carousel": {
+              "type": "object",
+              "required": ["hook", "caption", "discussionPrompt", "hashtags", "slides"],
+              "properties": {
+                "slides": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["sourceSvg"],
+                    "properties": {"sourceSvg": {"type": "string", "minLength": 1}}
+                  }
+                }
+              }
+            },
             "technical_video": {"type": "object", "required": ["scriptRef", "storyboardRef", "hook", "caption", "discussionPrompt", "hashtags"]}
+          }
+        },
+        "productionSelection": {
+          "type": "object",
+          "properties": {
+            "selectedFormats": {"type": "array", "items": {"enum": ["text_post", "whiteboard_infographic", "pdf_carousel", "technical_video"]}}
           }
         }
       }
     },
-    "instagram_reels": {"type": "object", "required": ["sequenceMode", "episodeTitle", "caption", "description", "hashtags"]},
+    "instagram_reels": {"type": "object", "required": ["sequenceMode", "episodeTitle", "hook", "caption", "description", "hashtags", "nextEpisodeTeaser", "coverImage"]},
     "youtube_shorts": {"type": "object", "required": ["title", "description", "hashtags"]}
   }
 }

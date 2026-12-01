@@ -149,8 +149,8 @@ def make_content(request: dict[str, Any], research: dict[str, Any], registry: di
     claims = [by_id[cid] for cid in order]
     hook_sources = claims[0]["sourceIds"]
     items = [{
-        "scene": "The name-to-address question",
-        "heading": "A name isn't an address",
+        "scene": "Opening hook",
+        "heading": request.get("hookHeading", "Start with the problem"),
         "annotation": request.get("hookAnnotation", request["hook"]),
         "voiceover": request["hook"],
         "claim_ids": [],
@@ -230,6 +230,7 @@ def make_content(request: dict[str, Any], research: dict[str, Any], registry: di
 
 def make_platform_assets(request: dict[str, Any], research: dict[str, Any], storyboard: dict[str, Any]) -> dict[str, Any]:
     claims = research["claims"]
+    source_links = [{"title": source["title"], "url": source["url"]} for source in research["sources"]]
     tags = relevant_hashtags(request)
     discussion_prompt = request.get("discussionPrompt") or f"What trade-offs have you encountered with {request['topic']}?"
     assets: dict[str, Any] = {"topic": request["topic"]}
@@ -238,7 +239,9 @@ def make_platform_assets(request: dict[str, Any], research: dict[str, Any], stor
         post = (
             request["hook"] + "\n\nHere's the flow:\n" +
             "\n".join(f"• {claim['plainLanguage']}" for claim in claims) +
-            "\n\n" + request["takeaway"] + "\n\n" + request["callToAction"] +
+            "\n\n" + request["takeaway"] +
+            ("\n\nPractical insight: " + request["linkedinInsight"] if request.get("linkedinInsight") else "") +
+            "\n\n" + request["callToAction"] +
             "\n\n" + " ".join(tags[:4])
         )
         slides = [{
@@ -262,9 +265,9 @@ def make_platform_assets(request: dict[str, Any], research: dict[str, Any], stor
             "seriesId": request.get("seriesId") if linkedin_mode == "episode_linked" else None,
             "episodeId": request.get("episodeId") if linkedin_mode == "episode_linked" else None,
             "formats": {
-                "text_post": {"hook": request["hook"], "caption": post, "body": post, "discussionPrompt": discussion_prompt, "hashtags": tags[:5]},
+                "text_post": {"hook": request["hook"], "caption": post, "body": post, "discussionPrompt": discussion_prompt, "hashtags": tags[:5], "sourceLinks": source_links},
                 "whiteboard_infographic": {"title": request["topic"], "hook": request["hook"], "caption": request["takeaway"], "discussionPrompt": discussion_prompt, "hashtags": tags[:5], "keyPoints": [c["plainLanguage"] for c in claims], "componentIds": sorted({cid for s in storyboard["scenes"] for cid in s["componentIds"]})},
-                "pdf_carousel": {"hook": request["hook"], "caption": request["takeaway"], "discussionPrompt": discussion_prompt, "hashtags": tags[:5], "slides": slides},
+                "pdf_carousel": {"hook": request["hook"], "caption": request["takeaway"], "discussionPrompt": discussion_prompt, "hashtags": tags[:5], "slides": slides, "sourceLinks": source_links},
                 "technical_video": {"scriptRef": "video_content.json", "storyboardRef": "storyboard.json", "hook": request["hook"], "caption": request["hook"] + " " + request["takeaway"], "discussionPrompt": discussion_prompt, "hashtags": tags[:5]}
             }
         }
@@ -274,9 +277,19 @@ def make_platform_assets(request: dict[str, Any], research: dict[str, Any], stor
             "episodeId": request.get("episodeId"),
             "sequenceMode": "structured_series",
             "episodeTitle": request["topic"],
+            "hook": request["hook"],
             "caption": request["hook"] + " " + request["takeaway"],
             "description": f"A step-by-step explanation of {request['topic']}.",
-            "hashtags": tags
+            "hashtags": tags,
+            "nextEpisodeTeaser": request.get("nextEpisodeTeaser", "Follow the next episode in this series."),
+            "coverImage": {
+                "path": "assets/reel_cover.svg",
+                "title": request.get("coverTitle", request["topic"]),
+                "seriesLabel": request.get("seriesLabel", ""),
+                "episodeLabel": request.get("episodeLabel", ""),
+                "visualSystem": "engineering_whiteboard",
+                "dimensions": "1080x1920"
+            }
         }
     if "youtube_shorts" in request["platforms"]:
         assets["youtube_shorts"] = {
@@ -348,10 +361,24 @@ def main() -> None:
     write_json(output / "video_content.json", video)
     write_json(output / "storyboard.json", board)
     write_json(output / "platform_assets.json", assets)
+    reel_config = {
+        "seriesId": request.get("seriesId"), "episodeId": request.get("episodeId"),
+        "resolution": "1080x1920", "frameRate": 30,
+        "visualSystem": "engineering_whiteboard", "typography": "Excalifont",
+        "renderer": "existing renderer adapter",
+        "audioInput": {"mode": "provider_generated_or_manual_import", "provider": voice_rules["provider"], "voiceIdentity": voice_rules["voiceIdentity"], "apiCallEnabled": True},
+        "approvalRequiredBeforeRender": True, "actualDurationSeconds": None,
+        "estimatedDurationSeconds": video["duration_seconds"],
+        "subtitleSource": "actual imported narration timestamps", "backgroundMusic": False
+    }
+    write_json(output / "reel_config.json", reel_config)
     (output / "review.md").write_text(make_review(request, research, video, board, assets))
     manifest = {
         "schemaVersion": 1,
         "packageId": request["slug"],
+        "seriesId": request.get("seriesId"),
+        "episodeId": request.get("episodeId"),
+        "lifecycleStatus": "Script Ready" if request.get("episodeId") else None,
         "topic": request["topic"],
         "category": request["category"],
         "targetAudience": request["targetAudience"],
@@ -363,7 +390,7 @@ def main() -> None:
         "files": {
             "topicRequest": "topic_request.json", "research": "research.json",
             "videoContent": "video_content.json", "storyboard": "storyboard.json",
-            "platformAssets": "platform_assets.json", "review": "review.md"
+            "platformAssets": "platform_assets.json", "reelConfig": "reel_config.json", "review": "review.md"
         },
         "approval": {
             "status": "pending", "requiredScopes": ["script", "storyboard"],
