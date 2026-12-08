@@ -1,0 +1,107 @@
+1
+00:00:00,040 --> 00:00:01,244
+What actually happens when
+
+2
+00:00:01,264 --> 00:00:02,507
+you tap Place Order?
+
+3
+00:00:03,009 --> 00:00:04,333
+Welcome to Part 4
+
+4
+00:00:04,353 --> 00:00:05,496
+of System Design:
+
+5
+00:00:05,878 --> 00:00:07,199
+client server and APIs.
+
+6
+00:00:08,721 --> 00:00:10,111
+Your food delivery phone
+
+7
+00:00:10,133 --> 00:00:11,100
+app is the client.
+
+8
+00:00:11,900 --> 00:00:13,932
+It sends requests whenever you browse
+
+9
+00:00:13,952 --> 00:00:15,359
+menus or order food.
+
+10
+00:00:16,700 --> 00:00:17,827
+When you tap order,
+
+11
+00:00:18,130 --> 00:00:19,983
+your app packages your meal into
+
+12
+00:00:20,003 --> 00:00:22,538
+an API request and sends it
+
+13
+00:00:22,558 --> 00:00:23,140
+over the network.
+
+14
+00:00:24,241 --> 00:00:25,128
+The server is a
+
+15
+00:00:25,148 --> 00:00:26,620
+computer waiting for requests.
+
+16
+00:00:27,604 --> 00:00:28,888
+It validates your order,
+
+17
+00:00:29,170 --> 00:00:30,434
+calculates the total,
+
+18
+00:00:30,696 --> 00:00:32,040
+and saves it to the database.
+
+19
+00:00:33,242 --> 00:00:34,446
+Then the server sends
+
+20
+00:00:34,466 --> 00:00:36,110
+back a success response,
+
+21
+00:00:36,532 --> 00:00:38,258
+and your app updates from loading
+
+22
+00:00:38,278 --> 00:00:39,100
+to Order Confirmed.
+
+23
+00:00:40,402 --> 00:00:42,808
+Clients ask, servers process,
+
+24
+00:00:42,828 --> 00:00:44,471
+and APIs connect them.
+
+25
+00:00:44,933 --> 00:00:45,915
+In Part 5,
+
+26
+00:00:45,935 --> 00:00:47,358
+we'll choose a database.
+
+27
+00:00:47,859 --> 00:00:49,242
+Follow Ritrix for Part 5.

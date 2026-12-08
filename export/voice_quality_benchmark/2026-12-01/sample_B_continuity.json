@@ -1,0 +1,12 @@
+{
+  "file": "export/voice_quality_benchmark/2026-12-01/sample_B_single_raw.wav",
+  "durationSeconds": 59.187916666666666,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -2.063555744871242,
+  "rmsDbfs": -20.299735201681948,
+  "exactSilenceRunsOverThreshold": [],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3
+}

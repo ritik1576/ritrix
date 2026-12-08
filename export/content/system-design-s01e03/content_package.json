@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "packageId": "system-design-s01e03",
+  "seriesId": "system-design-from-zero-to-scale",
+  "episodeId": "system-design-from-zero-to-scale-s01e03",
+  "lifecycleStatus": "In Production",
+  "topic": "Estimate Traffic, Storage, and Growth",
+  "category": "System Design",
+  "targetAudience": "Beginner to intermediate software developers",
+  "difficulty": "beginner",
+  "platforms": [
+    "instagram_reels",
+    "linkedin"
+  ],
+  "estimatedVideoDurationSeconds": 54.07,
+  "actualVideoDurationSeconds": 55.69525,
+  "files": {
+    "videoContent": "video_content.json",
+    "storyboard": "storyboard.json"
+  },
+  "approval": {
+    "status": "approved",
+    "requiredScopes": [
+      "script",
+      "storyboard"
+    ],
+    "approvedBy": "User Episode 03 Final Publishing Review corrections (2026-12-07)",
+    "approvedAt": "2026-12-07",
+    "approvedFileHashes": {
+      "video_content.json": "ef8914fdd598dade5bd28e0af91fce95b7d928d42224f70179b0607c0d9ed4fe",
+      "storyboard.json": "b02b5c896648f07a6ada334453146e6ea21fb96fd02b6117d3f62de9d4d1253c"
+    }
+  },
+  "brand": "RITRIX",
+  "instagramHandle": "@ritrrix",
+  "manualVoiceover": {
+    "source": "production/audio_sync/system-design-from-zero-to-scale-s01e03_provider_generated.wav",
+    "normalized": "production/audio_sync/voiceover_normalized.wav",
+    "timingManifest": "production/audio_sync/animation_timeline.json",
+    "provider": "voicestudio",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "voiceId": "af_heart"
+  }
+}

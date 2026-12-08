@@ -1,0 +1,17 @@
+SCENE 1: Opening hook
+Your client says, "Make the app fast." But how fast is fast? Welcome to Part 2 of our System Design series: turning requests into requirements.
+
+SCENE 2: Order & confirmation UI
+Take our food delivery app. Users need to place an order and get a confirmation. These are functional requirements.
+
+SCENE 3: Delivery tracking
+They also need to track their delivery. Functional requirements tell us what the app must do.
+
+SCENE 4: Measurable performance target
+Now, how fast should checkout confirm? Say ninety-nine percent of valid checkouts confirm within two seconds.
+
+SCENE 5: Non-functional requirement
+That measurable target is a non-functional requirement: how well the app must work.
+
+SCENE 6: Takeaway, Part 3 teaser & CTA
+Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RITRIX for Part 3.

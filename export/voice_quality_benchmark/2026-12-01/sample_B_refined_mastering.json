@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/.gemini/antigravity/brain/19a926c5-d9e1-4af8-8993-2338e5ebe81b/scratch/sample_B_clean_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_quality_benchmark/2026-12-01/sample_B_refined_mastered.wav",
+  "duration_seconds": 59.187916666666666,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 3.470416016337743,
+  "maximum_limiter_reduction_db": 1.885015063557813,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -19.772433589693325,
+    "true_peak_dbtp": -3.387418526135513,
+    "sample_peak_dbfs": -3.387418526135513
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.380543115113806,
+    "true_peak_dbtp": -1.4999479762231815,
+    "sample_peak_dbfs": -1.801901545884059
+  }
+}

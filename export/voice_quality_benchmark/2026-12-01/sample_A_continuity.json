@@ -1,0 +1,40 @@
+{
+  "file": "export/voice_quality_benchmark/2026-12-01/sample_A_chunked_raw.wav",
+  "durationSeconds": 60.269416666666665,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -1.914573995745099,
+  "rmsDbfs": -19.750899882815688,
+  "exactSilenceRunsOverThreshold": [
+    {
+      "start": 18.386333333333333,
+      "end": 18.686333333333334,
+      "duration": 0.3,
+      "edgePeakDbfs": -63.07417690248212,
+      "rms200msBeforeDbfs": -23.79993540522502,
+      "rms200msAfterDbfs": -24.22027007289668,
+      "rmsChangeDb": -0.42013119985455677
+    },
+    {
+      "start": 37.03241666666667,
+      "end": 37.332458333333335,
+      "duration": 0.30004166666666665,
+      "edgePeakDbfs": -60.76630852844073,
+      "rms200msBeforeDbfs": -23.518991873155763,
+      "rms200msAfterDbfs": -25.99233606980741,
+      "rmsChangeDb": -2.4720354187682685
+    },
+    {
+      "start": 46.7485,
+      "end": 47.0485,
+      "duration": 0.3,
+      "edgePeakDbfs": -64.28813370955436,
+      "rms200msBeforeDbfs": -28.937399991117307,
+      "rms200msAfterDbfs": -27.50405940006623,
+      "rmsChangeDb": 1.4322131357356218
+    }
+  ],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.2
+}

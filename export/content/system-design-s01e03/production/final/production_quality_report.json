@@ -1,0 +1,1232 @@
+{
+  "video": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e03/production/final/system_design_s01e03_publishing.mp4",
+  "sha256": "7f2c6852dead166ab0c1086b506bc7e03db8d3636a8b568d2fb5c660132a5093",
+  "automatedStatus": "pass",
+  "checks": [
+    {
+      "name": "measured_text_and_component_bounds",
+      "status": "pass",
+      "evidence": "26 complete layers within assigned safe regions; all measured text fits"
+    },
+    {
+      "name": "all_frame_event_and_transition_states",
+      "status": "pass",
+      "evidence": "1671 frames; 12 covered phrase events; one visible scene per frame"
+    },
+    {
+      "name": "subtitle_layout",
+      "status": "pass",
+      "evidence": [
+        {
+          "end": 1.249,
+          "fontSize": 46,
+          "lines": [
+            "Will your food delivery"
+          ],
+          "start": 0,
+          "widths": [
+            466.40199999999993
+          ]
+        },
+        {
+          "end": 2.54,
+          "fontSize": 46,
+          "lines": [
+            "app survive dinner rush?"
+          ],
+          "start": 1.311,
+          "widths": [
+            507.0199999999999
+          ]
+        },
+        {
+          "end": 4.667000000000001,
+          "fontSize": 46,
+          "lines": [
+            "Welcome to Part 3"
+          ],
+          "start": 3.322,
+          "widths": [
+            389.352
+          ]
+        },
+        {
+          "end": 5.791,
+          "fontSize": 46,
+          "lines": [
+            "of System Design:"
+          ],
+          "start": 4.687,
+          "widths": [
+            387.724
+          ]
+        },
+        {
+          "end": 7.9,
+          "fontSize": 46,
+          "lines": [
+            "estimating traffic and storage."
+          ],
+          "start": 6.254,
+          "widths": [
+            667.698
+          ]
+        },
+        {
+          "end": 11.650000000000002,
+          "fontSize": 46,
+          "lines": [
+            "Assume one hundred thousand daily",
+            "ordering"
+          ],
+          "start": 9.183,
+          "widths": [
+            759.9459999999999,
+            179.906
+          ]
+        },
+        {
+          "end": 13.816999999999998,
+          "fontSize": 46,
+          "lines": [
+            "users place two orders each."
+          ],
+          "start": 11.670000000000002,
+          "widths": [
+            609.25
+          ]
+        },
+        {
+          "end": 15.382000000000001,
+          "fontSize": 46,
+          "lines": [
+            "That's two hundred thousand"
+          ],
+          "start": 14.399000000000001,
+          "widths": [
+            647.6879999999999
+          ]
+        },
+        {
+          "end": 15.682,
+          "fontSize": 46,
+          "lines": [
+            "orders per day."
+          ],
+          "start": 15.402000000000001,
+          "widths": [
+            322.67999999999995
+          ]
+        },
+        {
+          "end": 19.625,
+          "fontSize": 46,
+          "lines": [
+            "That averages about two point three"
+          ],
+          "start": 17.52,
+          "widths": [
+            808.9079999999999
+          ]
+        },
+        {
+          "end": 20.727,
+          "fontSize": 46,
+          "lines": [
+            "orders per second,"
+          ],
+          "start": 19.645,
+          "widths": [
+            395.68199999999996
+          ]
+        },
+        {
+          "end": 22.771,
+          "fontSize": 46,
+          "lines": [
+            "and with a five times peak,"
+          ],
+          "start": 21.067999999999998,
+          "widths": [
+            561.6579999999999
+          ]
+        },
+        {
+          "end": 25.638,
+          "fontSize": 46,
+          "lines": [
+            "roughly twelve orders per second plus"
+          ],
+          "start": 23.072,
+          "widths": [
+            798.4200000000001
+          ]
+        },
+        {
+          "end": 26.76,
+          "fontSize": 46,
+          "lines": [
+            "more API calls."
+          ],
+          "start": 25.658,
+          "widths": [
+            317.068
+          ]
+        },
+        {
+          "end": 29.827,
+          "fontSize": 46,
+          "lines": [
+            "At two kilobytes per order,"
+          ],
+          "start": 28.144000000000002,
+          "widths": [
+            575.6239999999999
+          ]
+        },
+        {
+          "end": 32.493,
+          "fontSize": 46,
+          "lines": [
+            "raw order data grows four hundred"
+          ],
+          "start": 30.228,
+          "widths": [
+            747.222
+          ]
+        },
+        {
+          "end": 33.495,
+          "fontSize": 46,
+          "lines": [
+            "megabytes a day,"
+          ],
+          "start": 32.513000000000005,
+          "widths": [
+            369.278
+          ]
+        },
+        {
+          "end": 34.998,
+          "fontSize": 46,
+          "lines": [
+            "or about one hundred"
+          ],
+          "start": 34.016,
+          "widths": [
+            457.2019999999999
+          ]
+        },
+        {
+          "end": 36.4,
+          "fontSize": 46,
+          "lines": [
+            "fifty gigabytes a year,"
+          ],
+          "start": 35.018,
+          "widths": [
+            480.6619999999999
+          ]
+        },
+        {
+          "end": 38.124,
+          "fontSize": 46,
+          "lines": [
+            "before indexes and logs."
+          ],
+          "start": 36.701,
+          "widths": [
+            517.8299999999999
+          ]
+        },
+        {
+          "end": 41.818,
+          "fontSize": 46,
+          "lines": [
+            "These estimates guide capacity planning,"
+          ],
+          "start": 39.492,
+          "widths": [
+            880.6499999999999
+          ]
+        },
+        {
+          "end": 43.626,
+          "fontSize": 46,
+          "lines": [
+            "while load testing and"
+          ],
+          "start": 41.838,
+          "widths": [
+            466.54
+          ]
+        },
+        {
+          "end": 46.4,
+          "fontSize": 46,
+          "lines": [
+            "monitoring reveal actual bottlenecks."
+          ],
+          "start": 43.646,
+          "widths": [
+            796.222
+          ]
+        },
+        {
+          "end": 48.224,
+          "fontSize": 46,
+          "lines": [
+            "In Part 4,"
+          ],
+          "start": 47.322,
+          "widths": [
+            210.53199999999998
+          ]
+        },
+        {
+          "end": 50.391,
+          "fontSize": 46,
+          "lines": [
+            "we'll design our app's API."
+          ],
+          "start": 48.385,
+          "widths": [
+            546.5519999999999
+          ]
+        },
+        {
+          "end": 52.479,
+          "fontSize": 46,
+          "lines": [
+            "Save this video and follow for"
+          ],
+          "start": 50.914,
+          "widths": [
+            635.7639999999999
+          ]
+        },
+        {
+          "end": 53.08,
+          "fontSize": 46,
+          "lines": [
+            "the next part."
+          ],
+          "start": 52.499,
+          "widths": [
+            307.316
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fresh_inputs",
+      "status": "pass",
+      "evidence": "Renderer input hashes compared with current manifest, every layer PNG, and approved normalized audio"
+    },
+    {
+      "name": "connector_label_clearance",
+      "status": "pass",
+      "evidence": "All sampled quadratic routes clear measured label bounds with 8 px padding"
+    },
+    {
+      "name": "renderer_font",
+      "status": "pass",
+      "evidence": "Excalifont-Regular"
+    },
+    {
+      "name": "encoded_format",
+      "status": "pass",
+      "evidence": {
+        "audioTracks": 1,
+        "duration": 55.7,
+        "fps": 30,
+        "height": 1920,
+        "videoTracks": 1,
+        "width": 1080
+      }
+    },
+    {
+      "name": "complete_audio_video_decode",
+      "status": "pass",
+      "evidence": "Entire MP4 decoded without errors"
+    },
+    {
+      "name": "decoded_frame_development_label_scan",
+      "status": "pass",
+      "evidence": {
+        "frames": 131,
+        "failures": [],
+        "method": "Apple Vision OCR; sampled, not proof for all frames. Source strings also checked."
+      }
+    },
+    {
+      "name": "audio_loudness_and_true_peak",
+      "status": "pass",
+      "evidence": {
+        "integratedLUFS": -16.76,
+        "truePeakDBTP": -1.52,
+        "method": "FFmpeg loudnorm input measurement; no output processing applied",
+        "toleranceLUFS": [
+          -17,
+          -15
+        ]
+      }
+    },
+    {
+      "name": "audio_continuity_vs_approved_source",
+      "status": "pass",
+      "evidence": {
+        "comparison": {
+          "windowMs": 10,
+          "windowsCompared": 5329,
+          "durationDifferenceSeconds": 0.0380833333333328,
+          "rmsEnvelopeCorrelation": 0.9999821035095761,
+          "medianEnvelopeDifferenceDb": -0.012661878115546744,
+          "p95AbsoluteEnvelopeDifferenceDb": 0.20635463880025476
+        },
+        "sourceSilences": [],
+        "finalClippedSamples": 0,
+        "limitation": "Waveform comparisons do not assess pronunciation, robotic timbre or perceived tone; final listening approval remains human."
+      }
+    },
+    {
+      "name": "decoded_opening_phrase_visibility",
+      "status": "pass",
+      "evidence": [
+        {
+          "target": "s0-dinner-rush",
+          "beforeFrame": 47,
+          "afterSettledFrame": 63,
+          "beforeInkFraction": 0.0,
+          "afterInkFraction": 0.9997071533724851
+        },
+        {
+          "target": "s1-daily-orders",
+          "beforeFrame": 442,
+          "afterSettledFrame": 458,
+          "beforeInkFraction": 0.0,
+          "afterInkFraction": 1.0
+        },
+        {
+          "target": "s2-peak-rps",
+          "beforeFrame": 706,
+          "afterSettledFrame": 722,
+          "beforeInkFraction": 0.0,
+          "afterInkFraction": 0.9996607351057933
+        },
+        {
+          "target": "s3-yearly-storage",
+          "beforeFrame": 1040,
+          "afterSettledFrame": 1056,
+          "beforeInkFraction": 0.0,
+          "afterInkFraction": 1.0
+        },
+        {
+          "target": "s5-follow-cta",
+          "beforeFrame": 1528,
+          "afterSettledFrame": 1544,
+          "beforeInkFraction": 0.0,
+          "afterInkFraction": 1.0
+        }
+      ]
+    },
+    {
+      "name": "audio_word_event_alignment",
+      "status": "pass",
+      "evidence": {
+        "wordAlignment": {
+          "scriptWords": 117,
+          "exactASRMatches": 114,
+          "interpolatedASRReplacements": 3,
+          "asrTranscript": "Will your food delivery app survive dinner rush? Welcome to part three of system design, estimating traffic and storage. Assume 100,000 daily ordering users place two orders each. That's 200,000 orders per day. That averages about 2.3 orders per second, and with a five times peak, roughly 12 orders per second, plus more API calls. calls. At 2 kilobytes per order, raw order data grows 400 megabytes a day, or about 150 gigabytes a year, before indexes and logs. These estimates guide capacity planning, while load testing and monitoring reveal actual bottlenecks. In part 4, we'll design our app's API. Save this video and follow for the next part."
+        },
+        "events": [
+          {
+            "targetId": "dinner-rush",
+            "anchorPhrase": "survive dinner rush",
+            "startSeconds": 1.573
+          },
+          {
+            "targetId": "series-intro",
+            "anchorPhrase": "Welcome to Part 3",
+            "startSeconds": 3.362
+          },
+          {
+            "targetId": "daily-users",
+            "anchorPhrase": "hundred thousand",
+            "startSeconds": 9.885
+          },
+          {
+            "targetId": "daily-orders",
+            "anchorPhrase": "two hundred thousand orders",
+            "startSeconds": 14.76
+          },
+          {
+            "targetId": "avg-rps",
+            "anchorPhrase": "two point three",
+            "startSeconds": 18.723
+          },
+          {
+            "targetId": "peak-rps",
+            "anchorPhrase": "twelve orders per second",
+            "startSeconds": 23.552999999999997
+          },
+          {
+            "targetId": "daily-storage",
+            "anchorPhrase": "four hundred megabytes",
+            "startSeconds": 31.912000000000003
+          },
+          {
+            "targetId": "yearly-storage",
+            "anchorPhrase": "hundred fifty gigabytes",
+            "startSeconds": 34.677
+          },
+          {
+            "targetId": "capacity-plan",
+            "anchorPhrase": "capacity planning",
+            "startSeconds": 40.775
+          },
+          {
+            "targetId": "load-monitor",
+            "anchorPhrase": "load testing and monitoring",
+            "startSeconds": 42.661
+          },
+          {
+            "targetId": "next-part",
+            "anchorPhrase": "In Part 4",
+            "startSeconds": 47.362
+          },
+          {
+            "targetId": "follow-cta",
+            "anchorPhrase": "Save this video",
+            "startSeconds": 50.954
+          }
+        ]
+      }
+    },
+    {
+      "name": "final_branding_hold",
+      "status": "pass",
+      "evidence": {
+        "holdSeconds": 2.4,
+        "lastFrame": {
+          "frame": 1670,
+          "layers": [
+            "heading-5",
+            "s5-base-recap",
+            "s5-next-part",
+            "s5-follow-cta",
+            "creator"
+          ],
+          "sceneAlpha": 1,
+          "sceneIndex": 5,
+          "time": 55.666666666666664
+        }
+      }
+    },
+    {
+      "name": "required_platform_assets",
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "production/instagram_reel_cover.png",
+          "exists": true,
+          "sha256": "e6f6dbcf9e0aabe923cff2e19532b41cb230a165401ba1b1db548fb41de35d8b",
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "validDimensions": true
+        },
+        {
+          "path": "production/episode03_narration.txt",
+          "exists": true,
+          "sha256": "5b5f2c5132f97977dc4cb00951c5a19ad6ed0f5fd328014b64e964f90527cd0a",
+          "validDimensions": true
+        },
+        {
+          "path": "production/instagram_caption.md",
+          "exists": true,
+          "sha256": "0cce4463205a9225aabbbcb9e9c05033750a537d059455e039657d813e7fb1ee",
+          "validDimensions": true
+        },
+        {
+          "path": "production/linkedin/post.md",
+          "exists": true,
+          "sha256": "1eccf6f6f4637b57fff2c879af7af0ec4c526a22e53d1bb7a988eed59dcd4312",
+          "validDimensions": true
+        }
+      ]
+    },
+    {
+      "name": "approval_and_episode_identity",
+      "status": "pass",
+      "evidence": {
+        "episodeId": "system-design-from-zero-to-scale-s01e03",
+        "approval": "approved"
+      }
+    }
+  ],
+  "sampledFrames": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_000.000.png"
+    },
+    {
+      "frame": 30,
+      "time": 1.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_001.000.png"
+    },
+    {
+      "frame": 47,
+      "time": 1.5666666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_001.567.png"
+    },
+    {
+      "frame": 48,
+      "time": 1.6,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_001.600.png"
+    },
+    {
+      "frame": 60,
+      "time": 2.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_002.000.png"
+    },
+    {
+      "frame": 63,
+      "time": 2.1,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_002.100.png"
+    },
+    {
+      "frame": 90,
+      "time": 3.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_003.000.png"
+    },
+    {
+      "frame": 100,
+      "time": 3.3333333333333335,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_003.333.png"
+    },
+    {
+      "frame": 101,
+      "time": 3.3666666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_003.367.png"
+    },
+    {
+      "frame": 116,
+      "time": 3.8666666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_003.867.png"
+    },
+    {
+      "frame": 120,
+      "time": 4.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_004.000.png"
+    },
+    {
+      "frame": 150,
+      "time": 5.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_005.000.png"
+    },
+    {
+      "frame": 180,
+      "time": 6.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_006.000.png"
+    },
+    {
+      "frame": 210,
+      "time": 7.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_007.000.png"
+    },
+    {
+      "frame": 240,
+      "time": 8.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_008.000.png"
+    },
+    {
+      "frame": 270,
+      "time": 9.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.000.png"
+    },
+    {
+      "frame": 272,
+      "time": 9.066666666666666,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.067.png"
+    },
+    {
+      "frame": 274,
+      "time": 9.133333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.133.png"
+    },
+    {
+      "frame": 276,
+      "time": 9.2,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.200.png"
+    },
+    {
+      "frame": 278,
+      "time": 9.266666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.267.png"
+    },
+    {
+      "frame": 280,
+      "time": 9.333333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.333.png"
+    },
+    {
+      "frame": 282,
+      "time": 9.4,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.400.png"
+    },
+    {
+      "frame": 284,
+      "time": 9.466666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.467.png"
+    },
+    {
+      "frame": 296,
+      "time": 9.866666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.867.png"
+    },
+    {
+      "frame": 297,
+      "time": 9.9,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_009.900.png"
+    },
+    {
+      "frame": 300,
+      "time": 10.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_010.000.png"
+    },
+    {
+      "frame": 312,
+      "time": 10.4,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_010.400.png"
+    },
+    {
+      "frame": 330,
+      "time": 11.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_011.000.png"
+    },
+    {
+      "frame": 360,
+      "time": 12.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_012.000.png"
+    },
+    {
+      "frame": 390,
+      "time": 13.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_013.000.png"
+    },
+    {
+      "frame": 420,
+      "time": 14.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_014.000.png"
+    },
+    {
+      "frame": 442,
+      "time": 14.733333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_014.733.png"
+    },
+    {
+      "frame": 443,
+      "time": 14.766666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_014.767.png"
+    },
+    {
+      "frame": 450,
+      "time": 15.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_015.000.png"
+    },
+    {
+      "frame": 458,
+      "time": 15.266666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_015.267.png"
+    },
+    {
+      "frame": 480,
+      "time": 16.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_016.000.png"
+    },
+    {
+      "frame": 510,
+      "time": 17.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.000.png"
+    },
+    {
+      "frame": 520,
+      "time": 17.333333333333332,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.333.png"
+    },
+    {
+      "frame": 522,
+      "time": 17.4,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.400.png"
+    },
+    {
+      "frame": 524,
+      "time": 17.466666666666665,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.467.png"
+    },
+    {
+      "frame": 526,
+      "time": 17.533333333333335,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.533.png"
+    },
+    {
+      "frame": 528,
+      "time": 17.6,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.600.png"
+    },
+    {
+      "frame": 530,
+      "time": 17.666666666666668,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.667.png"
+    },
+    {
+      "frame": 532,
+      "time": 17.733333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.733.png"
+    },
+    {
+      "frame": 534,
+      "time": 17.8,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_017.800.png"
+    },
+    {
+      "frame": 540,
+      "time": 18.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_018.000.png"
+    },
+    {
+      "frame": 561,
+      "time": 18.7,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_018.700.png"
+    },
+    {
+      "frame": 562,
+      "time": 18.733333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_018.733.png"
+    },
+    {
+      "frame": 570,
+      "time": 19.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_019.000.png"
+    },
+    {
+      "frame": 577,
+      "time": 19.233333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_019.233.png"
+    },
+    {
+      "frame": 600,
+      "time": 20.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_020.000.png"
+    },
+    {
+      "frame": 630,
+      "time": 21.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_021.000.png"
+    },
+    {
+      "frame": 660,
+      "time": 22.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_022.000.png"
+    },
+    {
+      "frame": 690,
+      "time": 23.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_023.000.png"
+    },
+    {
+      "frame": 706,
+      "time": 23.533333333333335,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_023.533.png"
+    },
+    {
+      "frame": 707,
+      "time": 23.566666666666666,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_023.567.png"
+    },
+    {
+      "frame": 720,
+      "time": 24.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_024.000.png"
+    },
+    {
+      "frame": 722,
+      "time": 24.066666666666666,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_024.067.png"
+    },
+    {
+      "frame": 750,
+      "time": 25.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_025.000.png"
+    },
+    {
+      "frame": 780,
+      "time": 26.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_026.000.png"
+    },
+    {
+      "frame": 810,
+      "time": 27.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_027.000.png"
+    },
+    {
+      "frame": 839,
+      "time": 27.966666666666665,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_027.967.png"
+    },
+    {
+      "frame": 840,
+      "time": 28.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.000.png"
+    },
+    {
+      "frame": 841,
+      "time": 28.033333333333335,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.033.png"
+    },
+    {
+      "frame": 843,
+      "time": 28.1,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.100.png"
+    },
+    {
+      "frame": 845,
+      "time": 28.166666666666668,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.167.png"
+    },
+    {
+      "frame": 847,
+      "time": 28.233333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.233.png"
+    },
+    {
+      "frame": 849,
+      "time": 28.3,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.300.png"
+    },
+    {
+      "frame": 851,
+      "time": 28.366666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.367.png"
+    },
+    {
+      "frame": 853,
+      "time": 28.433333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_028.433.png"
+    },
+    {
+      "frame": 870,
+      "time": 29.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_029.000.png"
+    },
+    {
+      "frame": 900,
+      "time": 30.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_030.000.png"
+    },
+    {
+      "frame": 930,
+      "time": 31.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_031.000.png"
+    },
+    {
+      "frame": 957,
+      "time": 31.9,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_031.900.png"
+    },
+    {
+      "frame": 958,
+      "time": 31.933333333333334,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_031.933.png"
+    },
+    {
+      "frame": 960,
+      "time": 32.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_032.000.png"
+    },
+    {
+      "frame": 973,
+      "time": 32.43333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_032.433.png"
+    },
+    {
+      "frame": 990,
+      "time": 33.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_033.000.png"
+    },
+    {
+      "frame": 1020,
+      "time": 34.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_034.000.png"
+    },
+    {
+      "frame": 1040,
+      "time": 34.666666666666664,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_034.667.png"
+    },
+    {
+      "frame": 1041,
+      "time": 34.7,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_034.700.png"
+    },
+    {
+      "frame": 1050,
+      "time": 35.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_035.000.png"
+    },
+    {
+      "frame": 1056,
+      "time": 35.2,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_035.200.png"
+    },
+    {
+      "frame": 1080,
+      "time": 36.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_036.000.png"
+    },
+    {
+      "frame": 1110,
+      "time": 37.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_037.000.png"
+    },
+    {
+      "frame": 1140,
+      "time": 38.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_038.000.png"
+    },
+    {
+      "frame": 1170,
+      "time": 39.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.000.png"
+    },
+    {
+      "frame": 1179,
+      "time": 39.3,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.300.png"
+    },
+    {
+      "frame": 1181,
+      "time": 39.36666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.367.png"
+    },
+    {
+      "frame": 1183,
+      "time": 39.43333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.433.png"
+    },
+    {
+      "frame": 1185,
+      "time": 39.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.500.png"
+    },
+    {
+      "frame": 1187,
+      "time": 39.56666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.567.png"
+    },
+    {
+      "frame": 1189,
+      "time": 39.63333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.633.png"
+    },
+    {
+      "frame": 1191,
+      "time": 39.7,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.700.png"
+    },
+    {
+      "frame": 1193,
+      "time": 39.766666666666666,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_039.767.png"
+    },
+    {
+      "frame": 1200,
+      "time": 40.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_040.000.png"
+    },
+    {
+      "frame": 1223,
+      "time": 40.766666666666666,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_040.767.png"
+    },
+    {
+      "frame": 1224,
+      "time": 40.8,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_040.800.png"
+    },
+    {
+      "frame": 1230,
+      "time": 41.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_041.000.png"
+    },
+    {
+      "frame": 1239,
+      "time": 41.3,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_041.300.png"
+    },
+    {
+      "frame": 1260,
+      "time": 42.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_042.000.png"
+    },
+    {
+      "frame": 1279,
+      "time": 42.63333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_042.633.png"
+    },
+    {
+      "frame": 1280,
+      "time": 42.666666666666664,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_042.667.png"
+    },
+    {
+      "frame": 1290,
+      "time": 43.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_043.000.png"
+    },
+    {
+      "frame": 1295,
+      "time": 43.166666666666664,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_043.167.png"
+    },
+    {
+      "frame": 1320,
+      "time": 44.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_044.000.png"
+    },
+    {
+      "frame": 1350,
+      "time": 45.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_045.000.png"
+    },
+    {
+      "frame": 1380,
+      "time": 46.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_046.000.png"
+    },
+    {
+      "frame": 1410,
+      "time": 47.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.000.png"
+    },
+    {
+      "frame": 1414,
+      "time": 47.13333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.133.png"
+    },
+    {
+      "frame": 1416,
+      "time": 47.2,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.200.png"
+    },
+    {
+      "frame": 1418,
+      "time": 47.266666666666666,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.267.png"
+    },
+    {
+      "frame": 1420,
+      "time": 47.333333333333336,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.333.png"
+    },
+    {
+      "frame": 1421,
+      "time": 47.36666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.367.png"
+    },
+    {
+      "frame": 1422,
+      "time": 47.4,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.400.png"
+    },
+    {
+      "frame": 1424,
+      "time": 47.46666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.467.png"
+    },
+    {
+      "frame": 1426,
+      "time": 47.53333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.533.png"
+    },
+    {
+      "frame": 1428,
+      "time": 47.6,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.600.png"
+    },
+    {
+      "frame": 1436,
+      "time": 47.86666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_047.867.png"
+    },
+    {
+      "frame": 1440,
+      "time": 48.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_048.000.png"
+    },
+    {
+      "frame": 1470,
+      "time": 49.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_049.000.png"
+    },
+    {
+      "frame": 1500,
+      "time": 50.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_050.000.png"
+    },
+    {
+      "frame": 1528,
+      "time": 50.93333333333333,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_050.933.png"
+    },
+    {
+      "frame": 1529,
+      "time": 50.96666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_050.967.png"
+    },
+    {
+      "frame": 1530,
+      "time": 51.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_051.000.png"
+    },
+    {
+      "frame": 1544,
+      "time": 51.46666666666667,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_051.467.png"
+    },
+    {
+      "frame": 1560,
+      "time": 52.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_052.000.png"
+    },
+    {
+      "frame": 1590,
+      "time": 53.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_053.000.png"
+    },
+    {
+      "frame": 1620,
+      "time": 54.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_054.000.png"
+    },
+    {
+      "frame": 1650,
+      "time": 55.0,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_055.000.png"
+    },
+    {
+      "frame": 1670,
+      "time": 55.666666666666664,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/tmp/render-cache/production-quality/decoded_frames/frame_055.667.png"
+    }
+  ],
+  "humanReview": {
+    "visual": "pending decoded-frame review",
+    "listening": "pending final subjective listening approval",
+    "publishing": "manual approval required"
+  }
+}

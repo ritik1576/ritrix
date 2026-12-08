@@ -332,31 +332,34 @@ function IsometricClient({
 }
 
 function IsometricMobileApp({ ox=540, oy=800, x=0, y=0, scale=1, label='Food delivery app', stroke=BrandTokens.ink }) {
-  const platform=isoBox(ox,oy,x,y,220*scale,170*scale,18*scale,0,16*scale);
-  const px=x+70*scale, py=y+35*scale, pw=78*scale, pd=42*scale, base=22*scale;
-  const phone=isoBox(ox,oy,px,py,pw,pd,base,18*scale,9*scale);
-  const screen=isoBox(ox,oy,px+5*scale,py+4*scale,pw-10*scale,pd-8*scale,2*scale,base+18*scale,5*scale);
-  const cx=ox+(px+pw/2-py-pd/2)*cosIso, cy=oy+(px+pw/2+py+pd/2)*sinIso-(base+18*scale);
-  const labelY=project(ox,oy,x+110*scale,y+170*scale,0).y+32*scale;
+  const platform=isoBox(ox,oy,x,y,210*scale,160*scale,14*scale,0,14*scale);
+  const c=project(ox,oy,x+105*scale,y+80*scale,14*scale);
+  const pw=86*scale, ph=148*scale, px=c.x-pw/2, py=c.y-ph+18*scale;
+  const labelY=project(ox,oy,x+105*scale,y+165*scale,0).y+30*scale;
   return React.createElement('g',{key:`mobile-app-${x}-${y}`},[
     React.createElement('path',{key:'platform',d:platform.top,fill:BrandTokens.isometric.platformTop,stroke,strokeWidth:2}),
-    React.createElement('path',{key:'phone-side',d:phone.sides,fill:BrandTokens.isometric.purpleSide1,stroke,strokeWidth:2}),
-    React.createElement('path',{key:'phone-top',d:phone.top,fill:BrandTokens.pastelBlue,stroke,strokeWidth:2}),
-    React.createElement('path',{key:'screen',d:screen.top,fill:BrandTokens.paper,stroke:BrandTokens.secondary,strokeWidth:1.2}),
-    React.createElement('path',{key:'ui-card',d:polygonPath([project(ox,oy,px+12*scale,py+10*scale,base+21*scale),project(ox,oy,px+pw-12*scale,py+10*scale,base+21*scale),project(ox,oy,px+pw-12*scale,py+pd-10*scale,base+21*scale),project(ox,oy,px+12*scale,py+pd-10*scale,base+21*scale)]),fill:BrandTokens.pastelYellow}),
-    React.createElement('circle',{key:'map-pin',cx:cx,cy:cy,r:5*scale,fill:BrandTokens.accent}),
-    React.createElement('text',{key:'label',x:project(ox,oy,x+110*scale,y+85*scale,0).x,y:labelY,textAnchor:'middle',fontSize:22*scale,fontFamily:BrandTokens.fonts.main,fill:BrandTokens.ink},label)
+    React.createElement('path',{key:'platform-sides',d:platform.sides,fill:BrandTokens.isometric.platformSide1,stroke,strokeWidth:2}),
+    React.createElement('rect',{key:'phone-shadow',x:px+5*scale,y:py+5*scale,width:pw,height:ph,rx:14*scale,fill:BrandTokens.isometric.purpleSide1,stroke,strokeWidth:2}),
+    React.createElement('rect',{key:'phone-body',x:px,y:py,width:pw,height:ph,rx:14*scale,fill:BrandTokens.pastelBlue,stroke,strokeWidth:2.4}),
+    React.createElement('rect',{key:'screen',x:px+6*scale,y:py+12*scale,width:pw-12*scale,height:ph-26*scale,rx:8*scale,fill:BrandTokens.paper,stroke,strokeWidth:1.6}),
+    React.createElement('rect',{key:'speaker',x:px+pw/2-12*scale,y:py+5*scale,width:24*scale,height:3.5*scale,rx:2*scale,fill:stroke}),
+    React.createElement('rect',{key:'app-header',x:px+10*scale,y:py+17*scale,width:pw-20*scale,height:18*scale,rx:4*scale,fill:BrandTokens.pastelPurple,stroke,strokeWidth:1.2}),
+    React.createElement('rect',{key:'app-card',x:px+10*scale,y:py+41*scale,width:pw-20*scale,height:38*scale,rx:5*scale,fill:BrandTokens.pastelYellow,stroke,strokeWidth:1.2}),
+    React.createElement('circle',{key:'app-pin',cx:px+pw/2,cy:py+60*scale,r:6*scale,fill:BrandTokens.accent}),
+    React.createElement('rect',{key:'app-btn',x:px+14*scale,y:py+88*scale,width:pw-28*scale,height:22*scale,rx:6*scale,fill:BrandTokens.pastelGreen,stroke,strokeWidth:1.4}),
+    React.createElement('rect',{key:'home-bar',x:px+pw/2-14*scale,y:py+ph-9*scale,width:28*scale,height:3.5*scale,rx:2*scale,fill:stroke}),
+    label ? React.createElement('text',{key:'label',x:c.x,y:labelY,textAnchor:'middle',fontSize:22*scale,fontFamily:BrandTokens.fonts.main,fill:BrandTokens.ink},label) : null
   ]);
 }
 
 function IsometricHuman({ ox=540, oy=800, x=0, y=0, scale=1, label='Customer', stroke=BrandTokens.ink }) {
-  const head=project(ox,oy,x+42*scale,y+28*scale,58*scale), shoulder=project(ox,oy,x+42*scale,y+58*scale,0);
-  const body=project(ox,oy,x+42*scale,y+70*scale,0), left=project(ox,oy,x+12*scale,y+70*scale,0),right=project(ox,oy,x+72*scale,y+70*scale,0);
-  const labelY=project(ox,oy,x+42*scale,y+105*scale,0).y+24*scale;
+  const c=project(ox,oy,x+42*scale,y+64*scale,0);
+  const labelY=c.y+34*scale;
   return React.createElement('g',{key:`human-${x}-${y}`},[
-    React.createElement('circle',{key:'head',cx:head.x,cy:head.y,r:20*scale,fill:BrandTokens.pastelBlue,stroke,strokeWidth:2}),
-    React.createElement('path',{key:'body',d:`M ${left.x} ${left.y} Q ${body.x} ${shoulder.y} ${right.x} ${right.y} L ${right.x} ${right.y+28*scale} L ${left.x} ${left.y+28*scale} Z`,fill:BrandTokens.pastelPurple,stroke,strokeWidth:2,strokeLinejoin:'round'}),
-    React.createElement('text',{key:'label',x:shoulder.x,y:labelY,textAnchor:'middle',fontSize:22*scale,fontFamily:BrandTokens.fonts.main,fill:BrandTokens.ink},label)
+    React.createElement('ellipse',{key:'base',cx:c.x,cy:c.y+4*scale,rx:32*scale,ry:12*scale,fill:BrandTokens.isometric.platformTop,stroke:BrandTokens.secondary,strokeWidth:1.5}),
+    React.createElement('path',{key:'torso',d:`M ${c.x-26*scale} ${c.y+2*scale} L ${c.x-26*scale} ${c.y-18*scale} Q ${c.x-26*scale} ${c.y-36*scale} ${c.x} ${c.y-36*scale} Q ${c.x+26*scale} ${c.y-36*scale} ${c.x+26*scale} ${c.y-18*scale} L ${c.x+26*scale} ${c.y+2*scale} Z`,fill:BrandTokens.pastelPurple,stroke,strokeWidth:2.2,strokeLinejoin:'round'}),
+    React.createElement('circle',{key:'head',cx:c.x,cy:c.y-55*scale,r:19*scale,fill:BrandTokens.pastelBlue,stroke,strokeWidth:2.2}),
+    label ? React.createElement('text',{key:'label',x:c.x,y:labelY,textAnchor:'middle',fontSize:22*scale,fontFamily:BrandTokens.fonts.main,fill:BrandTokens.ink},label) : null
   ]);
 }
 

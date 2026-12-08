@@ -1,0 +1,20 @@
+{
+  "name": "ritrix-motion-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Isolated Remotion + GSAP + D3 + Rough.js motion graphics PoC for RITRIX Episode 04",
+  "scripts": {
+    "render": "remotion render src/index.js Episode04PoC out/episode04_poc_preview.mp4 --codec=h264 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.286",
+    "d3-interpolate": "3.0.1",
+    "d3-scale": "4.0.2",
+    "d3-shape": "3.2.0",
+    "gsap": "3.13.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.286",
+    "roughjs": "4.6.6"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_quality_benchmark/2026-12-07_kokoro/kokoro_bf_emma_raw.wav",
+  "durationSeconds": 52.434416666666664,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -1.9377363818391367,
+  "rmsDbfs": -21.43974942986209,
+  "exactSilenceRunsOverThreshold": [],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "packageId": "system-design-s01e04",
+  "seriesId": "system-design-from-zero-to-scale",
+  "episodeId": "system-design-from-zero-to-scale-s01e04",
+  "lifecycleStatus": "In Production",
+  "topic": "Client-Server Architecture and API Fundamentals",
+  "category": "System Design",
+  "targetAudience": "Beginner to intermediate software developers",
+  "difficulty": "beginner",
+  "platforms": [
+    "instagram_reels",
+    "linkedin"
+  ],
+  "estimatedVideoDurationSeconds": 53.0,
+  "actualVideoDurationSeconds": 52.04516666666667,
+  "files": {
+    "videoContent": "video_content.json",
+    "storyboard": "storyboard.json"
+  },
+  "approval": {
+    "status": "approved",
+    "requiredScopes": [
+      "script",
+      "storyboard"
+    ],
+    "approvedBy": "User direct Part 4 production request (2026-12-07)",
+    "approvedAt": "2026-12-07",
+    "approvedFileHashes": {
+      "video_content.json": "c2747fca5ed1d52488fe92e717b3197d4cacead7d319483bca93db31e4ee3847",
+      "storyboard.json": "8dafc7307b9120837eae058b851979a983e1d660758bf465ac4ba157876c2ef4"
+    }
+  },
+  "brand": "RITRIX",
+  "instagramHandle": "@ritrrix",
+  "manualVoiceover": {
+    "source": "production/audio_sync/system-design-from-zero-to-scale-s01e04_provider_generated.wav",
+    "normalized": "production/audio_sync/voiceover_normalized.wav",
+    "timingManifest": "production/audio_sync/animation_timeline.json",
+    "provider": "voicestudio",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "voiceId": "af_heart"
+  }
+}

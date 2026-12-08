@@ -1,0 +1,12 @@
+{
+  "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_quality_benchmark/2026-12-07_kokoro/kokoro_af_nicole_raw.wav",
+  "durationSeconds": 89.92554166666666,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -2.079369993675619,
+  "rmsDbfs": -23.41977886291652,
+  "exactSilenceRunsOverThreshold": [],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3
+}

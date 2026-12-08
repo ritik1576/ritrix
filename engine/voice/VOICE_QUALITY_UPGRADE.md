@@ -12,39 +12,42 @@ sample set passes one consolidated listening review.
   reveal this field, so use `/system/info` for later installed-build audits.
 - Hardware: Apple M1, 8 CPU cores, 16 GB unified memory. The installed MLX
   adapter is Apple Silicon-specific and sets the MLX random seed when one is
-  supplied. VoiceStudio's UI reports 6.0/16.0 GB RAM in use and Apple Silicon
-  MPS available (6.6 GB reported by the engine panel).
-- Saved profile: the open VoiceStudio UI contains and has selected
-  `Lyan (approved sample, clean reference)`. Its profile editor shows a
-  reference transcript matching the available `.filters` sidecar. The
-  profile's audio control is disabled and shows 0:00 / 0:00, so its underlying
-  audio file cannot be verified in the current app state. The profile exists;
-  the link between that profile and the root MP3 is not independently
-  confirmed.
-- Runtime status on the first check: the UI showed “Local — Engine ready” plus
-  a prior backend shutdown warning, while port 3900 refused connections. After
-  the user restarted VoiceStudio, the API became available and passed the
-  health and synthesis checks below.
+  supplied. VoiceStudio's UI most recently reported 6.9/16.0 GB RAM in use and
+  Apple Silicon MPS available (5.7 GB reported by the engine panel).
+- Saved profile: the selected profile is `Lyan (approved sample, clean
+  reference)`, ID `2354abd1`. Its API record points to a local 15.76-second
+  profile WAV and contains a transcript that disagrees at the final phrase
+  (“external info” in audio versus “external influence” in text). Signal
+  comparison did not verify that this profile WAV came from the root MP3.
+  Profile metadata does not mark verified ownership or provide a consent
+  basis. The speaker/reference link and public-use rights remain unconfirmed.
+- Runtime status: after the user restarted VoiceStudio, the API passed health
+  and synthesis checks. It later returned HTTP 500 for the complete-script
+  benchmark request, then stopped accepting connections on port 3900. The app
+  still showed “Local — Engine ready” and a backend shutdown warning; that UI
+  state did not reflect API availability.
 - Current project configuration: provider-independent scripts select local
   VoiceStudio through the OpenAI-compatible `tts-1` alias, an environment
   selected profile ID, speed 0.85, and a 300-character scene grouping limit.
-  Existing Episode 01 production metadata identifies the approved profile as
-  `2354abd1`; the current shell environment has no `VOICESTUDIO_*` variables
-  and `engine/voice/.env` is absent, so the command-line workflow cannot
-  authenticate to the profile until the private environment file is loaded.
-  `tts-1` resolves to the server's *active* engine, so the actual engine,
-  selected checkpoint, profile row/seed, and loaded model are unknown while
-  the API is offline. The example files are defaults, not evidence of the
-  running app configuration.
-- Approved root reference: `ElevenLabs_2026-11-25T06_59_16_Lyan - Female
+  Existing Episode 01 production metadata identifies profile `2354abd1`. An
+  ignored, mode-0600 `engine/voice/.env` now holds the local endpoint and
+  provider settings; no API secret is needed for local requests. This file
+  mirrors the existing configuration and does not change tracked production
+  settings. The benchmark verified OmniVoice and `k2-fsa/OmniVoice` before
+  requests while the API was available. Re-verify the active engine and exact
+  model on every later request; when the API is offline, the active selection
+  cannot be verified.
+- Root reference file: `ElevenLabs_2026-11-25T06_59_16_Lyan - Female
   Genuine Casual Ads_pvc_s50_sim100_v4.mp3`, 30.511 seconds, mono, 44.1 kHz,
   128 kb/s. SHA-256:
   `475b5baa4b075c11f01298269d21e810f02246345ca81ebe8935cf0a515c004e`.
-  The original was preserved. The available `.filters` sidecar is a render
-  filter string, not a clean reference transcript. No verified transcript was
-  found alongside the MP3. Use the saved VoiceStudio profile only if it points
-  to this authorized voice and carries a verified transcript; otherwise
-  transcribe and owner-check the reference before creating a new profile.
+  The original was preserved. VoiceStudio Whisper produced a transcript saved
+  as `export/voice_quality_benchmark/2026-12-01/reference_transcript.txt`.
+  The `.filters` sidecar is an FFmpeg timed caption-filter graph; it contains
+  captions for the full root narration and agrees with the root ASR. It is not
+  a plain transcript file. The profile transcript is a shortened/mismatched
+  version. The profile-to-root link and speaker authorization for public use
+  have not been verified.
 - Current generation is **not one provider call for the complete Episode 02
   script**: `write_scene_audio()` groups at scene boundaries under the 300
   character cap and inserts 300 ms zero-valued audio between groups. This is a
@@ -103,7 +106,7 @@ Apple M1, 16 GB RAM, and MPS. `/engines/tts` confirms the active engine is
 no environment override. The model was unloaded before synthesis; the short
 request below loaded and ran it successfully.
 
-One seven-word smoke sample was generated with the approved saved profile ID
+One seven-word smoke sample was generated with the saved profile ID
 `2354abd1`, current active-engine alias `tts-1`, speed 0.85, and English. It is
 not a candidate comparison take and has not been listened to:
 
@@ -113,45 +116,65 @@ not a candidate comparison take and has not been listened to:
 - PCM: mono, 24 kHz, 16-bit; sample peak -1.974 dBFS; RMS -17.8 dBFS
 - SHA-256: `ede46a0a9d31d886d878ad0331e18b1644864882faa04c0bb043fd0dcab8da0a`
 
-The saved reference profile resolved well enough for a successful generation.
-No ASR comparison, integrated LUFS/true-peak calculation, peak-memory
-measurement, or subjective listening was performed. The later status query
-shows the app idle and the model unloaded again.
+The fixed-script benchmark was subsequently run in
+`export/voice_quality_benchmark/2026-12-01/`. Sample A completed using four
+OmniVoice calls under the current application grouping/join rules. It is
+60.269 seconds for 124 words (123.45 WPM), with three expected 300 ms exact
+silence joins and no clipped samples. The raw WAV measures −19.18 LUFS and
+−1.56 dBTP. The mastered listening copy measures −16.46 LUFS and −1.50 dBTP.
+An Accurate-mode Whisper large-v3 MLX ASR pass completed on Sample A. After
+normalizing punctuation and the common “back end/backend” spelling, WER was
+2.4% (one substitution, no deletions, two insertions): the first
+“PostgreSQL” was recognized as “Bosb Skræskræl,” while the later occurrence
+was correct; “Fluence” appeared twice as an ASR insertion. Those extra words
+may be ASR hallucinations or audible artifacts and require human listening to
+resolve. ASR does not establish subjective naturalness or voice consistency.
 
-The fixed-script side-by-side comparison remains pending: the current engine
-works, but Qwen Base is not installed and its live license record remains
-`readiness: not_verified`; no model provenance safeguard was bypassed. VoxCPM2
-is unavailable as a voice-matched candidate in this installation. Do not
-change the production configuration until a candidate has passed review and
-listening approval.
+Sample B used the same script, OmniVoice model, reference profile, seed,
+language, speed, and narration style in one provider request. The request
+returned HTTP 500, but the VoiceStudio render trace around it reports one
+synthesis call completing in 103.83 seconds, no synthesis-stage failures, and
+overall outcome `complete`. No WAV was returned or recovered from history.
+After one app restart, port 3900 still refused connections despite the UI
+showing “Engine ready.” The UI's own speed slider only supports 0.1 steps and
+does not expose the benchmark seed, so a GUI-generated take would not be an
+equivalent replacement. See the benchmark folder report for details.
 
-After it is online:
+Sample C was not installed or run. The Qwen 0.6B Base MLX candidate's live
+license record remained `readiness: not_verified`, with artifact manifest,
+component closure, terms, and upstream-access checks unresolved. VoxCPM2 is
+not a valid voice-matched candidate in this installation. No model provenance
+safeguard was bypassed.
+
+Do not change the production configuration until Sample B (or a documented
+provider-supported alternative) completes, generated audio receives ASR and
+human listening review, and the profile/reference link and speaker rights are
+confirmed. No human naturalness judgment has been made.
+
+After VoiceStudio is serving again:
 
 1. Confirm `/v1/models` and the reported build commit; verify the active engine
    and exact checkpoint in the VoiceStudio model catalogue.
 2. Confirm the saved profile ID points to the approved reference, with an
    accurate transcript and a fixed seed. Do not print the profile database or
    private environment values into logs.
-3. Review and accept the candidate model and dependent license evidence through
-   VoiceStudio's normal license UI. Do not bypass acceptance.
-4. Generate two short WAVs from the same script, at the same 0.85 speed, with
-   the same approved reference profile and style settings. Start with the
-   current engine and the Qwen3-TTS 0.6B Base MLX adapter. Do not include
-   VoiceDesign or preset voices as if they were reference clones.
-5. Compare speech rate, duration, clipping, silence, ASR omissions/repeats, and
-   loudness objectively. Then listen for pronunciation, Indian-English
-   character, warmth, pacing, timbre continuity, joins, and artifacts. Metrics
-   do not establish naturalness.
-6. Only after owner approval, pin the selected model revision/settings and
-   change the production provider configuration. Keep the current configuration
-   until then.
+3. Retry Sample B once with the benchmark's identical parameters and full
+   narration. If it fails again, capture the VoiceStudio backend error log;
+   do not silently fall back to additional chunking.
+4. Compare ASR transcript omissions/repeats, speech rate, duration, clipping,
+   silence, and loudness. Then listen to equally loud copies for pronunciation,
+   pacing, timbre continuity, joins, and artifacts. Metrics do not establish
+   naturalness.
+5. Only after owner approval, rights confirmation, and the consolidated
+   listening review, pin the selected model revision/settings and change the
+   production provider configuration. Keep the current configuration until
+   then.
 
-Use `quality_upgrade/benchmark_script.txt` as the fixed comparison text,
-`quality_upgrade/run_sample.py` to save raw WAVs and objective measurements,
-and `quality_upgrade/comparison_template.json` for ASR results and the human
-listening decision. Retain raw provider WAVs. Apply the project's -16 LUFS /
--1 dBTP mastering once to a separate delivery copy; do not benchmark
-normalized copies as if they were raw model output.
+The completed benchmark uses the fixed script and files listed in
+`export/voice_quality_benchmark/2026-12-01/comparison_report.md`. Retain raw
+provider WAVs. Apply the project's −16 LUFS / −1 dBTP mastering once to a
+separate listening/delivery copy; do not benchmark normalized copies as if
+they were raw model output.
 
 Example after the API is serving and VoiceStudio is configured for the exact
 checkpoint under test:

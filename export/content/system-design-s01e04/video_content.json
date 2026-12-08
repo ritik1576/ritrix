@@ -1,0 +1,135 @@
+{
+  "slug": "system-design-s01e04",
+  "title": "Client-Server Architecture and API Fundamentals",
+  "format": "vertical educational short-form video",
+  "duration_seconds": 53.0,
+  "frame_rate": 30,
+  "resolution": "1080x1920",
+  "duration_is_estimate": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 8.06,
+      "scene": "Opening hook & series intro",
+      "heading": "Tap Place Order.",
+      "annotation": "System Design · Part 4",
+      "camera": "Vertical-first frame-driven layout interpolation.",
+      "voiceover": "What actually happens when you tap Place Order? Welcome to Part 4 of System Design: client-server and APIs.",
+      "subtitle": "What actually happens when you tap Place Order? Welcome to Part 4 of System Design: client-server and APIs.",
+      "claim_ids": [
+        "client-server-api"
+      ],
+      "source_ids": [
+        "curriculum-s01e04"
+      ],
+      "key_terms": [
+        "Place Order",
+        "Part 4",
+        "client-server",
+        "APIs"
+      ]
+    },
+    {
+      "start": 8.06,
+      "end": 16.12,
+      "scene": "What a client is",
+      "heading": "What is a client?",
+      "annotation": "Your app sends requests",
+      "camera": "Vertical-first frame-driven layout interpolation.",
+      "voiceover": "Your food delivery phone app is the client. It sends requests whenever you browse menus or order food.",
+      "subtitle": "Your food delivery phone app is the client. It sends requests whenever you browse menus or order food.",
+      "claim_ids": [
+        "client-server-api"
+      ],
+      "source_ids": [
+        "curriculum-s01e04"
+      ],
+      "key_terms": [
+        "client",
+        "requests"
+      ]
+    },
+    {
+      "start": 16.12,
+      "end": 24.63,
+      "scene": "API request travels to server",
+      "heading": "Send API Request.",
+      "annotation": "Order data becomes POST /orders",
+      "camera": "Vertical-first frame-driven layout interpolation.",
+      "voiceover": "When you tap order, your app packages your meal into an API request and sends it over the network.",
+      "subtitle": "When you tap order, your app packages your meal into an API request and sends it over the network.",
+      "claim_ids": [
+        "client-server-api"
+      ],
+      "source_ids": [
+        "curriculum-s01e04"
+      ],
+      "key_terms": [
+        "API request",
+        "network"
+      ]
+    },
+    {
+      "start": 24.63,
+      "end": 34.03,
+      "scene": "Server processes and saves to database",
+      "heading": "Server & Database.",
+      "annotation": "Validate, compute, and store",
+      "camera": "Vertical-first frame-driven layout interpolation.",
+      "voiceover": "The server is a computer waiting for requests. It validates your order, calculates the total, and saves it to the database.",
+      "subtitle": "The server is a computer waiting for requests. It validates your order, calculates the total, and saves it to the database.",
+      "claim_ids": [
+        "client-server-api"
+      ],
+      "source_ids": [
+        "curriculum-s01e04"
+      ],
+      "key_terms": [
+        "server",
+        "validates",
+        "database"
+      ]
+    },
+    {
+      "start": 34.03,
+      "end": 41.64,
+      "scene": "Response returns to client",
+      "heading": "Order Confirmed!",
+      "annotation": "201 Created -> UI updates",
+      "camera": "Vertical-first frame-driven layout interpolation.",
+      "voiceover": "Then the server sends back a success response, and your app updates from loading to Order Confirmed.",
+      "subtitle": "Then the server sends back a success response, and your app updates from loading to Order Confirmed.",
+      "claim_ids": [
+        "client-server-api"
+      ],
+      "source_ids": [
+        "curriculum-s01e04"
+      ],
+      "key_terms": [
+        "success response",
+        "Order Confirmed"
+      ]
+    },
+    {
+      "start": 41.64,
+      "end": 50.6,
+      "scene": "Takeaway, Part 5 teaser & Follow CTA",
+      "heading": "Clients ask. Servers answer.",
+      "annotation": "Next: Part 5 — Choose a Database",
+      "camera": "Vertical-first frame-driven layout interpolation.",
+      "voiceover": "Clients ask, servers process, and APIs connect them. In Part 5, we'll choose a database. Follow Ritrix for Part 5.",
+      "subtitle": "Clients ask, servers process, and APIs connect them. In Part 5, we'll choose a database. Follow Ritrix for Part 5.",
+      "claim_ids": [
+        "client-server-api"
+      ],
+      "source_ids": [
+        "curriculum-s01e04"
+      ],
+      "key_terms": [
+        "Part 5",
+        "database",
+        "Follow Ritrix"
+      ]
+    }
+  ]
+}

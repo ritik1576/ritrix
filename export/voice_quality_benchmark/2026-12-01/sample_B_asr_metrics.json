@@ -1,0 +1,20 @@
+{
+  "audio": "sample_B_single_raw.wav",
+  "transcriber": "VoiceStudio Whisper API (whisper-1 / mlx-community/whisper-large-v3-mlx), English",
+  "transcriptFile": "sample_B_asr_raw.txt",
+  "metrics": {
+    "referenceWordsAfterPunctuationAndCompoundNormalization": 125,
+    "asrWordsAfterPunctuationAndCompoundNormalization": 137,
+    "substitutions": 3,
+    "deletions": 0,
+    "insertions": 12,
+    "wordErrorRate": 0.12
+  },
+  "normalization": "Normalized punctuation and back end/backend, food delivery, and Speed's/speeds. Five 'Do it.' insertions (10 words); 'Pommit' for 'Payment' (1 substitution); 'PostGriusGuel' for 'PostgreSQL' (1 substitution); 'Postgres Great UL' for 'PostgreSQL' (1 substitution + 2 insertions).",
+  "findings": [
+    "ASR inserted 'Do it.' five times at phrase/sentence boundaries; human listening is required to determine whether these are Whisper hallucinations on breaths/pauses or audible artifacts.",
+    "Both occurrences of 'PostgreSQL' were misrecognized ('PostGriusGuel' and 'Postgres Great UL'), and 'Payment' was transcribed as 'Pommit'.",
+    "No reference-word deletions or skipped sentences were found."
+  ],
+  "limitations": "ASR word alignment is approximate and does not establish audible correctness. No human listening review was performed."
+}

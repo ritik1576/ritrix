@@ -1,0 +1,761 @@
+{
+  "task": "transcribe",
+  "language": "en",
+  "duration": 52.96,
+  "text": "Will your food delivery app survive dinner rush? Welcome to part three of system design, estimating traffic and storage. Assume 100,000 daily ordering users place two orders each. That's 200,000 orders per day. That averages about 2.3 orders per second, and with a five times peak, roughly 12 orders per second, plus more API calls. calls. At 2 kilobytes per order, raw order data grows 400 megabytes a day, or about 150 gigabytes a year, before indexes and logs. These estimates guide capacity planning, while load testing and monitoring reveal actual bottlenecks. In part 4, we'll design our app's API. Save this video and follow for the next part.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.04,
+      "end": 2.44,
+      "text": " Will your food delivery app survive dinner rush?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 3.384,
+      "end": 5.34,
+      "text": " Welcome to part three of system design,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.285,
+      "end": 7.88,
+      "text": " estimating traffic and storage.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 9.222,
+      "end": 13.48,
+      "text": " Assume 100,000 daily ordering users place two orders each.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 14.4,
+      "end": 15.471,
+      "text": " That's 200,000 orders per day.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 17.58,
+      "end": 20.36,
+      "text": " That averages about 2.3 orders per second,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 21.103,
+      "end": 24.72,
+      "text": " and with a five times peak, roughly 12 orders per second,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 25.425,
+      "end": 26.699,
+      "text": " plus more API calls.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 26.8,
+      "end": 27.081,
+      "text": " calls.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 28.184,
+      "end": 34.579,
+      "text": "At 2 kilobytes per order, raw order data grows 400 megabytes a day, or about 150",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 35.44,
+      "end": 38.469,
+      "text": " gigabytes a year, before indexes and logs.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 39.532,
+      "end": 42.48,
+      "text": "These estimates guide capacity planning, while",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 42.661,
+      "end": 46.28,
+      "text": " load testing and monitoring reveal actual bottlenecks.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 47.362,
+      "end": 50.271,
+      "text": " In part 4, we'll design our app's API.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 50.954,
+      "end": 52.96,
+      "text": "Save this video and follow for the next part.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Will",
+      "start": 0.04,
+      "end": 0.202
+    },
+    {
+      "word": "your",
+      "start": 0.222,
+      "end": 0.363
+    },
+    {
+      "word": "food",
+      "start": 0.444,
+      "end": 0.665
+    },
+    {
+      "word": "delivery",
+      "start": 0.706,
+      "end": 1.129
+    },
+    {
+      "word": "app",
+      "start": 1.351,
+      "end": 1.533
+    },
+    {
+      "word": "survive",
+      "start": 1.573,
+      "end": 2.077
+    },
+    {
+      "word": "dinner",
+      "start": 2.097,
+      "end": 2.319
+    },
+    {
+      "word": "rush?",
+      "start": 2.339,
+      "end": 2.44
+    },
+    {
+      "word": "Welcome",
+      "start": 3.384,
+      "end": 3.848
+    },
+    {
+      "word": "to",
+      "start": 3.949,
+      "end": 4.03
+    },
+    {
+      "word": "part",
+      "start": 4.07,
+      "end": 4.312
+    },
+    {
+      "word": "three",
+      "start": 4.392,
+      "end": 4.675
+    },
+    {
+      "word": "of",
+      "start": 4.735,
+      "end": 4.816
+    },
+    {
+      "word": "system",
+      "start": 4.876,
+      "end": 5.159
+    },
+    {
+      "word": "design,",
+      "start": 5.179,
+      "end": 5.34
+    },
+    {
+      "word": "estimating",
+      "start": 6.285,
+      "end": 6.81
+    },
+    {
+      "word": "traffic",
+      "start": 6.891,
+      "end": 7.416
+    },
+    {
+      "word": "and",
+      "start": 7.537,
+      "end": 7.638
+    },
+    {
+      "word": "storage.",
+      "start": 7.678,
+      "end": 7.88
+    },
+    {
+      "word": "Assume",
+      "start": 9.222,
+      "end": 9.624
+    },
+    {
+      "word": "100,000",
+      "start": 9.925,
+      "end": 10.708
+    },
+    {
+      "word": "daily",
+      "start": 10.769,
+      "end": 11.15
+    },
+    {
+      "word": "ordering",
+      "start": 11.311,
+      "end": 11.612
+    },
+    {
+      "word": "users",
+      "start": 11.713,
+      "end": 12.074
+    },
+    {
+      "word": "place",
+      "start": 12.416,
+      "end": 12.677
+    },
+    {
+      "word": "two",
+      "start": 12.757,
+      "end": 12.958
+    },
+    {
+      "word": "orders",
+      "start": 13.098,
+      "end": 13.359
+    },
+    {
+      "word": "each.",
+      "start": 13.38,
+      "end": 13.48
+    },
+    {
+      "word": "That's",
+      "start": 14.4,
+      "end": 14.663
+    },
+    {
+      "word": "200,000",
+      "start": 14.723,
+      "end": 14.966
+    },
+    {
+      "word": "orders",
+      "start": 15.006,
+      "end": 15.147
+    },
+    {
+      "word": "per",
+      "start": 15.188,
+      "end": 15.248
+    },
+    {
+      "word": "day.",
+      "start": 15.289,
+      "end": 15.471
+    },
+    {
+      "word": "That",
+      "start": 17.58,
+      "end": 17.701
+    },
+    {
+      "word": "averages",
+      "start": 17.842,
+      "end": 18.305
+    },
+    {
+      "word": "about",
+      "start": 18.386,
+      "end": 18.628
+    },
+    {
+      "word": "2.3",
+      "start": 18.728,
+      "end": 19.292
+    },
+    {
+      "word": "orders",
+      "start": 19.675,
+      "end": 19.957
+    },
+    {
+      "word": "per",
+      "start": 19.997,
+      "end": 20.158
+    },
+    {
+      "word": "second,",
+      "start": 20.199,
+      "end": 20.36
+    },
+    {
+      "word": "and",
+      "start": 21.103,
+      "end": 21.183
+    },
+    {
+      "word": "with",
+      "start": 21.223,
+      "end": 21.324
+    },
+    {
+      "word": "a",
+      "start": 21.364,
+      "end": 21.404
+    },
+    {
+      "word": "five",
+      "start": 21.504,
+      "end": 21.826
+    },
+    {
+      "word": "times",
+      "start": 21.886,
+      "end": 22.268
+    },
+    {
+      "word": "peak,",
+      "start": 22.349,
+      "end": 22.65
+    },
+    {
+      "word": "roughly",
+      "start": 23.112,
+      "end": 23.474
+    },
+    {
+      "word": "12",
+      "start": 23.695,
+      "end": 23.856
+    },
+    {
+      "word": "orders",
+      "start": 23.976,
+      "end": 24.258
+    },
+    {
+      "word": "per",
+      "start": 24.318,
+      "end": 24.479
+    },
+    {
+      "word": "second,",
+      "start": 24.519,
+      "end": 24.72
+    },
+    {
+      "word": "plus",
+      "start": 25.425,
+      "end": 25.648
+    },
+    {
+      "word": "more",
+      "start": 25.688,
+      "end": 25.891
+    },
+    {
+      "word": "API",
+      "start": 26.052,
+      "end": 26.436
+    },
+    {
+      "word": "calls.",
+      "start": 26.457,
+      "end": 26.699
+    },
+    {
+      "word": "calls.",
+      "start": 26.8,
+      "end": 27.081
+    },
+    {
+      "word": "At",
+      "start": 28.184,
+      "end": 28.284
+    },
+    {
+      "word": "2",
+      "start": 28.364,
+      "end": 28.564
+    },
+    {
+      "word": "kilobytes",
+      "start": 28.625,
+      "end": 29.146
+    },
+    {
+      "word": "per",
+      "start": 29.206,
+      "end": 29.346
+    },
+    {
+      "word": "order,",
+      "start": 29.447,
+      "end": 29.707
+    },
+    {
+      "word": "raw",
+      "start": 30.289,
+      "end": 30.589
+    },
+    {
+      "word": "order",
+      "start": 30.71,
+      "end": 30.97
+    },
+    {
+      "word": "data",
+      "start": 31.01,
+      "end": 31.351
+    },
+    {
+      "word": "grows",
+      "start": 31.391,
+      "end": 31.772
+    },
+    {
+      "word": "400",
+      "start": 31.792,
+      "end": 32.494
+    },
+    {
+      "word": "megabytes",
+      "start": 32.554,
+      "end": 33.015
+    },
+    {
+      "word": "a",
+      "start": 33.056,
+      "end": 33.076
+    },
+    {
+      "word": "day,",
+      "start": 33.116,
+      "end": 33.376
+    },
+    {
+      "word": "or",
+      "start": 34.058,
+      "end": 34.178
+    },
+    {
+      "word": "about",
+      "start": 34.238,
+      "end": 34.439
+    },
+    {
+      "word": "150",
+      "start": 34.459,
+      "end": 34.579
+    },
+    {
+      "word": "gigabytes",
+      "start": 35.44,
+      "end": 35.821
+    },
+    {
+      "word": "a",
+      "start": 35.861,
+      "end": 35.901
+    },
+    {
+      "word": "year,",
+      "start": 35.941,
+      "end": 36.262
+    },
+    {
+      "word": "before",
+      "start": 36.724,
+      "end": 37.065
+    },
+    {
+      "word": "indexes",
+      "start": 37.165,
+      "end": 37.767
+    },
+    {
+      "word": "and",
+      "start": 37.907,
+      "end": 38.007
+    },
+    {
+      "word": "logs.",
+      "start": 38.047,
+      "end": 38.469
+    },
+    {
+      "word": "These",
+      "start": 39.532,
+      "end": 39.772
+    },
+    {
+      "word": "estimates",
+      "start": 39.913,
+      "end": 40.334
+    },
+    {
+      "word": "guide",
+      "start": 40.414,
+      "end": 40.735
+    },
+    {
+      "word": "capacity",
+      "start": 40.775,
+      "end": 41.417
+    },
+    {
+      "word": "planning,",
+      "start": 41.457,
+      "end": 41.858
+    },
+    {
+      "word": "while",
+      "start": 41.878,
+      "end": 42.48
+    },
+    {
+      "word": "load",
+      "start": 42.661,
+      "end": 42.963
+    },
+    {
+      "word": "testing",
+      "start": 43.043,
+      "end": 43.485
+    },
+    {
+      "word": "and",
+      "start": 43.546,
+      "end": 43.626
+    },
+    {
+      "word": "monitoring",
+      "start": 43.686,
+      "end": 44.289
+    },
+    {
+      "word": "reveal",
+      "start": 44.692,
+      "end": 45.114
+    },
+    {
+      "word": "actual",
+      "start": 45.375,
+      "end": 45.717
+    },
+    {
+      "word": "bottlenecks.",
+      "start": 45.777,
+      "end": 46.28
+    },
+    {
+      "word": "In",
+      "start": 47.362,
+      "end": 47.442
+    },
+    {
+      "word": "part",
+      "start": 47.502,
+      "end": 47.723
+    },
+    {
+      "word": "4,",
+      "start": 48.004,
+      "end": 48.104
+    },
+    {
+      "word": "we'll",
+      "start": 48.425,
+      "end": 48.586
+    },
+    {
+      "word": "design",
+      "start": 48.606,
+      "end": 48.927
+    },
+    {
+      "word": "our",
+      "start": 48.967,
+      "end": 49.067
+    },
+    {
+      "word": "app's",
+      "start": 49.228,
+      "end": 49.409
+    },
+    {
+      "word": "API.",
+      "start": 49.589,
+      "end": 50.271
+    },
+    {
+      "word": "Save",
+      "start": 50.954,
+      "end": 51.194
+    },
+    {
+      "word": "this",
+      "start": 51.234,
+      "end": 51.355
+    },
+    {
+      "word": "video",
+      "start": 51.395,
+      "end": 51.816
+    },
+    {
+      "word": "and",
+      "start": 51.876,
+      "end": 51.977
+    },
+    {
+      "word": "follow",
+      "start": 52.037,
+      "end": 52.358
+    },
+    {
+      "word": "for",
+      "start": 52.418,
+      "end": 52.519
+    },
+    {
+      "word": "the",
+      "start": 52.539,
+      "end": 52.619
+    },
+    {
+      "word": "next",
+      "start": 52.659,
+      "end": 52.84
+    },
+    {
+      "word": "part.",
+      "start": 52.86,
+      "end": 52.96
+    }
+  ],
+  "sceneRefinements": [
+    {
+      "sceneIndex": 0,
+      "transcript": "Will your food delivery app survive dinner rush? Welcome to Part 3 of System Design, estimating traffic and storage.",
+      "exactMatches": 19,
+      "wordCount": 19
+    },
+    {
+      "sceneIndex": 1,
+      "transcript": "Assume one hundred thousand daily ordering users place two orders each. That's two hundred thousand",
+      "exactMatches": 15,
+      "wordCount": 18
+    },
+    {
+      "sceneIndex": 2,
+      "transcript": "That averages about two point three orders per second, and with a five-times peak, roughly twelve orders per second—plus more API calls.",
+      "exactMatches": 24,
+      "wordCount": 24
+    },
+    {
+      "sceneIndex": 3,
+      "transcript": "At two kilobytes per order, raw order data grows four hundred megabytes a day, or about one hundred fifty gigabytes a year, before indexes and logs.",
+      "exactMatches": 26,
+      "wordCount": 26
+    }
+  ]
+}

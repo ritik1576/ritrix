@@ -2,140 +2,134 @@
   "slug": "system-design-s01e02",
   "title": "Turn Product Requests into Requirements",
   "format": "vertical educational short-form video",
-  "duration_seconds": 100.075,
+  "duration_seconds": 52.7,
   "frame_rate": 30,
   "resolution": "1080x1920",
   "duration_is_estimate": true,
   "duration_note": "Estimate only. Measured imported narration replaces this duration and the estimated scene boundaries.",
   "scenes": [
     {
-      "start": 0,
-      "end": 13.585,
+      "start": 0.0,
+      "end": 11.54,
       "scene": "Opening hook",
       "heading": "How fast is fast?",
-      "annotation": "What would you build, measure and test?",
+      "annotation": "Turn requests into clear requirements.",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Your client says, \"Make the app fast and reliable.\" But how fast is fast? Welcome to Part 2 of our System Design series. Let's continue with our food delivery app.",
-      "subtitle": "Your client says, \"Make the app fast and reliable.\" But how fast is fast? Welcome to Part 2 of our System Design series. Let's continue with our food delivery app.",
+      "voiceover": "Your client says, \"Make the app fast.\" But how fast is fast? Welcome to Part 2 of our System Design series: turning requests into requirements.",
+      "subtitle": "Your client says, \"Make the app fast.\" But how fast is fast? Welcome to Part 2 of our System Design series: turning requests into requirements.",
       "claim_ids": [],
       "source_ids": [
         "microsoft-nfr"
       ],
       "key_terms": [
-        "Turn Product Requests into Requirements",
-        "functional requirements",
-        "order"
+        "Part 2",
+        "System Design",
+        "requirements"
       ]
     },
     {
-      "start": 13.585,
-      "end": 25.811,
-      "scene": "What must it do?",
-      "heading": "What should the app do?",
-      "annotation": "What must it do?",
+      "start": 11.54,
+      "end": 20.31,
+      "scene": "Order & confirmation UI",
+      "heading": "What must it do?",
+      "annotation": "Functional requirements: user actions",
       "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Users should be able to place an order, get a confirmation, and track their delivery. These are functional requirements. They tell us what the app should do.",
-      "subtitle": "Users should be able to place an order, get a confirmation, and track their delivery. These are functional requirements. They tell us what the app should do.",
-      "claim_ids": [
-        "functional-behavior"
-      ],
-      "source_ids": [
-        "microsoft-nfr"
-      ],
-      "key_terms": [
-        "functional requirements",
-        "order",
-        "confirmation"
-      ]
-    },
-    {
-      "start": 25.811,
-      "end": 47.094,
-      "scene": "What does “fast” mean?",
-      "heading": "How quickly should it work?",
-      "annotation": "What does “fast” mean?",
-      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Now, how quickly should the app confirm an order? Let's use an example: ninety-nine percent of valid checkout attempts should show confirmation within two seconds, measured over the last thirty days. This is a non-functional requirement. It tells us how well the app should work.",
-      "subtitle": "Now, how quickly should the app confirm an order? Let's use an example: ninety-nine percent of valid checkout attempts should show confirmation within two seconds, measured over the last thirty days. This is a non-functional requirement. It tells us how well the app should work.",
-      "claim_ids": [
-        "measurable-quality"
-      ],
-      "source_ids": [
-        "google-slo"
-      ],
-      "key_terms": [
-        "SLI",
-        "SLO",
-        "illustrative target"
-      ]
-    },
-    {
-      "start": 47.094,
-      "end": 65.208,
-      "scene": "What should a retry do?",
-      "heading": "Measure it. Set a target.",
-      "annotation": "What should a retry do?",
-      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "The percentage we actually measure is called a service level indicator, or SLI. The target we want to achieve is called a service level objective, or SLO. Our numbers are a teaching example. Agree the real target with your team.",
-      "subtitle": "The percentage we actually measure is called a service level indicator, or SLI. The target we want to achieve is called a service level objective, or SLO. Our numbers are a teaching example. Agree the real target with your team.",
-      "claim_ids": [
-        "failure-criterion"
-      ],
-      "source_ids": [
-        "stripe-retries"
-      ],
-      "key_terms": [
-        "acceptance criterion",
-        "safe retry"
-      ]
-    },
-    {
-      "start": 65.208,
-      "end": 80.604,
-      "scene": "Clarify the boundaries.",
-      "heading": "What if the response is lost?",
-      "annotation": "Clarify the boundaries.",
-      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Now imagine the payment succeeds, but the customer doesn't get a response. If they try the same checkout again, they shouldn't be charged twice. That's an acceptance criterion: a clear result we can test.",
-      "subtitle": "Now imagine the payment succeeds, but the customer doesn't get a response. If they try the same checkout again, they shouldn't be charged twice. That's an acceptance criterion: a clear result we can test.",
-      "claim_ids": [
-        "scope-constraints"
-      ],
-      "source_ids": [
-        "microsoft-nfr"
-      ],
-      "key_terms": [
-        "scope",
-        "constraints",
-        "unknowns"
-      ]
-    },
-    {
-      "start": 80.604,
-      "end": 100.075,
-      "scene": "The takeaway",
-      "heading": "Start with clear requirements.",
-      "annotation": "Write down the behavior, the measurable goal, and the constraints. Now you have requirements you can design against.",
-      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
-      "voiceover": "Before designing a system, understand what it should do, how well it should work, and what happens when something goes wrong. In Part 3, we'll learn how to estimate traffic and storage. Follow RITRIX to learn system design, one part at a time.",
-      "subtitle": "Before designing a system, understand what it should do, how well it should work, and what happens when something goes wrong. In Part 3, we'll learn how to estimate traffic and storage. Follow RITRIX to learn system design, one part at a time.",
+      "voiceover": "Take our food delivery app. Users need to place an order and get a confirmation. These are functional requirements.",
+      "subtitle": "Take our food delivery app. Users need to place an order and get a confirmation. These are functional requirements.",
       "claim_ids": [
         "functional-behavior",
-        "measurable-quality",
-        "failure-criterion",
-        "scope-constraints"
+        "non-functional-target"
       ],
       "source_ids": [
-        "google-slo",
-        "microsoft-nfr",
-        "stripe-retries"
+        "microsoft-nfr"
       ],
       "key_terms": [
-        "functional requirements",
-        "order",
+        "place an order",
         "confirmation",
-        "SLI",
-        "SLO"
+        "functional requirements"
+      ]
+    },
+    {
+      "start": 20.31,
+      "end": 27.69,
+      "scene": "Delivery tracking",
+      "heading": "Track the delivery.",
+      "annotation": "What the app must do",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "They also need to track their delivery. Functional requirements tell us what the app must do.",
+      "subtitle": "They also need to track their delivery. Functional requirements tell us what the app must do.",
+      "claim_ids": [
+        "functional-behavior",
+        "non-functional-target"
+      ],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "track delivery",
+        "functional requirements"
+      ]
+    },
+    {
+      "start": 27.69,
+      "end": 35.07,
+      "scene": "Measurable performance target",
+      "heading": "How fast is fast?",
+      "annotation": "One measurable checkout target",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Now, how fast should checkout confirm? Say ninety-nine percent of valid checkouts confirm within two seconds.",
+      "subtitle": "Now, how fast should checkout confirm? Say ninety-nine percent of valid checkouts confirm within two seconds.",
+      "claim_ids": [
+        "functional-behavior",
+        "non-functional-target"
+      ],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "99%",
+        "two seconds",
+        "checkout"
+      ]
+    },
+    {
+      "start": 35.07,
+      "end": 41.07,
+      "scene": "Non-functional requirement",
+      "heading": "What vs. how well.",
+      "annotation": "Non-functional = how well it works",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "That measurable target is a non-functional requirement: how well the app must work.",
+      "subtitle": "That measurable target is a non-functional requirement: how well the app must work.",
+      "claim_ids": [
+        "functional-behavior",
+        "non-functional-target"
+      ],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "non-functional requirement",
+        "how well"
+      ]
+    },
+    {
+      "start": 41.07,
+      "end": 50.3,
+      "scene": "Takeaway, Part 3 teaser & CTA",
+      "heading": "Requirements first.",
+      "annotation": "Next: Part 3 — Traffic & storage",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RITRIX for Part 3.",
+      "subtitle": "Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RITRIX for Part 3.",
+      "claim_ids": [],
+      "source_ids": [
+        "microsoft-nfr"
+      ],
+      "key_terms": [
+        "requirements",
+        "Part 3",
+        "Follow RITRIX"
       ]
     }
   ]

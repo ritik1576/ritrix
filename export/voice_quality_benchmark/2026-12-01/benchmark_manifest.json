@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Private audio quality benchmark; no video render",
+  "productionConfigurationChanged": false,
+  "script": {
+    "file": "narration.txt",
+    "characters": 843,
+    "words": 124
+  },
+  "provider": "VoiceStudio local API",
+  "model": "omnivoice / k2-fsa/OmniVoice",
+  "profile": "2354abd1",
+  "seed": 42,
+  "language": "en",
+  "speed": 0.85,
+  "referenceMatch": "Unverified; see reference_verification.json",
+  "samples": {
+    "A": {
+      "status": "complete",
+      "method": "Existing application chunking with 300 character limit and 300 ms silence joins",
+      "providerCalls": 4,
+      "reportedCallElapsedSeconds": [118.8, 223.5, 170.8, 195.4],
+      "coldWarmSplit": "First call included the cold model load; warm load time was not separately measured.",
+      "rawFile": "sample_A_chunked_raw.wav",
+      "masteredFile": "sample_A_chunked_mastered.wav",
+      "rawDurationSeconds": 60.2694167,
+      "measuredWpm": 123.45,
+      "rawSha256": "6c062c23bf8a61777467e41d9a2ec1c73ad25ab80d672885eeb99ee4032bd349",
+      "masteredSha256": "714f0e39670702374f9ac66ad5ff188aa2a60451d739b744555000c87f13f06a",
+      "loudnessReport": "sample_A_mastering.json",
+      "continuityReport": "sample_A_continuity.json",
+      "asrAndPronunciationReview": "VoiceStudio Accurate-mode Whisper large-v3 MLX completed. Normalized WER 2.4% (1 substitution, 0 deletions, 2 insertions); one PostgreSQL misrecognition and two possible Fluence insertions; see sample_A_asr_metrics.json. Human listening remains pending.",
+      "humanListeningReview": "Not performed"
+    },
+    "B": {
+      "status": "complete",
+      "method": "One complete script provider request; no application chunking or inserted joins",
+      "profile": "2d90f02a (Lyan (approved sample))",
+      "providerCalls": 1,
+      "reportedCallElapsedSeconds": [344.505],
+      "rawFile": "sample_B_single_raw.wav",
+      "masteredFile": "sample_B_single_mastered.wav",
+      "rawDurationSeconds": 59.1879167,
+      "measuredWpm": 125.7,
+      "rawSha256": "90eb1fe03a192424633833f20ce3d981ed27be7716f4c7fb6fcad7b7bbe496e0",
+      "masteredSha256": "527a25a98c737b272e2b62019bf31de357590b13f00860d02ae18701976c50f1",
+      "loudnessReport": "sample_B_mastering.json",
+      "continuityReport": "sample_B_continuity.json",
+      "asrAndPronunciationReview": "VoiceStudio Whisper large-v3 MLX completed. Normalized WER 12.0% (3 substitutions, 0 deletions, 12 insertions): five 'Do it.' insertions at phrase boundaries, 'Pommit' for 'Payment', and both PostgreSQL occurrences misrecognized ('PostGriusGuel', 'Postgres Great UL'); see sample_B_asr_metrics.json.",
+      "humanListeningReview": "Confirmed by owner listening: the inserted 'Do it.' phrases are actually audible in Sample B (not just ASR hallucinations), making Sample B unusable as-is.",
+      "previousFailureLog": "sample_B_backend_error.log"
+    },
+    "C": {
+      "status": "not_run",
+      "model": "Qwen3-TTS 0.6B Base MLX",
+      "reason": "Checkpoint not installed; provenance and license readiness not verified. No model safeguards bypassed."
+    }
+  },
+  "publicationRights": "Unconfirmed; samples are private evaluation only.",
+  "naturalnessAssessment": "No subjective claim; human listening review remains pending."
+}

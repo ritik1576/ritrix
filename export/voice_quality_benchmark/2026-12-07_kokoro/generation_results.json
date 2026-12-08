@@ -1,0 +1,38 @@
+[
+  {
+    "voice": "af_heart",
+    "speed": 0.95,
+    "durationSec": 56.9859,
+    "wpm": 130.56,
+    "generationSec": 10.354,
+    "rawFile": "kokoro_af_heart_raw.wav",
+    "rawSha256": "fef991920c1e8655a19cbf4a248a4a9c686f1251b41cdcd20bd02f1ccae1457c"
+  },
+  {
+    "voice": "af_bella",
+    "speed": 0.95,
+    "durationSec": 59.1963,
+    "wpm": 125.68,
+    "generationSec": 11.317,
+    "rawFile": "kokoro_af_bella_raw.wav",
+    "rawSha256": "0226a45e9b478f870a276eb6f23780229c225f8028e1748f5f4bfa2a471f2989"
+  },
+  {
+    "voice": "af_nicole",
+    "speed": 0.95,
+    "durationSec": 89.9255,
+    "wpm": 82.74,
+    "generationSec": 20.096,
+    "rawFile": "kokoro_af_nicole_raw.wav",
+    "rawSha256": "a349a128c45ef2bd091e19da015346be61ac27d346fbf339a6dbe2f7826f8dda"
+  },
+  {
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "durationSec": 52.4344,
+    "wpm": 141.89,
+    "generationSec": 10.837,
+    "rawFile": "kokoro_bf_emma_raw.wav",
+    "rawSha256": "1e5901892d3d6dd26bcc95730c8a037cb31bc5ade6d1875c2b9f95f5303e9a1f"
+  }
+]

@@ -1,0 +1,11 @@
+Will your food delivery app survive dinner rush? Welcome to Part 3 of System Design: estimating traffic and storage.
+
+Assume one hundred thousand daily ordering users place two orders each. That's two hundred thousand orders per day.
+
+That averages about two point three orders per second, and with a five-times peak, roughly twelve orders per second—plus more API calls.
+
+At two kilobytes per order, raw order data grows four hundred megabytes a day, or about one hundred fifty gigabytes a year, before indexes and logs.
+
+These estimates guide capacity planning, while load testing and monitoring reveal actual bottlenecks.
+
+In Part 4, we'll design our app's API. Save this video and follow for the next part.

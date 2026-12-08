@@ -1,12 +1,13 @@
-“Make the app fast and reliable.” What does fast mean?
+“Make the app fast” leaves the real engineering questions unanswered.
 
-For our food delivery app, we can describe what it must do, how quickly it should respond, and what must happen if a payment response is lost.
+Before picking servers, separate:
+• Functional requirements — what the app must do (place order, confirm, track delivery)
+• Non-functional requirements — how well it must work (e.g., 99% of checkouts confirm within 2 seconds)
 
-The 99% within two seconds over 30 days is an example for learning. Your team should agree on a real target that fits its customers.
+System Design — From Zero to Scale · Season 01 · Part 02
+Next: Part 3 — Estimate traffic, storage, and growth.
 
-System Design · Season 01 · Part 02
-Next: estimate traffic and storage.
+Follow @ritrrix for Part 3.
+RITRIX · @ritrrix
 
-Follow RITRIX to learn system design, one part at a time.
-
-#SystemDesign #SoftwareArchitecture #BackendEngineering #RITRIX
+#SystemDesign #SoftwareArchitecture #BackendEngineering #SoftwareEngineering #RITRIX

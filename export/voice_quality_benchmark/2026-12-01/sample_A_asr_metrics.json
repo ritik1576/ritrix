@@ -1,0 +1,21 @@
+{
+  "audio": "sample_A_chunked_raw.wav",
+  "transcriber": "VoiceStudio Accurate mode, Whisper large-v3 MLX, English",
+  "asrDurationSeconds": 59.8,
+  "transcriptFile": "sample_A_asr_raw.txt",
+  "metrics": {
+    "referenceWordsAfterPunctuationAndCompoundNormalization": 125,
+    "asrWordsAfterPunctuationAndCompoundNormalization": 127,
+    "wordErrorRate": 0.024,
+    "substitutions": 1,
+    "deletions": 0,
+    "insertions": 2
+  },
+  "normalization": "Removed VoiceStudio timestamp/language header; normalized back end/backend; retained the PostgreSQL pronunciation error as one substitution. Hyphenated food-delivery tokenizes as two words.",
+  "findings": [
+    "ASR rendered the first spoken PostgreSQL as 'Bosb Skræskræl'; it rendered the later PostgreSQL correctly.",
+    "ASR inserted 'Fluence' twice at phrase boundaries; the recording needs human listening to determine whether these are ASR hallucinations or audible artifacts.",
+    "No reference-word deletions or repeated runs were found by this normalized ASR comparison."
+  ],
+  "limitations": "ASR word alignment is approximate and does not establish audible correctness. No human listening review was performed."
+}

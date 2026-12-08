@@ -1,0 +1,1122 @@
+{
+  "title": "Turn Product Requests into Requirements",
+  "provider": "voicestudio",
+  "model": "mlx-audio",
+  "voiceId": "af_heart",
+  "language": "en",
+  "speed": 0.88,
+  "audioFile": "voiceover_normalized.wav",
+  "audioDuration": 48.66375,
+  "finalHoldSeconds": 2.4,
+  "videoDuration": 51.06375,
+  "frameRate": 30,
+  "resolution": "1080x1920",
+  "subtitleStyle": {
+    "fontSize": 38.0,
+    "maxLines": 2,
+    "maxPhraseWords": 6,
+    "minPhraseWords": 3,
+    "wrapCharacters": 42,
+    "fadeSeconds": 0.12
+  },
+  "sceneTimings": [
+    {
+      "sceneIndex": 0,
+      "scene": "Opening hook",
+      "start": 0.0,
+      "end": 10.706,
+      "narrationStart": 0.06,
+      "narrationEnd": 9.22,
+      "baselineStart": 0.0,
+      "baselineEnd": 11.54
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "Order & confirmation UI",
+      "start": 10.706,
+      "end": 18.865,
+      "narrationStart": 10.706,
+      "narrationEnd": 17.46,
+      "baselineStart": 11.54,
+      "baselineEnd": 20.31
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "Delivery tracking",
+      "start": 18.865,
+      "end": 25.186,
+      "narrationStart": 18.865,
+      "narrationEnd": 24.06,
+      "baselineStart": 20.31,
+      "baselineEnd": 27.69
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Measurable performance target",
+      "start": 25.186,
+      "end": 33.062,
+      "narrationStart": 25.186,
+      "narrationEnd": 31.785,
+      "baselineStart": 27.69,
+      "baselineEnd": 35.07
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Non-functional requirement",
+      "start": 33.062,
+      "end": 39.120999999999995,
+      "narrationStart": 33.062,
+      "narrationEnd": 38.02,
+      "baselineStart": 35.07,
+      "baselineEnd": 41.07
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "Takeaway, Part 3 teaser & CTA",
+      "start": 39.120999999999995,
+      "end": 48.66375,
+      "narrationStart": 39.120999999999995,
+      "narrationEnd": 48.281,
+      "baselineStart": 41.07,
+      "baselineEnd": 50.3
+    }
+  ],
+  "wordTimings": [
+    {
+      "word": "Your",
+      "start": 0.06,
+      "end": 0.2,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "client",
+      "start": 0.241,
+      "end": 0.621,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "says,",
+      "start": 0.661,
+      "end": 0.922,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Make",
+      "start": 1.163,
+      "end": 1.363,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 1.403,
+      "end": 1.503,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 1.624,
+      "end": 1.764,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "fast.",
+      "start": 1.824,
+      "end": 2.265,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "But",
+      "start": 2.806,
+      "end": 2.906,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "how",
+      "start": 2.966,
+      "end": 3.127,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "fast",
+      "start": 3.207,
+      "end": 3.568,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "is",
+      "start": 3.628,
+      "end": 3.688,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "fast?",
+      "start": 3.748,
+      "end": 4.189,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Welcome",
+      "start": 4.71,
+      "end": 5.131,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "to",
+      "start": 5.191,
+      "end": 5.271,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Part",
+      "start": 5.312,
+      "end": 5.552,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "2",
+      "start": 5.632,
+      "end": 5.853,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "of",
+      "start": 5.893,
+      "end": 5.953,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "our",
+      "start": 6.013,
+      "end": 6.113,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "System",
+      "start": 6.173,
+      "end": 6.534,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Design",
+      "start": 6.574,
+      "end": 6.995,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "series:",
+      "start": 7.035,
+      "end": 7.456,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "turning",
+      "start": 7.957,
+      "end": 8.278,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requests",
+      "start": 8.338,
+      "end": 8.819,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "into",
+      "start": 8.839,
+      "end": 8.919,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requirements.",
+      "start": 8.939,
+      "end": 9.22,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Take",
+      "start": 10.706,
+      "end": 10.929,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "our",
+      "start": 10.989,
+      "end": 11.111,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "food",
+      "start": 11.191,
+      "end": 11.454,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "delivery",
+      "start": 11.495,
+      "end": 11.879,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app.",
+      "start": 11.899,
+      "end": 11.98,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Users",
+      "start": 12.844,
+      "end": 13.146,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "need",
+      "start": 13.207,
+      "end": 13.368,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "to",
+      "start": 13.408,
+      "end": 13.469,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "place",
+      "start": 13.509,
+      "end": 13.751,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "an",
+      "start": 13.791,
+      "end": 13.852,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "order",
+      "start": 13.952,
+      "end": 14.174,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 14.335,
+      "end": 14.416,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "get",
+      "start": 14.456,
+      "end": 14.577,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 14.618,
+      "end": 14.638,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "confirmation.",
+      "start": 14.678,
+      "end": 14.94,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "These",
+      "start": 16.125,
+      "end": 16.51,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "are",
+      "start": 16.611,
+      "end": 16.712,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "functional",
+      "start": 16.793,
+      "end": 17.177,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requirements.",
+      "start": 17.197,
+      "end": 17.46,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "They",
+      "start": 18.865,
+      "end": 19.007,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "also",
+      "start": 19.107,
+      "end": 19.41,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "need",
+      "start": 19.471,
+      "end": 19.672,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "to",
+      "start": 19.693,
+      "end": 19.793,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "track",
+      "start": 19.854,
+      "end": 20.157,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "their",
+      "start": 20.197,
+      "end": 20.338,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "delivery.",
+      "start": 20.358,
+      "end": 20.54,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Functional",
+      "start": 21.503,
+      "end": 21.966,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requirements",
+      "start": 22.026,
+      "end": 22.65,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "tell",
+      "start": 22.791,
+      "end": 22.993,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "us",
+      "start": 23.053,
+      "end": 23.134,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "what",
+      "start": 23.194,
+      "end": 23.315,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 23.355,
+      "end": 23.456,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 23.577,
+      "end": 23.718,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "must",
+      "start": 23.758,
+      "end": 23.959,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "do.",
+      "start": 24.0,
+      "end": 24.06,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Now,",
+      "start": 25.186,
+      "end": 25.426,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "how",
+      "start": 25.647,
+      "end": 25.787,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "fast",
+      "start": 25.868,
+      "end": 26.168,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "should",
+      "start": 26.209,
+      "end": 26.389,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "checkout",
+      "start": 26.429,
+      "end": 26.79,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "confirm?",
+      "start": 26.83,
+      "end": 27.332,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Say",
+      "start": 28.034,
+      "end": 28.255,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "ninety",
+      "start": 28.335,
+      "end": 28.896,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "nine",
+      "start": 28.335,
+      "end": 28.896,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "percent",
+      "start": 28.957,
+      "end": 29.278,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "of",
+      "start": 29.298,
+      "end": 29.338,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "valid",
+      "start": 29.378,
+      "end": 29.719,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "checkouts",
+      "start": 29.759,
+      "end": 30.281,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "confirm",
+      "start": 30.602,
+      "end": 31.102999999999998,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "within",
+      "start": 31.143,
+      "end": 31.404,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "two",
+      "start": 31.464,
+      "end": 31.604,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "seconds.",
+      "start": 31.625,
+      "end": 31.785,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "That",
+      "start": 33.062,
+      "end": 33.263,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "measurable",
+      "start": 33.364,
+      "end": 33.845,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "target",
+      "start": 33.905,
+      "end": 34.287,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "is",
+      "start": 34.528,
+      "end": 34.628,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 34.668,
+      "end": 34.708,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "non",
+      "start": 34.789,
+      "end": 35.611,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "functional",
+      "start": 34.789,
+      "end": 35.611,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requirement:",
+      "start": 35.652,
+      "end": 36.234,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "how",
+      "start": 36.796,
+      "end": 36.976,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "well",
+      "start": 37.016,
+      "end": 37.217,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 37.257,
+      "end": 37.338,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 37.478,
+      "end": 37.619,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "must",
+      "start": 37.659,
+      "end": 37.859,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "work.",
+      "start": 37.92,
+      "end": 38.02,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Define",
+      "start": 39.120999999999995,
+      "end": 39.602,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "clear",
+      "start": 39.683,
+      "end": 39.943,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requirements",
+      "start": 39.983,
+      "end": 40.583999999999996,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "before",
+      "start": 40.665,
+      "end": 40.964999999999996,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "picking",
+      "start": 41.025,
+      "end": 41.326,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "any",
+      "start": 41.406,
+      "end": 41.547,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "servers.",
+      "start": 41.607,
+      "end": 42.048,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "In",
+      "start": 42.689,
+      "end": 42.769,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Part",
+      "start": 42.809,
+      "end": 43.37,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "3,",
+      "start": 43.39,
+      "end": 43.431,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "we'll",
+      "start": 43.771,
+      "end": 43.932,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "estimate",
+      "start": 44.032,
+      "end": 44.433,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "traffic",
+      "start": 44.513,
+      "end": 45.034,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 45.114,
+      "end": 45.214,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "storage.",
+      "start": 45.274,
+      "end": 45.754999999999995,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Follow",
+      "start": 46.437,
+      "end": 46.778,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "RITRIX",
+      "start": 46.958,
+      "end": 47.78,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "for",
+      "start": 47.82,
+      "end": 47.94,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Part",
+      "start": 47.98,
+      "end": 48.201,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "3.",
+      "start": 48.221,
+      "end": 48.281,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.019999999999999997,
+      "end": 1.042,
+      "lines": [
+        "Your client says,"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 1.123,
+      "end": 2.3850000000000002,
+      "lines": [
+        "Make the app fast."
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 2.766,
+      "end": 4.309,
+      "lines": [
+        "But how fast is fast?"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 4.67,
+      "end": 6.113,
+      "lines": [
+        "Welcome to Part 2 of our"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 6.133,
+      "end": 7.5760000000000005,
+      "lines": [
+        "System Design series:"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 7.917,
+      "end": 9.34,
+      "lines": [
+        "turning requests into requirements."
+      ],
+      "keywords": [
+        "requests",
+        "requirements"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 10.666,
+      "end": 12.1,
+      "lines": [
+        "Take our food delivery app."
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 12.804,
+      "end": 14.293999999999999,
+      "lines": [
+        "Users need to place an order"
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 14.295000000000002,
+      "end": 15.059999999999999,
+      "lines": [
+        "and get a confirmation."
+      ],
+      "keywords": [
+        "confirmation"
+      ],
+      "sceneIndex": 1
+    },
+    {
+      "start": 16.085,
+      "end": 17.580000000000002,
+      "lines": [
+        "These are functional requirements."
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 18.825,
+      "end": 19.794,
+      "lines": [
+        "They also need to"
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 19.814,
+      "end": 20.66,
+      "lines": [
+        "track their delivery."
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 21.463,
+      "end": 23.517000000000003,
+      "lines": [
+        "Functional requirements tell us what the"
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 23.537000000000003,
+      "end": 24.18,
+      "lines": [
+        "app must do."
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 25.146,
+      "end": 27.452,
+      "lines": [
+        "Now, how fast should checkout confirm?"
+      ],
+      "keywords": [
+        "checkout"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 27.994,
+      "end": 29.699,
+      "lines": [
+        "Say ninety nine percent of valid"
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 29.719,
+      "end": 31.905,
+      "lines": [
+        "checkouts confirm within two seconds."
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 33.022,
+      "end": 34.608,
+      "lines": [
+        "That measurable target is"
+      ],
+      "keywords": [],
+      "sceneIndex": 4
+    },
+    {
+      "start": 34.628,
+      "end": 36.354,
+      "lines": [
+        "a non functional requirement:"
+      ],
+      "keywords": [],
+      "sceneIndex": 4
+    },
+    {
+      "start": 36.756,
+      "end": 38.14,
+      "lines": [
+        "how well the app must work."
+      ],
+      "keywords": [],
+      "sceneIndex": 4
+    },
+    {
+      "start": 39.080999999999996,
+      "end": 40.964999999999996,
+      "lines": [
+        "Define clear requirements before"
+      ],
+      "keywords": [
+        "requirements"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 40.985,
+      "end": 42.168,
+      "lines": [
+        "picking any servers."
+      ],
+      "keywords": [
+        "servers"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 42.649,
+      "end": 43.550999999999995,
+      "lines": [
+        "In Part 3,"
+      ],
+      "keywords": [],
+      "sceneIndex": 5
+    },
+    {
+      "start": 43.731,
+      "end": 45.87499999999999,
+      "lines": [
+        "we'll estimate traffic and storage."
+      ],
+      "keywords": [
+        "traffic"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 46.397,
+      "end": 48.400999999999996,
+      "lines": [
+        "Follow RITRIX for Part 3."
+      ],
+      "keywords": [],
+      "sceneIndex": 5
+    }
+  ],
+  "alignment": "Configured ASR word timestamps mapped to the approved narration input",
+  "narrationPacing": {
+    "targetWordsPerMinute": {
+      "minimum": 125,
+      "maximum": 140
+    },
+    "measuredWordsPerMinute": 136.9,
+    "sentencePauseMs": null,
+    "sentencePauseStrategy": null,
+    "conceptPauseMs": null,
+    "providerGeneratedAtSpeed": null,
+    "measuredDurationSeconds": 48.66375
+  },
+  "wordAlignment": {
+    "scriptWords": 111,
+    "exactASRMatches": 111,
+    "interpolatedASRReplacements": 0,
+    "asrTranscript": "Your client says, make the app fast. But how fast is fast? Welcome to part two of our system design series, turning requests into requirements. Take our food delivery app. Users need to place an order and get a confirmation. These are functional requirements. They also need to track their delivery. Functional requirements tell us what the app must do. Now, how fast should checkout confirm? confirm. Say 99% of valid checkouts confirm within 2 seconds. That measurable target is a non-functional requirement. How well the app must work? Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RIT-RIX for Part 3."
+  }
+}

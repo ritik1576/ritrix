@@ -1,0 +1,24 @@
+{
+  "referenceFile": "ElevenLabs_2026-11-25T06_59_16_Lyan - Female Genuine Casual Ads_pvc_s50_sim100_v4.mp3",
+  "referenceSha256": "475b5baa4b075c11f01298269d21e810f02246345ca81ebe8935cf0a515c004e",
+  "rootAudioDurationSeconds": 30.511,
+  "rootTranscriptSource": "VoiceStudio local Whisper ASR; transcript agrees with the timed caption strings in the .filters sidecar",
+  "sidecar": "The .filters file is a timed FFmpeg drawtext filter graph with captions for the full MP3, not a plain transcript. The saved profile transcript is a prefix of this full caption text.",
+  "profile": {
+    "id": "2354abd1",
+    "name": "Lyan (approved sample, clean reference)",
+    "referencePath": "2354abd1.wav",
+    "referenceDurationSeconds": 15.76,
+    "seed": null,
+    "storedTranscriptMatchesRootPrefix": true,
+    "profileAudioASR": "The only thing left to do is inform other people, like your boss and colleagues around you, about your Holy 90. This way, you protect it from external info.",
+    "profileTranscriptTail": "...external influence.",
+    "audioSourceMatch": "Not verified. The profile stores a shorter WAV, not the full root MP3; sampled waveform correlation to the decoded root audio is low. This could be a separate take or processed excerpt; provenance is unresolved.",
+    "verifiedOwnVoice": false,
+    "consentBasis": "empty",
+    "consentRecordedAt": null,
+    "consentAttestedAt": null
+  },
+  "rightsForPublishedUse": "Unconfirmed. No in-app ownership verification or consent attestation is present. Samples are private evaluation only; do not publish until rights are documented.",
+  "productionProfileModified": false
+}

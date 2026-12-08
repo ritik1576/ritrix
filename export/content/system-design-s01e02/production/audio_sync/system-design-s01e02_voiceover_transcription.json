@@ -1,0 +1,791 @@
+{
+  "task": "transcribe",
+  "language": "en",
+  "duration": 48.3,
+  "text": "Your client says, make the app fast. But how fast is fast? Welcome to part two of our system design series, turning requests into requirements. Take our food delivery app. Users need to place an order and get a confirmation. These are functional requirements. They also need to track their delivery. Functional requirements tell us what the app must do. Now, how fast should checkout confirm? confirm. Say 99% of valid checkouts confirm within 2 seconds. That measurable target is a non-functional requirement. How well the app must work? Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RIT-RIX for Part 3.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.061,
+      "end": 1.98,
+      "text": " Your client says, make the app fast.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.806,
+      "end": 3.88,
+      "text": " But how fast is fast?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 4.723,
+      "end": 7.22,
+      "text": " Welcome to part two of our system design series,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.945,
+      "end": 9.4,
+      "text": " turning requests into requirements.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.706,
+      "end": 11.98,
+      "text": " Take our food delivery app.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 12.844,
+      "end": 14.94,
+      "text": " Users need to place an order and get a confirmation.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 16.125,
+      "end": 17.46,
+      "text": " These are functional requirements.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 18.865,
+      "end": 20.54,
+      "text": " They also need to track their delivery.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 8,
+      "seek": 0,
+      "start": 21.503,
+      "end": 24.06,
+      "text": " Functional requirements tell us what the app must do.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 9,
+      "seek": 0,
+      "start": 25.185,
+      "end": 26.94,
+      "text": " Now, how fast should checkout confirm?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 10,
+      "seek": 0,
+      "start": 26.94,
+      "end": 27.342,
+      "text": " confirm.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 11,
+      "seek": 0,
+      "start": 28.024,
+      "end": 31.719,
+      "text": "Say 99% of valid checkouts confirm within 2 seconds.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 12,
+      "seek": 0,
+      "start": 33.062,
+      "end": 36.234,
+      "text": " That measurable target is a non-functional requirement.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 13,
+      "seek": 0,
+      "start": 36.796,
+      "end": 38.02,
+      "text": "How well the app must work?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 14,
+      "seek": 0,
+      "start": 39.141,
+      "end": 42.051,
+      "text": " Define clear requirements before picking any servers.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 15,
+      "seek": 0,
+      "start": 42.693,
+      "end": 44.66,
+      "text": "In Part 3, we'll estimate traffic",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 16,
+      "seek": 0,
+      "start": 45.102,
+      "end": 45.746,
+      "text": " and storage.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 17,
+      "seek": 0,
+      "start": 46.43,
+      "end": 48.3,
+      "text": "Follow RIT-RIX for Part 3.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 0.0,
+      "no_speech_prob": 0.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Your",
+      "start": 0.061,
+      "end": 0.202
+    },
+    {
+      "word": "client",
+      "start": 0.242,
+      "end": 0.626
+    },
+    {
+      "word": "says,",
+      "start": 0.667,
+      "end": 0.95
+    },
+    {
+      "word": "make",
+      "start": 1.172,
+      "end": 1.374
+    },
+    {
+      "word": "the",
+      "start": 1.414,
+      "end": 1.515
+    },
+    {
+      "word": "app",
+      "start": 1.637,
+      "end": 1.798
+    },
+    {
+      "word": "fast.",
+      "start": 1.839,
+      "end": 1.98
+    },
+    {
+      "word": "But",
+      "start": 2.806,
+      "end": 2.928
+    },
+    {
+      "word": "how",
+      "start": 2.968,
+      "end": 3.131
+    },
+    {
+      "word": "fast",
+      "start": 3.232,
+      "end": 3.576
+    },
+    {
+      "word": "is",
+      "start": 3.637,
+      "end": 3.718
+    },
+    {
+      "word": "fast?",
+      "start": 3.758,
+      "end": 3.88
+    },
+    {
+      "word": "Welcome",
+      "start": 4.723,
+      "end": 5.126
+    },
+    {
+      "word": "to",
+      "start": 5.186,
+      "end": 5.267
+    },
+    {
+      "word": "part",
+      "start": 5.307,
+      "end": 5.549
+    },
+    {
+      "word": "two",
+      "start": 5.629,
+      "end": 5.851
+    },
+    {
+      "word": "of",
+      "start": 5.891,
+      "end": 5.951
+    },
+    {
+      "word": "our",
+      "start": 6.012,
+      "end": 6.112
+    },
+    {
+      "word": "system",
+      "start": 6.173,
+      "end": 6.535
+    },
+    {
+      "word": "design",
+      "start": 6.576,
+      "end": 7.019
+    },
+    {
+      "word": "series,",
+      "start": 7.039,
+      "end": 7.22
+    },
+    {
+      "word": "turning",
+      "start": 7.945,
+      "end": 8.268
+    },
+    {
+      "word": "requests",
+      "start": 8.329,
+      "end": 8.834
+    },
+    {
+      "word": "into",
+      "start": 8.874,
+      "end": 9.036
+    },
+    {
+      "word": "requirements.",
+      "start": 9.056,
+      "end": 9.4
+    },
+    {
+      "word": "Take",
+      "start": 10.706,
+      "end": 10.929
+    },
+    {
+      "word": "our",
+      "start": 10.989,
+      "end": 11.111
+    },
+    {
+      "word": "food",
+      "start": 11.191,
+      "end": 11.454
+    },
+    {
+      "word": "delivery",
+      "start": 11.495,
+      "end": 11.879
+    },
+    {
+      "word": "app.",
+      "start": 11.899,
+      "end": 11.98
+    },
+    {
+      "word": "Users",
+      "start": 12.844,
+      "end": 13.146
+    },
+    {
+      "word": "need",
+      "start": 13.207,
+      "end": 13.368
+    },
+    {
+      "word": "to",
+      "start": 13.408,
+      "end": 13.469
+    },
+    {
+      "word": "place",
+      "start": 13.509,
+      "end": 13.751
+    },
+    {
+      "word": "an",
+      "start": 13.791,
+      "end": 13.852
+    },
+    {
+      "word": "order",
+      "start": 13.952,
+      "end": 14.174
+    },
+    {
+      "word": "and",
+      "start": 14.335,
+      "end": 14.416
+    },
+    {
+      "word": "get",
+      "start": 14.456,
+      "end": 14.577
+    },
+    {
+      "word": "a",
+      "start": 14.618,
+      "end": 14.638
+    },
+    {
+      "word": "confirmation.",
+      "start": 14.678,
+      "end": 14.94
+    },
+    {
+      "word": "These",
+      "start": 16.125,
+      "end": 16.51
+    },
+    {
+      "word": "are",
+      "start": 16.611,
+      "end": 16.712
+    },
+    {
+      "word": "functional",
+      "start": 16.793,
+      "end": 17.177
+    },
+    {
+      "word": "requirements.",
+      "start": 17.197,
+      "end": 17.46
+    },
+    {
+      "word": "They",
+      "start": 18.865,
+      "end": 19.007
+    },
+    {
+      "word": "also",
+      "start": 19.107,
+      "end": 19.41
+    },
+    {
+      "word": "need",
+      "start": 19.471,
+      "end": 19.672
+    },
+    {
+      "word": "to",
+      "start": 19.693,
+      "end": 19.793
+    },
+    {
+      "word": "track",
+      "start": 19.854,
+      "end": 20.157
+    },
+    {
+      "word": "their",
+      "start": 20.197,
+      "end": 20.338
+    },
+    {
+      "word": "delivery.",
+      "start": 20.358,
+      "end": 20.54
+    },
+    {
+      "word": "Functional",
+      "start": 21.503,
+      "end": 21.966
+    },
+    {
+      "word": "requirements",
+      "start": 22.026,
+      "end": 22.65
+    },
+    {
+      "word": "tell",
+      "start": 22.791,
+      "end": 22.993
+    },
+    {
+      "word": "us",
+      "start": 23.053,
+      "end": 23.134
+    },
+    {
+      "word": "what",
+      "start": 23.194,
+      "end": 23.315
+    },
+    {
+      "word": "the",
+      "start": 23.355,
+      "end": 23.456
+    },
+    {
+      "word": "app",
+      "start": 23.577,
+      "end": 23.718
+    },
+    {
+      "word": "must",
+      "start": 23.758,
+      "end": 23.959
+    },
+    {
+      "word": "do.",
+      "start": 24.0,
+      "end": 24.06
+    },
+    {
+      "word": "Now,",
+      "start": 25.185,
+      "end": 25.427
+    },
+    {
+      "word": "how",
+      "start": 25.649,
+      "end": 25.79
+    },
+    {
+      "word": "fast",
+      "start": 25.871,
+      "end": 26.193
+    },
+    {
+      "word": "should",
+      "start": 26.234,
+      "end": 26.415
+    },
+    {
+      "word": "checkout",
+      "start": 26.456,
+      "end": 26.758
+    },
+    {
+      "word": "confirm?",
+      "start": 26.779,
+      "end": 26.94
+    },
+    {
+      "word": "confirm.",
+      "start": 26.94,
+      "end": 27.342
+    },
+    {
+      "word": "Say",
+      "start": 28.024,
+      "end": 28.245
+    },
+    {
+      "word": "99%",
+      "start": 28.265,
+      "end": 28.888
+    },
+    {
+      "word": "of",
+      "start": 29.29,
+      "end": 29.33
+    },
+    {
+      "word": "valid",
+      "start": 29.39,
+      "end": 29.711
+    },
+    {
+      "word": "checkouts",
+      "start": 29.771,
+      "end": 30.294
+    },
+    {
+      "word": "confirm",
+      "start": 30.595,
+      "end": 31.097
+    },
+    {
+      "word": "within",
+      "start": 31.137,
+      "end": 31.398
+    },
+    {
+      "word": "2",
+      "start": 31.418,
+      "end": 31.438
+    },
+    {
+      "word": "seconds.",
+      "start": 31.458,
+      "end": 31.719
+    },
+    {
+      "word": "That",
+      "start": 33.062,
+      "end": 33.263
+    },
+    {
+      "word": "measurable",
+      "start": 33.364,
+      "end": 33.845
+    },
+    {
+      "word": "target",
+      "start": 33.905,
+      "end": 34.287
+    },
+    {
+      "word": "is",
+      "start": 34.528,
+      "end": 34.628
+    },
+    {
+      "word": "a",
+      "start": 34.668,
+      "end": 34.708
+    },
+    {
+      "word": "non-functional",
+      "start": 34.789,
+      "end": 35.611
+    },
+    {
+      "word": "requirement.",
+      "start": 35.652,
+      "end": 36.234
+    },
+    {
+      "word": "How",
+      "start": 36.796,
+      "end": 36.976
+    },
+    {
+      "word": "well",
+      "start": 37.016,
+      "end": 37.217
+    },
+    {
+      "word": "the",
+      "start": 37.257,
+      "end": 37.338
+    },
+    {
+      "word": "app",
+      "start": 37.478,
+      "end": 37.619
+    },
+    {
+      "word": "must",
+      "start": 37.659,
+      "end": 37.859
+    },
+    {
+      "word": "work?",
+      "start": 37.92,
+      "end": 38.02
+    },
+    {
+      "word": "Define",
+      "start": 39.141,
+      "end": 39.603
+    },
+    {
+      "word": "clear",
+      "start": 39.683,
+      "end": 39.944
+    },
+    {
+      "word": "requirements",
+      "start": 40.004,
+      "end": 40.586
+    },
+    {
+      "word": "before",
+      "start": 40.667,
+      "end": 40.968
+    },
+    {
+      "word": "picking",
+      "start": 41.028,
+      "end": 41.329
+    },
+    {
+      "word": "any",
+      "start": 41.409,
+      "end": 41.55
+    },
+    {
+      "word": "servers.",
+      "start": 41.61,
+      "end": 42.051
+    },
+    {
+      "word": "In",
+      "start": 42.693,
+      "end": 42.774
+    },
+    {
+      "word": "Part",
+      "start": 42.814,
+      "end": 43.376
+    },
+    {
+      "word": "3,",
+      "start": 43.396,
+      "end": 43.436
+    },
+    {
+      "word": "we'll",
+      "start": 43.777,
+      "end": 43.938
+    },
+    {
+      "word": "estimate",
+      "start": 44.038,
+      "end": 44.419
+    },
+    {
+      "word": "traffic",
+      "start": 44.439,
+      "end": 44.66
+    },
+    {
+      "word": "and",
+      "start": 45.102,
+      "end": 45.203
+    },
+    {
+      "word": "storage.",
+      "start": 45.263,
+      "end": 45.746
+    },
+    {
+      "word": "Follow",
+      "start": 46.43,
+      "end": 46.771
+    },
+    {
+      "word": "RIT-RIX",
+      "start": 46.952,
+      "end": 47.777
+    },
+    {
+      "word": "for",
+      "start": 47.817,
+      "end": 47.938
+    },
+    {
+      "word": "Part",
+      "start": 47.978,
+      "end": 48.219
+    },
+    {
+      "word": "3.",
+      "start": 48.26,
+      "end": 48.3
+    }
+  ],
+  "sceneRefinements": [
+    {
+      "sceneIndex": 0,
+      "transcript": "Your client says, make the app fast. But how fast is fast? Welcome to Part 2 of our System Design series, turning requests into requirements.",
+      "exactMatches": 25,
+      "wordCount": 25
+    },
+    {
+      "sceneIndex": 3,
+      "transcript": "Now, how fast should checkout confirm? Say ninety-nine percent of valid checkouts confirm within two seconds.",
+      "exactMatches": 17,
+      "wordCount": 17
+    },
+    {
+      "sceneIndex": 5,
+      "transcript": "Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RITRIX for Part 3.",
+      "exactMatches": 20,
+      "wordCount": 20
+    }
+  ]
+}

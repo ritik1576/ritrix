@@ -1,0 +1,62 @@
+{
+  "af_heart": {
+    "durationSec": 56.986,
+    "wpm": 130.56,
+    "rawRmsDbfs": -22.03,
+    "rawPeakDbfs": -1.9,
+    "noiseFloor5thPctDbfs": -77.97,
+    "quietHum60HzExcessDb": 0.91,
+    "maxSampleDiff": 0.7575,
+    "sharpDiffOver0_20Count": 6840,
+    "exactSilenceJoins": 0,
+    "clippedSamples": 0,
+    "masteredLufs": -16.34,
+    "masteredTruePeakDbtp": -1.5,
+    "asrText": "a food delivery customer orders during dinner rush. The phone sends a checkout request to the backend. The service checks restaurant availability and total, then requests payment. After payment, PostgreSQL stores the order and sends confirmation to the phone. Payment succeeds, but the reply is delayed. They retry. An idempotency key gives each checkout attempt a unique identifier. If the request repeats, the payment service returns the original result instead of creating a duplicate charge. This keeps retries safe. A queue keeps later delivery updates moving during peak traffic. Redespeeds frequent menu reads. PostgreSQL stores durable orders. Measure checkout response time as an SLI. Set an SLO for how quickly most valid requests should receive confirmation. These targets make reliability testable before architecture choices."
+  },
+  "af_bella": {
+    "durationSec": 59.196,
+    "wpm": 125.68,
+    "rawRmsDbfs": -21.82,
+    "rawPeakDbfs": -1.99,
+    "noiseFloor5thPctDbfs": -78.61,
+    "quietHum60HzExcessDb": -0.47,
+    "maxSampleDiff": 0.7161,
+    "sharpDiffOver0_20Count": 4170,
+    "exactSilenceJoins": 0,
+    "clippedSamples": 0,
+    "masteredLufs": -16.43,
+    "masteredTruePeakDbtp": -1.5,
+    "asrText": "A food delivery customer orders during dinner rush. The phone sends a checkout request to the backend. The service checks restaurant availability and total, then requests payment. After payment, PostgreSQL stores the order and sends confirmation to the phone. Payment succeeds, but the reply is delayed. They retry. An idempotency key gives each checkout attempt a unique identifier. If the request repeats, the payment service returns the original result instead of creating a duplicate charge. This keeps retries safe. A queue keeps later delivery updates moving during peak traffic. Reduce speeds frequent menu reads. PostgreSQL stores durable orders. Measure checkout response time as an SLI. Set an SLO for how quickly most valid requests should receive confirmation. These targets make reliability testable before architecture choices."
+  },
+  "af_nicole": {
+    "durationSec": 89.926,
+    "wpm": 82.73,
+    "rawRmsDbfs": -23.42,
+    "rawPeakDbfs": -2.08,
+    "noiseFloor5thPctDbfs": -78.73,
+    "quietHum60HzExcessDb": -2.9,
+    "maxSampleDiff": 0.6687,
+    "sharpDiffOver0_20Count": 5533,
+    "exactSilenceJoins": 0,
+    "clippedSamples": 0,
+    "masteredLufs": -17.69,
+    "masteredTruePeakDbtp": -1.5,
+    "asrText": "A food delivery customer orders during dinner rush. The phone sends a checkout request to the backend. The service checks restaurant availability and total, then requests payment. After payment, PostgreSQL stores the order and sends confirmation to the phone. succeeds, but the reply is delayed. They retry. An idempotency key gives each checkout attempt a unique identifier. If the request repeats, the payment service returns the original result instead of creating a duplicate charge. This keeps retries safe. A queue keeps later delivery updates moving during peak traffic. RIDI speeds frequent menu reads. PostgreSQL stores durable orders. Measure checkout response time as an SLI. Set an SLO for how quickly most valid requests should receive confirmation. These targets make reliability testable before architecture choices."
+  },
+  "bf_emma": {
+    "durationSec": 52.434,
+    "wpm": 141.89,
+    "rawRmsDbfs": -21.44,
+    "rawPeakDbfs": -1.94,
+    "noiseFloor5thPctDbfs": -82.0,
+    "quietHum60HzExcessDb": -0.03,
+    "maxSampleDiff": 0.7786,
+    "sharpDiffOver0_20Count": 9686,
+    "exactSilenceJoins": 0,
+    "clippedSamples": 0,
+    "masteredLufs": -16.49,
+    "masteredTruePeakDbtp": -1.5,
+    "asrText": "A food delivery customer orders during dinner rush. The phone sends a checkout request to the back end. The service checks restaurant availability and total, then requests payment. After payment, PostgreSQL stores the order and sends confirmation to the phone. Payment succeeds but the reply is delayed. They retry. An idempotency key gives each checkout attempt a unique identifier. If the request repeats, the payment service returns the original result instead of creating a duplicate charge. This keeps retries safe. A queue keeps later delivery updates moving during peak traffic. Redespeeds frequent menu reads. PostgreSQL stores durable orders. Measure checkout response time as an SLI. Set an SLO for how quickly most valid requests should receive confirmation. These targets make reliability testable before architecture choices."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "system-design-s01e03",
+  "title": "Estimate Traffic, Storage, and Growth",
+  "format": "vertical educational short-form video",
+  "duration_seconds": 54.07,
+  "frame_rate": 30,
+  "resolution": "1080x1920",
+  "duration_is_estimate": true,
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 8.51,
+      "scene": "Opening hook",
+      "heading": "Survive dinner rush?",
+      "annotation": "Estimate traffic and storage early.",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Will your food delivery app survive dinner rush? Welcome to Part 3 of System Design: estimating traffic and storage.",
+      "subtitle": "Will your food delivery app survive dinner rush? Welcome to Part 3 of System Design: estimating traffic and storage.",
+      "claim_ids": [
+        "back-of-envelope"
+      ],
+      "source_ids": [
+        "curriculum-s01e03"
+      ],
+      "key_terms": [
+        "dinner rush",
+        "Part 3",
+        "traffic",
+        "storage"
+      ]
+    },
+    {
+      "start": 8.51,
+      "end": 16.57,
+      "scene": "Daily orders assumption",
+      "heading": "Illustrative assumption.",
+      "annotation": "100K users × 2 orders/day",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "Assume one hundred thousand daily ordering users place two orders each. That's two hundred thousand orders per day.",
+      "subtitle": "Assume one hundred thousand daily ordering users place two orders each. That's two hundred thousand orders per day.",
+      "claim_ids": [
+        "back-of-envelope"
+      ],
+      "source_ids": [
+        "curriculum-s01e03"
+      ],
+      "key_terms": [
+        "100K users",
+        "200K orders/day"
+      ]
+    },
+    {
+      "start": 16.57,
+      "end": 26.42,
+      "scene": "Average vs peak order rate",
+      "heading": "Average vs. peak.",
+      "annotation": "Order rate ≠ total API requests",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "That averages about two point three orders per second, and with a five-times peak, roughly twelve orders per second—plus more API calls.",
+      "subtitle": "That averages about two point three orders per second, and with a five-times peak, roughly twelve orders per second—plus more API calls.",
+      "claim_ids": [
+        "back-of-envelope"
+      ],
+      "source_ids": [
+        "curriculum-s01e03"
+      ],
+      "key_terms": [
+        "2.3/sec",
+        "12/sec",
+        "API calls"
+      ]
+    },
+    {
+      "start": 26.42,
+      "end": 38.06,
+      "scene": "Raw storage growth",
+      "heading": "Raw order storage.",
+      "annotation": "Excludes indexes, replicas, backups, logs",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "At two kilobytes per order, raw order data grows four hundred megabytes a day, or about one hundred fifty gigabytes a year, before indexes and logs.",
+      "subtitle": "At two kilobytes per order, raw order data grows four hundred megabytes a day, or about one hundred fifty gigabytes a year, before indexes and logs.",
+      "claim_ids": [
+        "back-of-envelope"
+      ],
+      "source_ids": [
+        "curriculum-s01e03"
+      ],
+      "key_terms": [
+        "400 MB/day",
+        "150 GB/year",
+        "raw"
+      ]
+    },
+    {
+      "start": 38.06,
+      "end": 44.06,
+      "scene": "Plan for peak demand and growth",
+      "heading": "Plan for peak demand and growth.",
+      "annotation": "Estimates guide planning",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "These estimates guide capacity planning, while load testing and monitoring reveal actual bottlenecks.",
+      "subtitle": "These estimates guide capacity planning, while load testing and monitoring reveal actual bottlenecks.",
+      "claim_ids": [
+        "back-of-envelope"
+      ],
+      "source_ids": [
+        "curriculum-s01e03"
+      ],
+      "key_terms": [
+        "capacity planning",
+        "load testing",
+        "monitoring"
+      ]
+    },
+    {
+      "start": 44.06,
+      "end": 51.67,
+      "scene": "Takeaway, Part 4 teaser & Follow CTA",
+      "heading": "Estimate before building.",
+      "annotation": "Next: Part 4 — Client-Server & API",
+      "camera": "Use a safe frame with existing objects, labels, and paths fully visible.",
+      "voiceover": "In Part 4, we'll design our app's API. Save this video and follow for the next part.",
+      "subtitle": "In Part 4, we'll design our app's API. Save this video and follow for the next part.",
+      "claim_ids": [
+        "back-of-envelope"
+      ],
+      "source_ids": [
+        "curriculum-s01e03"
+      ],
+      "key_terms": [
+        "Part 4",
+        "API",
+        "Save",
+        "Follow"
+      ]
+    }
+  ]
+}

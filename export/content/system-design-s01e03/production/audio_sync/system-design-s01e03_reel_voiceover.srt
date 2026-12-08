@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:01,249
+Will your food delivery
+
+2
+00:00:01,311 --> 00:00:02,540
+app survive dinner rush?
+
+3
+00:00:03,322 --> 00:00:04,667
+Welcome to Part 3
+
+4
+00:00:04,687 --> 00:00:05,791
+of System Design:
+
+5
+00:00:06,254 --> 00:00:07,900
+estimating traffic and storage.
+
+6
+00:00:09,183 --> 00:00:11,650
+Assume one hundred thousand daily ordering
+
+7
+00:00:11,670 --> 00:00:13,817
+users place two orders each.
+
+8
+00:00:14,399 --> 00:00:15,382
+That's two hundred thousand
+
+9
+00:00:15,402 --> 00:00:15,682
+orders per day.
+
+10
+00:00:17,520 --> 00:00:19,625
+That averages about two point three
+
+11
+00:00:19,645 --> 00:00:20,727
+orders per second,
+
+12
+00:00:21,068 --> 00:00:22,771
+and with a five times peak,
+
+13
+00:00:23,072 --> 00:00:25,638
+roughly twelve orders per second plus
+
+14
+00:00:25,658 --> 00:00:26,760
+more API calls.
+
+15
+00:00:28,144 --> 00:00:29,827
+At two kilobytes per order,
+
+16
+00:00:30,228 --> 00:00:32,493
+raw order data grows four hundred
+
+17
+00:00:32,513 --> 00:00:33,495
+megabytes a day,
+
+18
+00:00:34,016 --> 00:00:34,998
+or about one hundred
+
+19
+00:00:35,018 --> 00:00:36,400
+fifty gigabytes a year,
+
+20
+00:00:36,701 --> 00:00:38,124
+before indexes and logs.
+
+21
+00:00:39,492 --> 00:00:41,818
+These estimates guide capacity planning,
+
+22
+00:00:41,838 --> 00:00:43,626
+while load testing and
+
+23
+00:00:43,646 --> 00:00:46,400
+monitoring reveal actual bottlenecks.
+
+24
+00:00:47,322 --> 00:00:48,224
+In Part 4,
+
+25
+00:00:48,385 --> 00:00:50,391
+we'll design our app's API.
+
+26
+00:00:50,914 --> 00:00:52,479
+Save this video and follow for
+
+27
+00:00:52,499 --> 00:00:53,080
+the next part.

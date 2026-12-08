@@ -1,0 +1,99 @@
+1
+00:00:00,020 --> 00:00:01,042
+Your client says,
+
+2
+00:00:01,123 --> 00:00:02,385
+Make the app fast.
+
+3
+00:00:02,766 --> 00:00:04,309
+But how fast is fast?
+
+4
+00:00:04,670 --> 00:00:06,113
+Welcome to Part 2 of our
+
+5
+00:00:06,133 --> 00:00:07,576
+System Design series:
+
+6
+00:00:07,917 --> 00:00:09,340
+turning requests into requirements.
+
+7
+00:00:10,666 --> 00:00:12,100
+Take our food delivery app.
+
+8
+00:00:12,804 --> 00:00:14,294
+Users need to place an order
+
+9
+00:00:14,295 --> 00:00:15,060
+and get a confirmation.
+
+10
+00:00:16,085 --> 00:00:17,580
+These are functional requirements.
+
+11
+00:00:18,825 --> 00:00:19,794
+They also need to
+
+12
+00:00:19,814 --> 00:00:20,660
+track their delivery.
+
+13
+00:00:21,463 --> 00:00:23,517
+Functional requirements tell us what the
+
+14
+00:00:23,537 --> 00:00:24,180
+app must do.
+
+15
+00:00:25,146 --> 00:00:27,452
+Now, how fast should checkout confirm?
+
+16
+00:00:27,994 --> 00:00:29,699
+Say ninety nine percent of valid
+
+17
+00:00:29,719 --> 00:00:31,905
+checkouts confirm within two seconds.
+
+18
+00:00:33,022 --> 00:00:34,608
+That measurable target is
+
+19
+00:00:34,628 --> 00:00:36,354
+a non functional requirement:
+
+20
+00:00:36,756 --> 00:00:38,140
+how well the app must work.
+
+21
+00:00:39,081 --> 00:00:40,965
+Define clear requirements before
+
+22
+00:00:40,985 --> 00:00:42,168
+picking any servers.
+
+23
+00:00:42,649 --> 00:00:43,551
+In Part 3,
+
+24
+00:00:43,731 --> 00:00:45,875
+we'll estimate traffic and storage.
+
+25
+00:00:46,397 --> 00:00:48,401
+Follow RITRIX for Part 3.

@@ -8,17 +8,38 @@ Use the same clear language in Instagram captions and LinkedIn writing. Instagra
 
 ## Required educational Reel structure
 
-Every Reel includes:
+Apply this structure to Episode 02 and all future educational series:
 
-1. A short, topic-specific hook.
-2. A brief spoken and visual series/part introduction near the beginning.
-3. A practical explanation with one clear learning goal.
-4. Visual demonstrations that change with the explanation.
-5. A plain-language takeaway.
-6. A specific teaser for the next part.
-7. One natural call to action.
+### Opening
 
-Rotate relevant calls to action among follow, like, save and comment. Choose one that suits the episode; do not stack engagement requests. Let the script set the length. Never accelerate speech or cut a necessary explanation to hit a fixed duration.
+- Start with an interesting question, relatable problem, or practical scenario.
+- Immediately introduce the series name and part number.
+- Mention the topic being covered.
+- Include both spoken and visual episode identification.
+- Keep the introduction short and avoid lengthy greetings.
+- Example: *"Your client says, 'Make the app fast.' But how fast is fast? Welcome to Part 2 of our System Design series."*
+
+### Main explanation
+
+- Use simple, everyday English.
+- Sound like a developer explaining a concept to another developer.
+- Use short sentences and practical examples.
+- Avoid robotic delivery, textbook language, and generic AI-generated phrases.
+- Keep the narration engaging without rushing, with visual demonstrations that change with the explanation.
+- Target 35–50 seconds where appropriate, without accelerating speech or cutting a necessary explanation to hit a fixed duration.
+
+### Ending
+
+- Every Reel must include a short plain-language takeaway, a specific next-part teaser, and one natural call to action.
+- Example: *"In the next part, we'll learn how to estimate traffic and storage. Follow for Part 3."*
+- Rotate relevant `follow`, `save`, `like`, and `comment` CTAs across episodes. Do not repeat the exact same ending in every video or request all engagement actions at once.
+- Synchronize the CTA and next-part teaser with the actual narration and corresponding visual elements.
+
+## Pinned narration voice and audio standard
+
+- **Primary voice:** Kokoro `af_heart` (`mlx-audio` / `mlx-community/Kokoro-82M-bf16`, Apache 2.0 upstream license, human-listening approved); `af_bella` is the approved alternative.
+- **Delivery:** Continuous narration with natural pauses, clear technical pronunciation, and target pace of ~125–140 WPM (`0.95` speed on `af_heart`).
+- **Mastering:** Avoid unnecessary application-level audio stitching, denoising, or aggressive filters. Normalize the complete narration once to approximately `-16 LUFS` with true peak at or below `-1 dBTP`.
 
 ## Review and production
 

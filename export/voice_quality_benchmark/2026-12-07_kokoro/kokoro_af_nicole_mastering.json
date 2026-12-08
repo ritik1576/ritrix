@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_quality_benchmark/2026-12-07_kokoro/kokoro_af_nicole_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_quality_benchmark/2026-12-07_kokoro/kokoro_af_nicole_mastered.wav",
+  "duration_seconds": 89.92554166666666,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 4.400350677503764,
+  "maximum_limiter_reduction_db": 5.460941095023806,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -21.721710420961745,
+    "true_peak_dbtp": -2.079635070035998,
+    "sample_peak_dbfs": -2.079635070035998
+  },
+  "after": {
+    "integrated_loudness_lufs": -17.68987601821665,
+    "true_peak_dbtp": -1.5000449350732306,
+    "sample_peak_dbfs": -3.1388804693896533
+  }
+}

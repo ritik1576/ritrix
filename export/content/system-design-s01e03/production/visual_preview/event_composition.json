@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "subtitleSafeBand": {
+    "x": 72,
+    "y": 1580,
+    "width": 936,
+    "height": 180
+  },
+  "sceneTransforms": [],
+  "revealTargets": [],
+  "journeyRoutes": [],
+  "trafficBursts": [],
+  "finalStage": {
+    "maskRegion": {
+      "x": 60,
+      "y": 360,
+      "width": 960,
+      "height": 1160
+    },
+    "takeaway": "Estimates guide capacity planning.",
+    "series": "System Design \u2014 From Zero to Scale",
+    "teaserTitle": "Part 4",
+    "teaser": "Client-server & API design",
+    "creator": "RITRIX \u00b7 @ritrrix"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_quality_benchmark/2026-12-07_kokoro/kokoro_af_bella_raw.wav",
+  "durationSeconds": 59.196333333333335,
+  "sampleRate": 24000,
+  "channels": 1,
+  "bitsPerSample": 16,
+  "peakDbfs": -1.9935794221181615,
+  "rmsDbfs": -21.82287017329167,
+  "exactSilenceRunsOverThreshold": [],
+  "clippedSampleCount": 0,
+  "silenceThresholdSeconds": 0.3
+}

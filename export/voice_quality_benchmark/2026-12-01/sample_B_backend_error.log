@@ -1,0 +1,14 @@
+  2026-12-04 12:56:36,778 INFO [omnivoice.subprocess_backend] [omnivoice] reaping idle sidecar (idle 304s ≥ 300s) to free its process/VRAM; next request respawns it
+2026-12-04 12:56:38,509 WARNING [omnivoice.model] OpenAI TTS generate exceeded 305s — stack of every GPU-pool worker at the moment it was abandoned. The deepest frame is where it was stuck; if that is inside the model rather than a data copy, this is a hang and not an under-provisioned machine (#1338):
+--- gpu-pool_0 (current pool) ---
+  File "~/Library/Application Support/VoiceStudio/runtime/project/backend/api/routers/openai_compat.py", line 1073, in generate
+    return _run_tts(backend, segment, kw)
+  File "~/Library/Application Support/VoiceStudio/runtime/project/backend/api/routers/openai_compat.py", line 594, in _run_tts
+    wav = backend.generate(text, **kw)
+  File "~/Library/Application Support/VoiceStudio/runtime/project/backend/services/subprocess_backend.py", line 873, in generate
+    return self._exchange(msg, deadline_text=text)
+  File "~/Library/Application Support/VoiceStudio/runtime/project/backend/services/subprocess_backend.py", line 1130, in _recv_with_timeout
+    return self._recv()
+2026-12-04 12:56:38,512 WARNING [omnivoice.model] OpenAI TTS generate exceeded 305s of EXECUTION time — abandoned the GPU-pool worker; it keeps running (and holding the device) until it finishes on its own (#730/#1190).
+2026-12-04 12:56:38,516 WARNING [omnivoice.openai_compat] OpenAI TTS failed (typed): OpenAI TTS generate ran for more than 305s of actual compute time and was abandoned — the backend is running, but this job was too heavy for the available compute. (Raise the compute-time budget in Settings → Performance & Device for very long single generations.)
+2026-12-04 12:56:38,536 ERROR [omnivoice.subprocess_backend] [omnivoice] sidecar exceeded recv timeout; killing

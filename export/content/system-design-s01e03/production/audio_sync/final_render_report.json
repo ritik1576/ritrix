@@ -1,0 +1,18 @@
+{
+  "audioTrackCount" : 1,
+  "compositionRules" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e03\/production\/visual_preview\/event_composition.json",
+  "durationSeconds" : 55.700000000000003,
+  "eventCount" : 12,
+  "eventSampleFrames" : [
+
+  ],
+  "eventTiming" : "animation_timeline.json",
+  "fps" : 30,
+  "frameCount" : 1671,
+  "height" : 1920,
+  "openingTest" : false,
+  "path" : "\/Users\/mindshine\/Desktop\/ritworkspace\/test\/export\/content\/system-design-s01e03\/production\/final\/system_design_s01e03_publishing.mp4",
+  "sceneTiming" : "system-design-s01e01_scene_timing.json",
+  "subtitleCueCount" : 27,
+  "width" : 1080
+}

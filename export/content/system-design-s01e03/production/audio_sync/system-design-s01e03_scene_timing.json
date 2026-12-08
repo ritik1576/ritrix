@@ -1,0 +1,1183 @@
+{
+  "title": "Estimate Traffic, Storage, and Growth",
+  "provider": "voicestudio",
+  "model": "mlx-audio",
+  "voiceId": "af_heart",
+  "language": "en",
+  "speed": 0.83,
+  "audioFile": "voiceover_normalized.wav",
+  "audioDuration": 53.29525,
+  "finalHoldSeconds": 2.4,
+  "videoDuration": 55.69525,
+  "frameRate": 30,
+  "resolution": "1080x1920",
+  "subtitleStyle": {
+    "fontSize": 38.0,
+    "maxLines": 2,
+    "maxPhraseWords": 6,
+    "minPhraseWords": 3,
+    "wrapCharacters": 42,
+    "fadeSeconds": 0.12
+  },
+  "sceneTimings": [
+    {
+      "sceneIndex": 0,
+      "scene": "Opening hook",
+      "start": 0.0,
+      "end": 9.222999999999999,
+      "narrationStart": 0.04,
+      "narrationEnd": 7.78,
+      "baselineStart": 0.0,
+      "baselineEnd": 8.51
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "Daily orders assumption",
+      "start": 9.222999999999999,
+      "end": 17.56,
+      "narrationStart": 9.222999999999999,
+      "narrationEnd": 15.562000000000001,
+      "baselineStart": 8.51,
+      "baselineEnd": 16.57
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "Average vs peak order rate",
+      "start": 17.56,
+      "end": 28.184,
+      "narrationStart": 17.56,
+      "narrationEnd": 26.64,
+      "baselineStart": 16.57,
+      "baselineEnd": 26.42
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Raw storage growth",
+      "start": 28.184,
+      "end": 39.532,
+      "narrationStart": 28.184,
+      "narrationEnd": 38.004000000000005,
+      "baselineStart": 26.42,
+      "baselineEnd": 38.06
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Plan for peak demand and growth",
+      "start": 39.532,
+      "end": 47.362,
+      "narrationStart": 39.532,
+      "narrationEnd": 46.28,
+      "baselineStart": 38.06,
+      "baselineEnd": 44.06
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "Takeaway, Part 4 teaser & Follow CTA",
+      "start": 47.362,
+      "end": 53.29525,
+      "narrationStart": 47.362,
+      "narrationEnd": 52.96,
+      "baselineStart": 44.06,
+      "baselineEnd": 51.67
+    }
+  ],
+  "wordTimings": [
+    {
+      "word": "Will",
+      "start": 0.04,
+      "end": 0.202,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "your",
+      "start": 0.222,
+      "end": 0.363,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "food",
+      "start": 0.444,
+      "end": 0.666,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "delivery",
+      "start": 0.706,
+      "end": 1.129,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 1.351,
+      "end": 1.533,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "survive",
+      "start": 1.573,
+      "end": 2.077,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "dinner",
+      "start": 2.097,
+      "end": 2.259,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "rush?",
+      "start": 2.279,
+      "end": 2.42,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Welcome",
+      "start": 3.362,
+      "end": 3.844,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "to",
+      "start": 3.944,
+      "end": 4.025,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Part",
+      "start": 4.065,
+      "end": 4.306,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "3",
+      "start": 4.406,
+      "end": 4.667,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "of",
+      "start": 4.727,
+      "end": 4.808,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "System",
+      "start": 4.868,
+      "end": 5.189,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Design:",
+      "start": 5.209,
+      "end": 5.671,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "estimating",
+      "start": 6.294,
+      "end": 6.796,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "traffic",
+      "start": 6.896,
+      "end": 7.419,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 7.539,
+      "end": 7.599,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "storage.",
+      "start": 7.619,
+      "end": 7.78,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Assume",
+      "start": 9.222999999999999,
+      "end": 9.624,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "one",
+      "start": 9.724,
+      "end": 9.824,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "hundred",
+      "start": 9.885,
+      "end": 10.186,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "thousand",
+      "start": 10.266,
+      "end": 10.707,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "daily",
+      "start": 10.767,
+      "end": 11.149000000000001,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "ordering",
+      "start": 11.309,
+      "end": 11.61,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "users",
+      "start": 11.71,
+      "end": 12.071,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "place",
+      "start": 12.413,
+      "end": 12.673,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "two",
+      "start": 12.754,
+      "end": 12.954,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "orders",
+      "start": 13.094999999999999,
+      "end": 13.376,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "each.",
+      "start": 13.475999999999999,
+      "end": 13.697,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "That's",
+      "start": 14.439,
+      "end": 14.68,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "two",
+      "start": 14.76,
+      "end": 14.92,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "hundred",
+      "start": 14.981,
+      "end": 15.221,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "thousand",
+      "start": 15.241,
+      "end": 15.442,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "orders",
+      "start": 15.442,
+      "end": 15.502,
+      "sceneIndex": 1,
+      "alignmentSource": "interpolated"
+    },
+    {
+      "word": "per",
+      "start": 15.502,
+      "end": 15.532,
+      "sceneIndex": 1,
+      "alignmentSource": "interpolated"
+    },
+    {
+      "word": "day.",
+      "start": 15.532,
+      "end": 15.562000000000001,
+      "sceneIndex": 1,
+      "alignmentSource": "interpolated"
+    },
+    {
+      "word": "That",
+      "start": 17.56,
+      "end": 17.721,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "averages",
+      "start": 17.840999999999998,
+      "end": 18.302,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "about",
+      "start": 18.381999999999998,
+      "end": 18.622999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "two",
+      "start": 18.723,
+      "end": 18.942999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "point",
+      "start": 19.023999999999997,
+      "end": 19.284,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "three",
+      "start": 19.343999999999998,
+      "end": 19.584999999999997,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "orders",
+      "start": 19.685,
+      "end": 19.945999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "per",
+      "start": 19.985999999999997,
+      "end": 20.145999999999997,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "second,",
+      "start": 20.186,
+      "end": 20.607,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 21.107999999999997,
+      "end": 21.188,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "with",
+      "start": 21.208,
+      "end": 21.328999999999997,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 21.369,
+      "end": 21.409,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "five",
+      "start": 21.509,
+      "end": 22.271,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "times",
+      "start": 21.509,
+      "end": 22.271,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "peak,",
+      "start": 22.351,
+      "end": 22.651,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "roughly",
+      "start": 23.112,
+      "end": 23.473,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "twelve",
+      "start": 23.552999999999997,
+      "end": 23.854,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "orders",
+      "start": 23.973999999999997,
+      "end": 24.255,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "per",
+      "start": 24.314999999999998,
+      "end": 24.474999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "second",
+      "start": 24.534999999999997,
+      "end": 25.657999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "plus",
+      "start": 24.534999999999997,
+      "end": 25.657999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "more",
+      "start": 25.698,
+      "end": 25.897999999999996,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "API",
+      "start": 26.038999999999998,
+      "end": 26.439999999999998,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "calls.",
+      "start": 26.479999999999997,
+      "end": 26.64,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "At",
+      "start": 28.184,
+      "end": 28.285,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "two",
+      "start": 28.365000000000002,
+      "end": 28.565,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "kilobytes",
+      "start": 28.625,
+      "end": 29.146,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "per",
+      "start": 29.186,
+      "end": 29.347,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "order,",
+      "start": 29.447000000000003,
+      "end": 29.707,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "raw",
+      "start": 30.268,
+      "end": 30.569000000000003,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "order",
+      "start": 30.709000000000003,
+      "end": 30.970000000000002,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "data",
+      "start": 31.01,
+      "end": 31.331000000000003,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "grows",
+      "start": 31.391000000000002,
+      "end": 31.751,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "four",
+      "start": 31.912000000000003,
+      "end": 32.172000000000004,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "hundred",
+      "start": 32.212,
+      "end": 32.493,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "megabytes",
+      "start": 32.553000000000004,
+      "end": 33.014,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 33.054,
+      "end": 33.074,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "day,",
+      "start": 33.114000000000004,
+      "end": 33.375,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "or",
+      "start": 34.056,
+      "end": 34.156,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "about",
+      "start": 34.216,
+      "end": 34.457,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "one",
+      "start": 34.537,
+      "end": 34.637,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "hundred",
+      "start": 34.677,
+      "end": 34.958,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "fifty",
+      "start": 35.058,
+      "end": 35.338,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "gigabytes",
+      "start": 35.379000000000005,
+      "end": 35.819,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 35.88,
+      "end": 35.92,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "year,",
+      "start": 35.96,
+      "end": 36.28,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "before",
+      "start": 36.741,
+      "end": 37.102000000000004,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "indexes",
+      "start": 37.182,
+      "end": 37.763000000000005,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 37.783,
+      "end": 37.843,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "logs.",
+      "start": 37.904,
+      "end": 38.004000000000005,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "These",
+      "start": 39.532,
+      "end": 39.772,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "estimates",
+      "start": 39.913,
+      "end": 40.334,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "guide",
+      "start": 40.414,
+      "end": 40.735,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "capacity",
+      "start": 40.775,
+      "end": 41.417,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "planning,",
+      "start": 41.457,
+      "end": 41.858,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "while",
+      "start": 41.878,
+      "end": 42.48,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "load",
+      "start": 42.661,
+      "end": 42.963,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "testing",
+      "start": 43.043,
+      "end": 43.485,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 43.546,
+      "end": 43.626,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "monitoring",
+      "start": 43.686,
+      "end": 44.289,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "reveal",
+      "start": 44.692,
+      "end": 45.114,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "actual",
+      "start": 45.375,
+      "end": 45.717,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "bottlenecks.",
+      "start": 45.777,
+      "end": 46.28,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "In",
+      "start": 47.362,
+      "end": 47.442,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Part",
+      "start": 47.502,
+      "end": 47.723,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "4,",
+      "start": 48.004,
+      "end": 48.104,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "we'll",
+      "start": 48.425,
+      "end": 48.586,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "design",
+      "start": 48.606,
+      "end": 48.927,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "our",
+      "start": 48.967,
+      "end": 49.067,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app's",
+      "start": 49.228,
+      "end": 49.409,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "API.",
+      "start": 49.589,
+      "end": 50.271,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Save",
+      "start": 50.954,
+      "end": 51.194,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "this",
+      "start": 51.234,
+      "end": 51.355,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "video",
+      "start": 51.395,
+      "end": 51.816,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 51.876,
+      "end": 51.977,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "follow",
+      "start": 52.037,
+      "end": 52.358,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "for",
+      "start": 52.418,
+      "end": 52.519,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 52.539,
+      "end": 52.619,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "next",
+      "start": 52.659,
+      "end": 52.84,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "part.",
+      "start": 52.86,
+      "end": 52.96,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 1.249,
+      "lines": [
+        "Will your food delivery"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 1.311,
+      "end": 2.54,
+      "lines": [
+        "app survive dinner rush?"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 3.322,
+      "end": 4.667000000000001,
+      "lines": [
+        "Welcome to Part 3"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 4.687,
+      "end": 5.791,
+      "lines": [
+        "of System Design:"
+      ],
+      "keywords": [],
+      "sceneIndex": 0
+    },
+    {
+      "start": 6.254,
+      "end": 7.9,
+      "lines": [
+        "estimating traffic and storage."
+      ],
+      "keywords": [
+        "traffic",
+        "storage"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 9.183,
+      "end": 11.650000000000002,
+      "lines": [
+        "Assume one hundred thousand daily ordering"
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 11.670000000000002,
+      "end": 13.816999999999998,
+      "lines": [
+        "users place two orders each."
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 14.399000000000001,
+      "end": 15.382000000000001,
+      "lines": [
+        "That's two hundred thousand"
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 15.402000000000001,
+      "end": 15.682,
+      "lines": [
+        "orders per day."
+      ],
+      "keywords": [],
+      "sceneIndex": 1
+    },
+    {
+      "start": 17.52,
+      "end": 19.625,
+      "lines": [
+        "That averages about two point three"
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 19.645,
+      "end": 20.727,
+      "lines": [
+        "orders per second,"
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 21.067999999999998,
+      "end": 22.771,
+      "lines": [
+        "and with a five times peak,"
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 23.072,
+      "end": 25.638,
+      "lines": [
+        "roughly twelve orders per second plus"
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 25.658,
+      "end": 26.76,
+      "lines": [
+        "more API calls."
+      ],
+      "keywords": [],
+      "sceneIndex": 2
+    },
+    {
+      "start": 28.144000000000002,
+      "end": 29.827,
+      "lines": [
+        "At two kilobytes per order,"
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 30.228,
+      "end": 32.493,
+      "lines": [
+        "raw order data grows four hundred"
+      ],
+      "keywords": [
+        "raw"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 32.513000000000005,
+      "end": 33.495,
+      "lines": [
+        "megabytes a day,"
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 34.016,
+      "end": 34.998,
+      "lines": [
+        "or about one hundred"
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 35.018,
+      "end": 36.4,
+      "lines": [
+        "fifty gigabytes a year,"
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 36.701,
+      "end": 38.124,
+      "lines": [
+        "before indexes and logs."
+      ],
+      "keywords": [],
+      "sceneIndex": 3
+    },
+    {
+      "start": 39.492,
+      "end": 41.818,
+      "lines": [
+        "These estimates guide capacity planning,"
+      ],
+      "keywords": [],
+      "sceneIndex": 4
+    },
+    {
+      "start": 41.838,
+      "end": 43.626,
+      "lines": [
+        "while load testing and"
+      ],
+      "keywords": [
+        "load"
+      ],
+      "sceneIndex": 4
+    },
+    {
+      "start": 43.646,
+      "end": 46.4,
+      "lines": [
+        "monitoring reveal actual bottlenecks."
+      ],
+      "keywords": [
+        "monitoring"
+      ],
+      "sceneIndex": 4
+    },
+    {
+      "start": 47.322,
+      "end": 48.224,
+      "lines": [
+        "In Part 4,"
+      ],
+      "keywords": [],
+      "sceneIndex": 5
+    },
+    {
+      "start": 48.385,
+      "end": 50.391,
+      "lines": [
+        "we'll design our app's API."
+      ],
+      "keywords": [
+        "api"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 50.914,
+      "end": 52.479,
+      "lines": [
+        "Save this video and follow for"
+      ],
+      "keywords": [
+        "save",
+        "follow"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 52.499,
+      "end": 53.08,
+      "lines": [
+        "the next part."
+      ],
+      "keywords": [],
+      "sceneIndex": 5
+    }
+  ],
+  "alignment": "Configured ASR word timestamps mapped to the approved narration input",
+  "narrationPacing": {
+    "targetWordsPerMinute": {
+      "minimum": 125,
+      "maximum": 140
+    },
+    "measuredWordsPerMinute": 131.7,
+    "sentencePauseMs": null,
+    "sentencePauseStrategy": null,
+    "conceptPauseMs": null,
+    "providerGeneratedAtSpeed": null,
+    "measuredDurationSeconds": 53.29525
+  },
+  "wordAlignment": {
+    "scriptWords": 117,
+    "exactASRMatches": 114,
+    "interpolatedASRReplacements": 3,
+    "asrTranscript": "Will your food delivery app survive dinner rush? Welcome to part three of system design, estimating traffic and storage. Assume 100,000 daily ordering users place two orders each. That's 200,000 orders per day. That averages about 2.3 orders per second, and with a five times peak, roughly 12 orders per second, plus more API calls. calls. At 2 kilobytes per order, raw order data grows 400 megabytes a day, or about 150 gigabytes a year, before indexes and logs. These estimates guide capacity planning, while load testing and monitoring reveal actual bottlenecks. In part 4, we'll design our app's API. Save this video and follow for the next part."
+  }
+}

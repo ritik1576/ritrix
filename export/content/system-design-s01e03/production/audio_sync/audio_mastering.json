@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e03/production/audio_sync/imported_voiceover_24k_mono.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e03/production/audio_sync/voiceover_normalized.wav",
+  "duration_seconds": 53.29525,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 7.644492345320419,
+  "maximum_limiter_reduction_db": 7.168392964304331,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -23.797845310946812,
+    "true_peak_dbtp": -2.331704229956154,
+    "sample_peak_dbfs": -2.35471636310494
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.410468267926422,
+    "true_peak_dbtp": -1.4999653524457193,
+    "sample_peak_dbfs": -1.8772491790003019
+  }
+}

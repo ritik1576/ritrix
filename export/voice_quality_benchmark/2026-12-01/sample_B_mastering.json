@@ -1,0 +1,24 @@
+{
+  "input": "export/voice_quality_benchmark/2026-12-01/sample_B_single_raw.wav",
+  "output": "export/voice_quality_benchmark/2026-12-01/sample_B_single_mastered.wav",
+  "duration_seconds": 59.187916666666666,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 3.5000617188420162,
+  "maximum_limiter_reduction_db": 3.1973077376512653,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -19.761128558882888,
+    "true_peak_dbtp": -2.0375915433539955,
+    "sample_peak_dbfs": -2.0638208212316216
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.343015212836992,
+    "true_peak_dbtp": -1.5000751042214502,
+    "sample_peak_dbfs": -1.7612242445293407
+  }
+}

@@ -1,11 +1,11 @@
-Your client says, "Make the app fast and reliable." But how fast is fast? Welcome to Part 2 of our System Design series. Let's continue with our food delivery app.
+Your client says, "Make the app fast." But how fast is fast? Welcome to Part 2 of our System Design series: turning requests into requirements.
 
-Users should be able to place an order, get a confirmation, and track their delivery. These are functional requirements. They tell us what the app should do.
+Take our food delivery app. Users need to place an order and get a confirmation. These are functional requirements.
 
-Now, how quickly should the app confirm an order? Let's use an example: ninety-nine percent of valid checkout attempts should show confirmation within two seconds, measured over the last thirty days. This is a non-functional requirement. It tells us how well the app should work.
+They also need to track their delivery. Functional requirements tell us what the app must do.
 
-The percentage we actually measure is called a service level indicator, or SLI. The target we want to achieve is called a service level objective, or SLO. Our numbers are a teaching example. Agree the real target with your team.
+Now, how fast should checkout confirm? Say ninety-nine percent of valid checkouts confirm within two seconds.
 
-Now imagine the payment succeeds, but the customer doesn't get a response. If they try the same checkout again, they shouldn't be charged twice. That's an acceptance criterion: a clear result we can test.
+That measurable target is a non-functional requirement: how well the app must work.
 
-Before designing a system, understand what it should do, how well it should work, and what happens when something goes wrong. In Part 3, we'll learn how to estimate traffic and storage. Follow RITRIX to learn system design, one part at a time.
+Define clear requirements before picking any servers. In Part 3, we'll estimate traffic and storage. Follow RITRIX for Part 3.

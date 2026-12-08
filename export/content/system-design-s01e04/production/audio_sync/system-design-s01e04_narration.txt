@@ -1,0 +1,17 @@
+SCENE 1: Opening hook & series intro
+What actually happens when you tap Place Order? Welcome to Part 4 of System Design: client-server and APIs.
+
+SCENE 2: What a client is
+Your food delivery phone app is the client. It sends requests whenever you browse menus or order food.
+
+SCENE 3: API request travels to server
+When you tap order, your app packages your meal into an API request and sends it over the network.
+
+SCENE 4: Server processes and saves to database
+The server is a computer waiting for requests. It validates your order, calculates the total, and saves it to the database.
+
+SCENE 5: Response returns to client
+Then the server sends back a success response, and your app updates from loading to Order Confirmed.
+
+SCENE 6: Takeaway, Part 5 teaser & Follow CTA
+Clients ask, servers process, and APIs connect them. In Part 5, we'll choose a database. Follow Ritrix for Part 5.

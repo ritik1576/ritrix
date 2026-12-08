@@ -1,0 +1,241 @@
+{
+  "visualSystem": "engineering_whiteboard",
+  "rendererIndependent": true,
+  "renderer": "Resolve component IDs through the existing motion library and selected renderer adapter.",
+  "scenes": [
+    {
+      "sceneIndex": 0,
+      "scene": "Opening hook",
+      "heading": "Survive dinner rush?",
+      "annotation": "Estimate traffic and storage early.",
+      "visualTemplate": "traffic_storage_estimation",
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "human_user",
+        "mobile_app",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "survive dinner rush",
+          "target": "dinner-rush",
+          "targetId": "dinner-rush",
+          "sequence": 1,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Welcome to Part 3",
+          "target": "series-intro",
+          "targetId": "series-intro",
+          "sequence": 2,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        }
+      ]
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "Daily orders assumption",
+      "heading": "Illustrative assumption.",
+      "annotation": "100K users × 2 orders/day",
+      "visualTemplate": "traffic_storage_estimation",
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "human_user",
+        "mobile_app",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "hundred thousand",
+          "target": "daily-users",
+          "targetId": "daily-users",
+          "sequence": 1,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "two hundred thousand orders",
+          "target": "daily-orders",
+          "targetId": "daily-orders",
+          "sequence": 2,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        }
+      ]
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "Average vs peak order rate",
+      "heading": "Average vs. peak.",
+      "annotation": "Order rate ≠ total API requests",
+      "visualTemplate": "traffic_storage_estimation",
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "human_user",
+        "mobile_app",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "two point three",
+          "target": "avg-rps",
+          "targetId": "avg-rps",
+          "sequence": 1,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "twelve orders per second",
+          "target": "peak-rps",
+          "targetId": "peak-rps",
+          "sequence": 2,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Raw storage growth",
+      "heading": "Raw order storage.",
+      "annotation": "Excludes indexes, replicas, backups, logs",
+      "visualTemplate": "traffic_storage_estimation",
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "human_user",
+        "mobile_app",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "four hundred megabytes",
+          "target": "daily-storage",
+          "targetId": "daily-storage",
+          "sequence": 1,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "hundred fifty gigabytes",
+          "target": "yearly-storage",
+          "targetId": "yearly-storage",
+          "sequence": 2,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        }
+      ]
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Plan for peak demand and growth",
+      "heading": "Plan for peak demand and growth.",
+      "annotation": "Estimates guide planning",
+      "visualTemplate": "traffic_storage_estimation",
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "human_user",
+        "mobile_app",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "capacity planning",
+          "target": "capacity-plan",
+          "targetId": "capacity-plan",
+          "sequence": 1,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "load testing and monitoring",
+          "target": "load-monitor",
+          "targetId": "load-monitor",
+          "sequence": 2,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        }
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "Takeaway, Part 4 teaser & Follow CTA",
+      "heading": "Estimate before building.",
+      "annotation": "Next: Part 4 — Client-Server & API",
+      "visualTemplate": "traffic_storage_estimation",
+      "componentIds": [
+        "paper_canvas",
+        "handwritten_reveal",
+        "human_user",
+        "mobile_app",
+        "server_iso",
+        "database_iso",
+        "connector_packet",
+        "underline"
+      ],
+      "visualEvents": [
+        {
+          "action": "reveal",
+          "anchorPhrase": "In Part 4",
+          "target": "next-part",
+          "targetId": "next-part",
+          "sequence": 1,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        },
+        {
+          "action": "reveal",
+          "anchorPhrase": "Save this video",
+          "target": "follow-cta",
+          "targetId": "follow-cta",
+          "sequence": 2,
+          "timingSource": "actual word timestamps aligned to imported narration",
+          "motionCue": "Reveal the complete element at the spoken phrase; hold while reading.",
+          "transitionDurationMs": 380
+        }
+      ]
+    }
+  ]
+}

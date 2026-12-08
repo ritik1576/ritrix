@@ -13,8 +13,8 @@
     "linkedin"
   ],
   "generatedAt": "2026-12-01T11:38:17.181981+00:00",
-  "estimatedVideoDurationSeconds": 100.075,
-  "actualVideoDurationSeconds": null,
+  "estimatedVideoDurationSeconds": 52.7,
+  "actualVideoDurationSeconds": 51.06375,
   "files": {
     "topicRequest": "topic_request.json",
     "research": "research.json",
@@ -30,11 +30,11 @@
       "script",
       "storyboard"
     ],
-    "approvedBy": "User production authorization in Permanent Content and Presentation Refinements",
-    "approvedAt": "2026-12-01",
+    "approvedBy": "User Episode 02 publishing review corrections (2026-12-07)",
+    "approvedAt": "2026-12-07",
     "approvedFileHashes": {
-      "video_content.json": "f02dafc3e4fbb2bebd57370e788205fc054e5991da68b379c850f66f4b0984f6",
-      "storyboard.json": "40029ea3a7b096cf3bafbfb3657add03c4e10b3cd9f385e90ff71db07c90ff12"
+      "video_content.json": "3f5e09419b8d66c3d35755a596abd4798a2c59e7d687a37127c211e3b94c274c",
+      "storyboard.json": "9de7f7f1f78cf3616b558b9bc89a340d227f634fb38395ea522a37bb6b526573"
     },
     "note": "User explicitly requested these script/component refinements, narration generation and final rendering for one consolidated review. This records production authorization, not final editorial/listening/publishing approval."
   },
@@ -64,5 +64,13 @@
     "editorial": "pending consolidated human review",
     "listening": "pending",
     "publishing": "pending"
+  },
+  "manualVoiceover": {
+    "source": "production/audio_sync/system-design-from-zero-to-scale-s01e02_provider_generated.wav",
+    "normalized": "production/audio_sync/voiceover_normalized.wav",
+    "timingManifest": "production/audio_sync/animation_timeline.json",
+    "provider": "voicestudio",
+    "voiceIdentity": "Lyan (approved sample, clean reference)",
+    "voiceId": "af_heart"
   }
 }

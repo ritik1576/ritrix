@@ -2,11 +2,15 @@
   "version": 1,
   "qualityProfile": {
     "visibilityProbes": [
-      "fast-reliable"
+      "s0-fast-reliable",
+      "s1-place-order",
+      "s2-track-delivery",
+      "s3-latency-goal",
+      "s5-follow-cta"
     ],
     "brandingLayerIds": [
-      "ending-architecture",
-      "next-part",
+      "s5-next-part",
+      "s5-follow-cta",
       "creator"
     ],
     "requiredAssets": [
@@ -41,10 +45,10 @@
         {
           "component": "text",
           "props": {
-            "data-box": "[72, 140, 936, 165]",
-            "data-size": 66,
-            "data-value": "\u201cFast\u201d is not a requirement.",
-            "data-align": "middle",
+            "data-box": "[72, 138, 936, 155]",
+            "data-size": 64,
+            "data-value": "How fast is fast?",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -53,11 +57,12 @@
           "component": "line",
           "props": {
             "x1": 74,
-            "y1": 308,
+            "y1": 305,
             "x2": 760,
-            "y2": 308,
+            "y2": 305,
             "stroke": "#D64B32",
-            "strokeWidth": 4
+            "strokeWidth": 5,
+            "strokeLinecap": "round"
           }
         }
       ]
@@ -74,10 +79,10 @@
         {
           "component": "text",
           "props": {
-            "data-box": "[72, 140, 936, 165]",
-            "data-size": 66,
+            "data-box": "[72, 138, 936, 155]",
+            "data-size": 64,
             "data-value": "What must it do?",
-            "data-align": "middle",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -86,11 +91,12 @@
           "component": "line",
           "props": {
             "x1": 74,
-            "y1": 308,
+            "y1": 305,
             "x2": 760,
-            "y2": 308,
+            "y2": 305,
             "stroke": "#D64B32",
-            "strokeWidth": 4
+            "strokeWidth": 5,
+            "strokeLinecap": "round"
           }
         }
       ]
@@ -107,10 +113,10 @@
         {
           "component": "text",
           "props": {
-            "data-box": "[72, 140, 936, 165]",
-            "data-size": 66,
-            "data-value": "What does \u201cfast\u201d mean?",
-            "data-align": "middle",
+            "data-box": "[72, 138, 936, 155]",
+            "data-size": 64,
+            "data-value": "Track the delivery.",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -119,11 +125,12 @@
           "component": "line",
           "props": {
             "x1": 74,
-            "y1": 308,
+            "y1": 305,
             "x2": 760,
-            "y2": 308,
+            "y2": 305,
             "stroke": "#D64B32",
-            "strokeWidth": 4
+            "strokeWidth": 5,
+            "strokeLinecap": "round"
           }
         }
       ]
@@ -140,10 +147,10 @@
         {
           "component": "text",
           "props": {
-            "data-box": "[72, 140, 936, 165]",
-            "data-size": 66,
-            "data-value": "What should a retry do?",
-            "data-align": "middle",
+            "data-box": "[72, 138, 936, 155]",
+            "data-size": 64,
+            "data-value": "How fast is fast?",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -152,11 +159,12 @@
           "component": "line",
           "props": {
             "x1": 74,
-            "y1": 308,
+            "y1": 305,
             "x2": 760,
-            "y2": 308,
+            "y2": 305,
             "stroke": "#D64B32",
-            "strokeWidth": 4
+            "strokeWidth": 5,
+            "strokeLinecap": "round"
           }
         }
       ]
@@ -173,10 +181,10 @@
         {
           "component": "text",
           "props": {
-            "data-box": "[72, 140, 936, 165]",
-            "data-size": 66,
-            "data-value": "Clarify the boundaries.",
-            "data-align": "middle",
+            "data-box": "[72, 138, 936, 155]",
+            "data-size": 64,
+            "data-value": "What vs. how well.",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -185,11 +193,12 @@
           "component": "line",
           "props": {
             "x1": 74,
-            "y1": 308,
+            "y1": 305,
             "x2": 760,
-            "y2": 308,
+            "y2": 305,
             "stroke": "#D64B32",
-            "strokeWidth": 4
+            "strokeWidth": 5,
+            "strokeLinecap": "round"
           }
         }
       ]
@@ -206,10 +215,10 @@
         {
           "component": "text",
           "props": {
-            "data-box": "[72, 140, 936, 165]",
-            "data-size": 66,
-            "data-value": "Make the goal testable.",
-            "data-align": "middle",
+            "data-box": "[72, 138, 936, 155]",
+            "data-size": 64,
+            "data-value": "Requirements first.",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -218,44 +227,84 @@
           "component": "line",
           "props": {
             "x1": 74,
-            "y1": 308,
+            "y1": 305,
             "x2": 760,
-            "y2": 308,
+            "y2": 305,
             "stroke": "#D64B32",
-            "strokeWidth": 4
+            "strokeWidth": 5,
+            "strokeLinecap": "round"
           }
         }
       ]
     },
     {
       "sceneIndex": 0,
-      "id": "hook-client",
+      "id": "s0-human",
       "startEvent": null,
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "hook-client.png",
+      "file": "s0-human.png",
       "nodes": [
         {
           "component": "g",
           "props": {
-            "data-fit": "[200, 770, 680, 476]",
-            "data-component": "IsometricClient"
+            "data-fit": "[78, 528, 284, 296]"
           },
-          "children": {
-            "component": "IsometricClient",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
+          "children": [
+            {
+              "component": "IsometricHuman",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
             }
-          }
+          ]
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[200, 1250, 680, 56]",
-            "data-size": 32,
+            "data-box": "[70, 826, 300, 50]",
+            "data-size": 30,
+            "data-value": "Customer",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 0,
+      "id": "s0-mobile",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s0-mobile.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {
+            "data-fit": "[468, 448, 504, 416]"
+          },
+          "children": [
+            {
+              "component": "IsometricMobileApp",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[460, 866, 520, 50]",
+            "data-size": 30,
             "data-value": "Food delivery app",
             "data-align": "middle",
             "fontFamily": "Excalifont",
@@ -266,32 +315,32 @@
     },
     {
       "sceneIndex": 0,
-      "id": "fast-reliable",
+      "id": "s0-fast-reliable",
       "startEvent": "fast-reliable",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "fast-reliable.png",
+      "file": "s0-fast-reliable.png",
       "nodes": [
         {
           "component": "rect",
           "props": {
             "x": 110,
-            "y": 410,
+            "y": 970,
             "width": 860,
-            "height": 185,
-            "rx": 18,
+            "height": 145,
+            "rx": 20,
             "fill": "#FCE79B",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 3
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[130, 420, 820, 165]",
-            "data-size": 60,
-            "data-value": "FAST + RELIABLE?",
+            "data-box": "[135, 985, 810, 115]",
+            "data-size": 34,
+            "data-value": "Client: \"Make the app fast.\"\nBut how fast is fast?",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -301,53 +350,69 @@
     },
     {
       "sceneIndex": 0,
-      "id": "hook-question",
-      "startEvent": "hook-test",
+      "id": "s0-series-intro",
+      "startEvent": "series-intro",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "hook-question.png",
-      "nodes": {
-        "component": "text",
-        "props": {
-          "data-box": "[120, 1320, 840, 180]",
-          "data-size": 48,
-          "data-value": "What would you build,\nmeasure and test?",
-          "data-align": "middle",
-          "fontFamily": "Excalifont",
-          "fill": "#171717"
-        }
-      }
-    },
-    {
-      "sceneIndex": 1,
-      "id": "journey-client",
-      "startEvent": null,
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "journey-client.png",
+      "file": "s0-series-intro.png",
       "nodes": [
         {
-          "component": "g",
+          "component": "rect",
           "props": {
-            "data-fit": "[85, 440, 390, 276]",
-            "data-component": "IsometricClient"
-          },
-          "children": {
-            "component": "IsometricClient",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
-            }
+            "x": 130,
+            "y": 1165,
+            "width": 820,
+            "height": 150,
+            "rx": 20,
+            "fill": "#A9D7F5",
+            "stroke": "#171717",
+            "strokeWidth": 3
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[85, 720, 390, 56]",
-            "data-size": 32,
+            "data-box": "[155, 1180, 770, 120]",
+            "data-size": 34,
+            "data-value": "System Design · Part 2\nTurn requests into requirements",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 1,
+      "id": "s1-app-intro",
+      "startEvent": "app-intro",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s1-app-intro.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {
+            "data-fit": "[78, 438, 244, 266]"
+          },
+          "children": [
+            {
+              "component": "IsometricHuman",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[70, 706, 260, 50]",
+            "data-size": 30,
             "data-value": "Customer",
             "data-align": "middle",
             "fontFamily": "Excalifont",
@@ -358,62 +423,117 @@
     },
     {
       "sceneIndex": 1,
-      "id": "place-order",
+      "id": "s1-place-order",
       "startEvent": "place-order",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "place-order.png",
-      "nodes": {
-        "component": "g",
-        "props": {},
-        "children": [
-          {
-            "component": "g",
-            "props": {
-              "data-fit": "[580,755,400,340]",
-              "data-component": "IsometricMobileApp"
-            },
-            "children": {
-              "component": "IsometricMobileApp",
-              "props": {
-                "ox": 0,
-                "oy": 0,
-                "label": "Order in app"
-              }
-            }
-          }
-        ]
-      }
-    },
-    {
-      "sceneIndex": 1,
-      "id": "confirm-order",
-      "startEvent": "confirm-order",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "confirm-order.png",
+      "file": "s1-place-order.png",
       "nodes": [
         {
           "component": "rect",
           "props": {
-            "x": 90,
-            "y": 920,
-            "width": 390,
-            "height": 110,
-            "rx": 18,
-            "fill": "#BDEBB0",
+            "x": 380,
+            "y": 390,
+            "width": 610,
+            "height": 440,
+            "rx": 34,
+            "fill": "#F4F1E8",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "rect",
+          "props": {
+            "x": 410,
+            "y": 420,
+            "width": 550,
+            "height": 74,
+            "rx": 18,
+            "fill": "#A9D7F5",
+            "stroke": "#171717",
+            "strokeWidth": 3
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[110, 930, 350, 90]",
-            "data-size": 36,
-            "data-value": "CONFIRMATION",
+            "data-box": "[425, 430, 520, 54]",
+            "data-size": 30,
+            "data-value": "Food Delivery · Order UI",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "rect",
+          "props": {
+            "x": 420,
+            "y": 520,
+            "width": 530,
+            "height": 76,
+            "rx": 14,
+            "fill": "#FFFFFF",
+            "stroke": "#787872",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[440, 530, 490, 56]",
+            "data-size": 30,
+            "data-value": "1x Masala Bowl · ₹299",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "rect",
+          "props": {
+            "x": 420,
+            "y": 614,
+            "width": 530,
+            "height": 76,
+            "rx": 14,
+            "fill": "#FFFFFF",
+            "stroke": "#787872",
+            "strokeWidth": 2
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[440, 624, 490, 56]",
+            "data-size": 30,
+            "data-value": "Delivery: 25 mins",
+            "data-align": "start",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "rect",
+          "props": {
+            "x": 450,
+            "y": 718,
+            "width": 470,
+            "height": 82,
+            "rx": 20,
+            "fill": "#FCE79B",
+            "stroke": "#171717",
+            "strokeWidth": 3
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[470, 728, 430, 62]",
+            "data-size": 30,
+            "data-value": "PLACE ORDER",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -423,197 +543,55 @@
     },
     {
       "sceneIndex": 1,
-      "id": "track-delivery",
-      "startEvent": "track-delivery",
+      "id": "s1-confirm-order",
+      "startEvent": "confirm-order",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "track-delivery.png",
-      "nodes": [
-        {
-          "component": "g",
-          "props": {
-            "data-fit": "[110, 1120, 330, 296]",
-            "data-component": "IsometricDatabase"
-          },
-          "children": {
-            "component": "IsometricDatabase",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
-            }
-          }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[110, 1420, 330, 56]",
-            "data-size": 32,
-            "data-value": "Track delivery",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 1,
-      "id": "behavior-label",
-      "startEvent": "track-delivery",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "behavior-label.png",
-      "nodes": {
-        "component": "text",
-        "props": {
-          "data-box": "[510, 1270, 490, 140]",
-          "data-size": 38,
-          "data-value": "FUNCTIONAL = BEHAVIOR",
-          "data-align": "middle",
-          "fontFamily": "Excalifont",
-          "fill": "#171717"
-        }
-      }
-    },
-    {
-      "sceneIndex": 2,
-      "id": "goal-example",
-      "startEvent": "example-goal",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "goal-example.png",
+      "file": "s1-confirm-order.png",
       "nodes": [
         {
           "component": "rect",
           "props": {
             "x": 110,
-            "y": 420,
+            "y": 880,
             "width": 860,
-            "height": 300,
-            "rx": 18,
-            "fill": "#FCE79B",
-            "stroke": "#171717",
-            "strokeWidth": 2.5
-          }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[130, 430, 820, 280]",
-            "data-size": 48,
-            "data-value": "ILLUSTRATIVE TARGET\n99% within 2 seconds\nRolling 30 days",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 2,
-      "id": "metric-service",
-      "startEvent": null,
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "metric-service.png",
-      "nodes": [
-        {
-          "component": "g",
-          "props": {
-            "data-fit": "[370, 780, 340, 276]",
-            "data-component": "IsometricServer"
-          },
-          "children": {
-            "component": "IsometricServer",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
-            }
-          }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[370, 1060, 340, 56]",
-            "data-size": 32,
-            "data-value": "Checkout confirmation",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 2,
-      "id": "sli",
-      "startEvent": "show-sli",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "sli.png",
-      "nodes": [
-        {
-          "component": "rect",
-          "props": {
-            "x": 80,
-            "y": 1180,
-            "width": 440,
-            "height": 230,
-            "rx": 18,
-            "fill": "#A9D7F5",
-            "stroke": "#171717",
-            "strokeWidth": 2.5
-          }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[100, 1190, 400, 210]",
-            "data-size": 40,
-            "data-value": "SLI\nMeasured percentage",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 2,
-      "id": "slo",
-      "startEvent": "show-slo",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "slo.png",
-      "nodes": [
-        {
-          "component": "rect",
-          "props": {
-            "x": 560,
-            "y": 1180,
-            "width": 440,
-            "height": 230,
-            "rx": 18,
+            "height": 340,
+            "rx": 28,
             "fill": "#BDEBB0",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "circle",
+          "props": {
+            "cx": 230,
+            "cy": 1050,
+            "r": 58,
+            "fill": "#FFFFFF",
+            "stroke": "#171717",
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "path",
+          "props": {
+            "d": "M 198 1052 L 222 1076 L 266 1024",
+            "fill": "none",
+            "stroke": "#171717",
+            "strokeWidth": 7,
+            "strokeLinecap": "round",
+            "strokeLinejoin": "round"
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[580, 1190, 400, 210]",
-            "data-size": 40,
-            "data-value": "SLO\nAgreed target",
-            "data-align": "middle",
+            "data-box": "[320, 930, 610, 230]",
+            "data-size": 34,
+            "data-value": "Order Confirmed!\nOrder #4821 · Preparing now",
+            "data-align": "start",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
@@ -621,267 +599,301 @@
       ]
     },
     {
-      "sceneIndex": 3,
-      "id": "payment-service",
-      "startEvent": null,
+      "sceneIndex": 2,
+      "id": "s2-track-delivery",
+      "startEvent": "track-delivery",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "payment-service.png",
+      "file": "s2-track-delivery.png",
       "nodes": [
         {
-          "component": "g",
+          "component": "rect",
           "props": {
-            "data-fit": "[310, 630, 460, 376]",
-            "data-component": "IsometricServer"
-          },
-          "children": {
-            "component": "IsometricServer",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
-            }
+            "x": 90,
+            "y": 390,
+            "width": 900,
+            "height": 680,
+            "rx": 34,
+            "fill": "#F4F1E8",
+            "stroke": "#171717",
+            "strokeWidth": 4
           }
         },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[310, 1010, 460, 56]",
-            "data-size": 32,
-            "data-value": "Payment service",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 3,
-      "id": "paid",
-      "startEvent": "paid",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "paid.png",
-      "nodes": [
         {
           "component": "rect",
           "props": {
             "x": 120,
             "y": 420,
             "width": 840,
-            "height": 120,
+            "height": 76,
             "rx": 18,
-            "fill": "#BDEBB0",
+            "fill": "#D7C4F5",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 3
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[140, 430, 800, 100]",
-            "data-size": 44,
-            "data-value": "PAYMENT SUCCEEDED",
+            "data-box": "[140, 430, 800, 56]",
+            "data-size": 30,
+            "data-value": "Live Delivery Tracking",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
           }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 3,
-      "id": "lost-response",
-      "startEvent": "lost-response",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "lost-response.png",
-      "nodes": [
+        },
         {
           "component": "rect",
           "props": {
-            "x": 120,
-            "y": 1120,
-            "width": 390,
-            "height": 130,
-            "rx": 18,
-            "fill": "#F7C1C7",
-            "stroke": "#171717",
-            "strokeWidth": 2.5
+            "x": 130,
+            "y": 520,
+            "width": 820,
+            "height": 510,
+            "rx": 22,
+            "fill": "#FFFFFF",
+            "stroke": "#787872",
+            "strokeWidth": 2
           }
         },
         {
-          "component": "text",
+          "component": "path",
           "props": {
-            "data-box": "[140, 1130, 350, 110]",
-            "data-size": 38,
-            "data-value": "Response lost",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 3,
-      "id": "safe-retry",
-      "startEvent": "safe-retry",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "safe-retry.png",
-      "nodes": [
-        {
-          "component": "rect",
-          "props": {
-            "x": 555,
-            "y": 1110,
-            "width": 440,
-            "height": 220,
-            "rx": 18,
-            "fill": "#BDEBB0",
-            "stroke": "#171717",
-            "strokeWidth": 2.5
+            "d": "M 210 920 Q 420 680 560 760 T 830 610",
+            "fill": "none",
+            "stroke": "#D64B32",
+            "strokeWidth": 8,
+            "strokeLinecap": "round",
+            "strokeLinejoin": "round"
           }
         },
         {
-          "component": "text",
+          "component": "circle",
           "props": {
-            "data-box": "[575, 1120, 400, 200]",
-            "data-size": 38,
-            "data-value": "Same checkout\nNo second charge",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 3,
-      "id": "acceptance",
-      "startEvent": "safe-retry",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "acceptance.png",
-      "nodes": {
-        "component": "text",
-        "props": {
-          "data-box": "[110, 1370, 860, 100]",
-          "data-size": 36,
-          "data-value": "Observable outcome = acceptance criterion",
-          "data-align": "middle",
-          "fontFamily": "Excalifont",
-          "fill": "#171717"
-        }
-      }
-    },
-    {
-      "sceneIndex": 4,
-      "id": "scope-client",
-      "startEvent": null,
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "scope-client.png",
-      "nodes": [
-        {
-          "component": "g",
-          "props": {
-            "data-fit": "[325, 1020, 440, 336]",
-            "data-component": "IsometricClient"
-          },
-          "children": {
-            "component": "IsometricClient",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
-            }
-          }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[325, 1360, 440, 56]",
-            "data-size": 32,
-            "data-value": "Scope before topology",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 4,
-      "id": "city-scope",
-      "startEvent": "city-scope",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "city-scope.png",
-      "nodes": [
-        {
-          "component": "rect",
-          "props": {
-            "x": 110,
-            "y": 410,
-            "width": 860,
-            "height": 130,
-            "rx": 18,
-            "fill": "#A9D7F5",
-            "stroke": "#171717",
-            "strokeWidth": 2.5
-          }
-        },
-        {
-          "component": "text",
-          "props": {
-            "data-box": "[130, 420, 820, 110]",
-            "data-size": 44,
-            "data-value": "SCOPE: one city?",
-            "data-align": "middle",
-            "fontFamily": "Excalifont",
-            "fill": "#171717"
-          }
-        }
-      ]
-    },
-    {
-      "sceneIndex": 4,
-      "id": "peak-scope",
-      "startEvent": "peak-scope",
-      "hideEvent": null,
-      "delayMs": 0,
-      "role": "illustration",
-      "file": "peak-scope.png",
-      "nodes": [
-        {
-          "component": "rect",
-          "props": {
-            "x": 110,
-            "y": 590,
-            "width": 860,
-            "height": 130,
-            "rx": 18,
+            "cx": 250,
+            "cy": 890,
+            "r": 46,
             "fill": "#FCE79B",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 4
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[130, 600, 820, 110]",
-            "data-size": 44,
-            "data-value": "WORKLOAD: dinner peak?",
+            "data-box": "[160, 945, 180, 54]",
+            "data-size": 30,
+            "data-value": "Rider",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "circle",
+          "props": {
+            "cx": 830,
+            "cy": 600,
+            "r": 40,
+            "fill": "#BDEBB0",
+            "stroke": "#171717",
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "circle",
+          "props": {
+            "cx": 830,
+            "cy": 595,
+            "r": 14,
+            "fill": "#D64B32",
+            "stroke": "#171717",
+            "strokeWidth": 3
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[680, 648, 280, 54]",
+            "data-size": 30,
+            "data-value": "Customer Pin",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[280, 550, 520, 54]",
+            "data-size": 30,
+            "data-value": "ETA: 12 mins away",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 2,
+      "id": "s2-functional-label",
+      "startEvent": "functional-label",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s2-functional-label.png",
+      "nodes": [
+        {
+          "component": "rect",
+          "props": {
+            "x": 90,
+            "y": 1120,
+            "width": 900,
+            "height": 175,
+            "rx": 26,
+            "fill": "#A9D7F5",
+            "stroke": "#171717",
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[120, 1138, 840, 140]",
+            "data-size": 36,
+            "data-value": "Functional Requirements\n= What the app must do",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "id": "s3-mobile-checkout",
+      "startEvent": null,
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s3-mobile-checkout.png",
+      "nodes": [
+        {
+          "component": "g",
+          "props": {
+            "data-fit": "[298, 388, 484, 366]"
+          },
+          "children": [
+            {
+              "component": "IsometricMobileApp",
+              "props": {
+                "ox": 0,
+                "oy": 0,
+                "label": ""
+              }
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[290, 756, 500, 50]",
+            "data-size": 30,
+            "data-value": "Checkout screen",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "id": "s3-example-goal",
+      "startEvent": "example-goal",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s3-example-goal.png",
+      "nodes": [
+        {
+          "component": "rect",
+          "props": {
+            "x": 95,
+            "y": 840,
+            "width": 420,
+            "height": 320,
+            "rx": 28,
+            "fill": "#A9D7F5",
+            "stroke": "#171717",
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[125, 875, 360, 130]",
+            "data-size": 76,
+            "data-value": "99%",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[125, 1020, 360, 100]",
+            "data-size": 30,
+            "data-value": "of valid checkouts",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 3,
+      "id": "s3-latency-goal",
+      "startEvent": "latency-goal",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s3-latency-goal.png",
+      "nodes": [
+        {
+          "component": "rect",
+          "props": {
+            "x": 565,
+            "y": 840,
+            "width": 420,
+            "height": 320,
+            "rx": 28,
+            "fill": "#BDEBB0",
+            "stroke": "#171717",
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[595, 875, 360, 130]",
+            "data-size": 76,
+            "data-value": "<= 2s",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[595, 1020, 360, 100]",
+            "data-size": 30,
+            "data-value": "confirmation time",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -891,32 +903,32 @@
     },
     {
       "sceneIndex": 4,
-      "id": "constraints",
-      "startEvent": "constraints",
+      "id": "s4-quality-label",
+      "startEvent": "quality-label",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "constraints.png",
+      "file": "s4-quality-label.png",
       "nodes": [
         {
           "component": "rect",
           "props": {
-            "x": 110,
-            "y": 770,
-            "width": 860,
-            "height": 170,
-            "rx": 18,
-            "fill": "#F7C1C7",
+            "x": 90,
+            "y": 410,
+            "width": 900,
+            "height": 320,
+            "rx": 28,
+            "fill": "#A9D7F5",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 4
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[130, 780, 820, 150]",
-            "data-size": 42,
-            "data-value": "CONSTRAINTS: budget + dependencies",
+            "data-box": "[125, 440, 830, 260]",
+            "data-size": 36,
+            "data-value": "Functional (What)\nPlace order · Confirm · Track",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -925,35 +937,33 @@
       ]
     },
     {
-      "sceneIndex": 5,
-      "id": "ending-architecture",
-      "startEvent": null,
+      "sceneIndex": 4,
+      "id": "s4-how-well",
+      "startEvent": "how-well",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "ending-architecture.png",
+      "file": "s4-how-well.png",
       "nodes": [
         {
-          "component": "g",
+          "component": "rect",
           "props": {
-            "data-fit": "[355, 420, 370, 286]",
-            "data-component": "IsometricServer"
-          },
-          "children": {
-            "component": "IsometricServer",
-            "props": {
-              "ox": 0,
-              "oy": 0,
-              "label": ""
-            }
+            "x": 90,
+            "y": 790,
+            "width": 900,
+            "height": 360,
+            "rx": 28,
+            "fill": "#FCE79B",
+            "stroke": "#171717",
+            "strokeWidth": 4
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[355, 710, 370, 56]",
-            "data-size": 32,
-            "data-value": "Food delivery app",
+            "data-box": "[125, 825, 830, 290]",
+            "data-size": 38,
+            "data-value": "Non-Functional (How Well)\n99% confirm within 2 seconds",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -963,32 +973,32 @@
     },
     {
       "sceneIndex": 5,
-      "id": "requirements-recap",
+      "id": "s5-requirements-recap",
       "startEvent": "requirements-recap",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "requirements-recap.png",
+      "file": "s5-requirements-recap.png",
       "nodes": [
         {
           "component": "rect",
           "props": {
-            "x": 110,
-            "y": 850,
-            "width": 860,
-            "height": 200,
-            "rx": 18,
+            "x": 90,
+            "y": 400,
+            "width": 900,
+            "height": 290,
+            "rx": 28,
             "fill": "#BDEBB0",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 4
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[130, 860, 820, 180]",
-            "data-size": 46,
-            "data-value": "Behavior + measurable goal\n+ constraints",
+            "data-box": "[125, 430, 830, 230]",
+            "data-size": 36,
+            "data-value": "Requirements First\nWhat it does + how well it works",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -998,32 +1008,67 @@
     },
     {
       "sceneIndex": 5,
-      "id": "next-part",
+      "id": "s5-next-part",
       "startEvent": "next-part",
       "hideEvent": null,
       "delayMs": 0,
       "role": "illustration",
-      "file": "next-part.png",
+      "file": "s5-next-part.png",
       "nodes": [
         {
           "component": "rect",
           "props": {
-            "x": 110,
-            "y": 1140,
-            "width": 860,
-            "height": 280,
-            "rx": 18,
+            "x": 90,
+            "y": 745,
+            "width": 900,
+            "height": 310,
+            "rx": 28,
             "fill": "#FCE79B",
             "stroke": "#171717",
-            "strokeWidth": 2.5
+            "strokeWidth": 4
           }
         },
         {
           "component": "text",
           "props": {
-            "data-box": "[130, 1150, 820, 260]",
-            "data-size": 46,
-            "data-value": "PART 03\nEstimate traffic and storage",
+            "data-box": "[125, 780, 830, 240]",
+            "data-size": 40,
+            "data-value": "Next: Part 3\nEstimate traffic & storage",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
+        }
+      ]
+    },
+    {
+      "sceneIndex": 5,
+      "id": "s5-follow-cta",
+      "startEvent": "follow-cta",
+      "hideEvent": null,
+      "delayMs": 0,
+      "role": "illustration",
+      "file": "s5-follow-cta.png",
+      "nodes": [
+        {
+          "component": "rect",
+          "props": {
+            "x": 140,
+            "y": 1120,
+            "width": 800,
+            "height": 200,
+            "rx": 28,
+            "fill": "#D7C4F5",
+            "stroke": "#171717",
+            "strokeWidth": 4
+          }
+        },
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[170, 1140, 740, 160]",
+            "data-size": 38,
+            "data-value": "Follow RITRIX (@ritrrix)\nfor Part 3!",
             "data-align": "middle",
             "fontFamily": "Excalifont",
             "fill": "#171717"
@@ -1039,18 +1084,57 @@
       "delayMs": 0,
       "role": "branding",
       "file": "creator.png",
-      "nodes": {
-        "component": "text",
-        "props": {
-          "data-box": "[180, 1810, 720, 58]",
-          "data-size": 30,
-          "data-value": "RITRIX \u00b7 @ritrrix",
-          "data-align": "middle",
-          "fontFamily": "Excalifont",
-          "fill": "#171717"
+      "nodes": [
+        {
+          "component": "text",
+          "props": {
+            "data-box": "[180, 1808, 720, 62]",
+            "data-size": 30,
+            "data-value": "RITRIX · @ritrrix",
+            "data-align": "middle",
+            "fontFamily": "Excalifont",
+            "fill": "#171717"
+          }
         }
-      }
+      ]
     }
   ],
-  "routes": []
+  "routes": [
+    {
+      "sceneIndex": 0,
+      "targetId": "fast-reliable",
+      "start": {
+        "x": 350,
+        "y": 680
+      },
+      "control": {
+        "x": 420,
+        "y": 640
+      },
+      "end": {
+        "x": 495,
+        "y": 660
+      },
+      "color": "blue",
+      "delayMs": 0
+    },
+    {
+      "sceneIndex": 1,
+      "targetId": "place-order",
+      "start": {
+        "x": 310,
+        "y": 580
+      },
+      "control": {
+        "x": 345,
+        "y": 565
+      },
+      "end": {
+        "x": 380,
+        "y": 580
+      },
+      "color": "blue",
+      "delayMs": 0
+    }
+  ]
 }

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "subtitleSafeBand": {
+    "x": 72,
+    "y": 1580,
+    "width": 936,
+    "height": 180
+  },
+  "sceneTransforms": [],
+  "revealTargets": [],
+  "journeyRoutes": [],
+  "trafficBursts": [],
+  "finalStage": {
+    "maskRegion": {
+      "x": 60,
+      "y": 360,
+      "width": 960,
+      "height": 1160
+    },
+    "takeaway": "Clear requirements come before architecture.",
+    "series": "System Design — From Zero to Scale",
+    "teaserTitle": "Part 3",
+    "teaser": "Estimate traffic and storage",
+    "creator": "RITRIX · @ritrrix"
+  }
+}
