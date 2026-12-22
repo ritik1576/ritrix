@@ -1,0 +1,16 @@
+{
+  "model": "mlx-community/pocket-tts",
+  "revision": "cbf71d5f6657",
+  "base_model": "kyutai/pocket-tts (64d365c78d35)",
+  "license": "CC-BY-4.0",
+  "voice": "alba (alba-mackenna/casual.wav, CC-BY-4.0)",
+  "sample_rate": 24000,
+  "load_time_s": 18.19,
+  "gen_time_s": 18.117,
+  "peak_mlx_mb": 794.9,
+  "duration_s": 16.08,
+  "estimated_wpm": 194.0,
+  "lufs": -16.07,
+  "dbtp": -1.5,
+  "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-09_pocket_seedvc/pocket_tts_alba_dry.wav"
+}

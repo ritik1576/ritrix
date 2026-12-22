@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "description": "Reusable semantic animation event to RITRIX sound_library mappings.",
+  "mappings": {
+    "hook_open": { "asset": "opening_impact", "gain_db": -5.5 },
+    "camera_move": { "asset": "camera_whoosh", "gain_db": -8.5 },
+    "button_tap": { "asset": "button_tap", "gain_db": -6.0 },
+    "text_reveal": { "asset": "text_pop", "gain_db": -8.0 },
+    "code_typing": { "asset": "typing_burst", "gain_db": -9.5 },
+    "packet_send": { "asset": "packet_whoosh", "gain_db": -7.5 },
+    "packet_return": { "asset": "packet_whoosh", "gain_db": -8.0 },
+    "server_process": { "asset": "server_process", "gain_db": -8.5 },
+    "db_insert": { "asset": "db_write", "gain_db": -7.0 },
+    "db_query": { "asset": "db_write", "gain_db": -7.5 },
+    "scene_transition": { "asset": "scene_flash", "gain_db": -9.0 },
+    "concept_reveal": { "asset": "concept_riser", "gain_db": -7.5 },
+    "success": { "asset": "success_chime", "gain_db": -6.5 },
+    "error": { "asset": "error_buzz", "gain_db": -6.5 },
+    "cta_follow": { "asset": "cta_bell", "gain_db": -7.0 }
+  }
+}

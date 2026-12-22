@@ -1,0 +1,5 @@
+file '/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-reel/audio/scene_0.wav'
+file '/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-reel/audio/_pause.wav'
+file '/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-reel/audio/scene_1.wav'
+file '/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-reel/audio/_pause.wav'
+file '/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-reel/audio/scene_2.wav'

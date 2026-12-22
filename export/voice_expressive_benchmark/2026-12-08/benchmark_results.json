@@ -1,0 +1,22 @@
+[
+  {
+    "sample": "A_kokoro_baseline",
+    "text": "What actually happens when you tap Place Order? Welcome to Part 4 of System Design: client-server and APIs. Your food delivery phone app is the client. It sends an API request over the network to the server.",
+    "generationSeconds": 10.346,
+    "durationSeconds": 15.8,
+    "rawFile": "sample_A_kokoro_baseline_raw.wav",
+    "masteredFile": "sample_A_kokoro_baseline_mastered.wav",
+    "integratedLufs": -16.17,
+    "truePeakDbtp": -1.5
+  },
+  {
+    "sample": "B_kokoro_directed",
+    "text": "What actually happens... when you tap Place Order? Welcome to Part 4 of System Design \u2014 client-server, and A-P-Is. Your food delivery phone app is the client; it sends an A-P-I request over the network, to the server.",
+    "generationSeconds": 3.927,
+    "durationSeconds": 15.88,
+    "rawFile": "sample_B_kokoro_directed_raw.wav",
+    "masteredFile": "sample_B_kokoro_directed_mastered.wav",
+    "integratedLufs": -16.32,
+    "truePeakDbtp": -1.5
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "license": "100% original locally synthesized DSP assets (CC0 / royalty-free, zero external dependencies)",
+  "sampleRateHz": 24000,
+  "assets": {
+    "tap.wav": "Tactile button tap click",
+    "packet_whoosh.wav": "Filtered data packet movement sweep",
+    "transition.wav": "Soft harmonic scene transition",
+    "db_insert.wav": "Database record insert/commit thump",
+    "success.wav": "Warm C5-G5 confirmation chime",
+    "error.wav": "Gentle low double-tap error cue",
+    "ambient_bed.wav": "15s low-passed warm chord ambient music bed"
+  }
+}

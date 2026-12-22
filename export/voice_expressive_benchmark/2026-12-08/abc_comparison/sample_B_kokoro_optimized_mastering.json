@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_B_kokoro_optimized_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_B_kokoro_optimized_dry.wav",
+  "duration_seconds": 18.352833333333333,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 3.9388422378716137,
+  "maximum_limiter_reduction_db": 3.9528393236732464,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -20.174703971288995,
+    "true_peak_dbtp": -1.487412205348759,
+    "sample_peak_dbfs": -1.8654124043717537
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.39477685223631,
+    "true_peak_dbtp": -1.5000770505861902,
+    "sample_peak_dbfs": -1.8795526484486091
+  }
+}

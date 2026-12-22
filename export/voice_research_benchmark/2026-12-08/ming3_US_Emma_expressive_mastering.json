@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/ming3_US_Emma_expressive_raw_48k.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/ming3_US_Emma_expressive_dry.wav",
+  "duration_seconds": 17.1,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 8.182515759766336,
+  "maximum_limiter_reduction_db": 1.501589291437874,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -24.542195650310408,
+    "true_peak_dbtp": -8.540606358872534,
+    "sample_peak_dbfs": -8.540606358872534
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.423954755006193,
+    "true_peak_dbtp": -1.5000729863438154,
+    "sample_peak_dbfs": -1.8598284185554776
+  }
+}

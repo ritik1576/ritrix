@@ -1,0 +1,23 @@
+[
+  {
+    "name": "sample1_edge_prabhat_en_in",
+    "engine": "edge-tts (en-IN-PrabhatNeural, rate=+12%)",
+    "wav": "/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-hinglish-test/sample1_edge_prabhat_en_in.wav",
+    "duration_s": 21.072,
+    "gen_time_s": 7.22
+  },
+  {
+    "name": "sample2_edge_madhur_hi_in",
+    "engine": "edge-tts (hi-IN-MadhurNeural, rate=+12%)",
+    "wav": "/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-hinglish-test/sample2_edge_madhur_hi_in.wav",
+    "duration_s": 21.936,
+    "gen_time_s": 8.73
+  },
+  {
+    "name": "sample3_chatterbox_hi",
+    "engine": "mlx-community/chatterbox-8bit (lang_code='hi')",
+    "wav": "/Users/mindshine/Desktop/ritworkspace/test/export/content/claude-duet-hinglish-test/sample3_chatterbox_hi.wav",
+    "duration_s": 12.6,
+    "gen_time_s": 65.07
+  }
+]

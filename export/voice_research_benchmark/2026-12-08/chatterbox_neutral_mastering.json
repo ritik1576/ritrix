@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/chatterbox_neutral_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/chatterbox_neutral_dry.wav",
+  "duration_seconds": 13.36,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 1.1793604043201396,
+  "maximum_limiter_reduction_db": 3.369490833208041,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -17.40078259212875,
+    "true_peak_dbtp": 0.3177414232836947,
+    "sample_peak_dbfs": -0.08764954499389654
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.803520157857992,
+    "true_peak_dbtp": -1.5000872237117122,
+    "sample_peak_dbfs": -2.2754747830051327
+  }
+}

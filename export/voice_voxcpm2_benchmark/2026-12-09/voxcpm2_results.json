@@ -1,0 +1,41 @@
+{
+  "profile": {
+    "profile_id": "ritrix_voxcpm2_alba_casual_v1",
+    "model": "mlx-community/VoxCPM2-8bit",
+    "model_revision": "d52725898a06",
+    "base_model": "openbmb/VoxCPM2 (7936080b4116, Apache-2.0)",
+    "license": "apache-2.0",
+    "reference_audio": "kyutai/tts-voices/alba-mackenna/casual.wav (323332d33f99, CC-BY-4.0)",
+    "local_ref_path": "/Users/mindshine/.gemini/antigravity/brain/19a926c5-d9e1-4af8-8993-2338e5ebe81b/scratch/target_refs/female_alba_casual.wav",
+    "instruct": "Warm, confident, conversational young software engineer explaining a technical concept to a beginner; curious opening, natural rhythm, clear emphasis on key technical terms, friendly conclusion",
+    "cfg_value": 2.0,
+    "inference_timesteps": 10
+  },
+  "load_time_s": 150.956,
+  "samples": {
+    "script1_place_order": {
+      "text": "Wait. What actually happens when you tap Place Order? Your phone sends a request to the server. But here's the interesting part \u2014 your phone doesn't process the entire order. The server checks the details, saves your order, and sends a response back. And that's how your app knows the order is confirmed.",
+      "word_count": 53,
+      "native_sample_rate": 48000,
+      "duration_s": 15.68,
+      "estimated_wpm": 202.8,
+      "gen_time_s": 65.035,
+      "peak_mlx_mb": 7223.7,
+      "lufs": -16.0,
+      "dbtp": -1.63,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_benchmark/2026-12-09/voxcpm2_script1_place_order_dry.wav"
+    },
+    "script2_caching_new_words": {
+      "text": "Ever noticed how your favorite app loads your feed almost instantly? Instead of querying the main database every single time, the backend checks a fast in-memory cache first. If the data is already there, it replies right away \u2014 saving precious milliseconds on every request.",
+      "word_count": 45,
+      "native_sample_rate": 48000,
+      "duration_s": 14.56,
+      "estimated_wpm": 185.4,
+      "gen_time_s": 83.748,
+      "peak_mlx_mb": 6930.6,
+      "lufs": -16.0,
+      "dbtp": -1.59,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_benchmark/2026-12-09/voxcpm2_script2_caching_new_words_dry.wav"
+    }
+  }
+}

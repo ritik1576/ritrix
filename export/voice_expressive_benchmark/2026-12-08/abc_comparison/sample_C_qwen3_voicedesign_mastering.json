@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_C_qwen3_voicedesign_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_C_qwen3_voicedesign_dry.wav",
+  "duration_seconds": 20.2375,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 2.23102443615323,
+  "maximum_limiter_reduction_db": 1.6234973348842088,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -18.282978328253453,
+    "true_peak_dbtp": -2.1077217527800713,
+    "sample_peak_dbfs": -2.1594809933692436
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.07950741476536,
+    "true_peak_dbtp": -1.5001256049612897,
+    "sample_peak_dbfs": -1.5520856313777536
+  }
+}

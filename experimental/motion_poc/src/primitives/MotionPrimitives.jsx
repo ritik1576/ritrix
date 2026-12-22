@@ -160,6 +160,8 @@ export function MobileAppInteractive({
   morphOut = 0,
   confirmPop = 1,
   spinnerAngle = 0,
+  browseScroll = 0,
+  browseSelected = false,
 }) {
   const pw = 236, ph = 376;
   const btnScale = 1 - 0.09 * buttonPress;
@@ -178,6 +180,33 @@ export function MobileAppInteractive({
 
       <rect x={24} y={40} width={pw - 48} height={40} rx={12} fill={BrandTokens.pastelPurple} stroke={BrandTokens.ink} strokeWidth={1.8} />
       <text x={pw / 2} y={66} textAnchor="middle" fontSize={20} fontFamily={BrandTokens.fonts.main} fill={BrandTokens.ink}>Food App</text>
+
+      {state === 'browse' && (
+        <g>
+          <clipPath id="menu-clip">
+            <rect x={22} y={88} width={pw - 44} height={198} rx={10} />
+          </clipPath>
+          <g clipPath="url(#menu-clip)">
+            <g transform={`translate(0 ${(-browseScroll * 52).toFixed(1)})`}>
+              <rect x={26} y={94} width={pw - 52} height={54} rx={12} fill={browseSelected ? BrandTokens.pastelGreen : '#FFFFFF'} stroke={BrandTokens.ink} strokeWidth={browseSelected ? 2.4 : 1.6} />
+              <text x={38} y={118} fontSize={17} fontFamily={BrandTokens.fonts.main} fill={BrandTokens.ink}>Masala Bowl</text>
+              <text x={38} y={138} fontSize={14} fontFamily={BrandTokens.fonts.code} fill={BrandTokens.secondary}>₹299 {browseSelected ? '· Added ✓' : ''}</text>
+
+              <rect x={26} y={156} width={pw - 52} height={54} rx={12} fill="#FFFFFF" stroke={BrandTokens.ink} strokeWidth={1.6} />
+              <text x={38} y={180} fontSize={17} fontFamily={BrandTokens.fonts.main} fill={BrandTokens.ink}>Garlic Naan</text>
+              <text x={38} y={200} fontSize={14} fontFamily={BrandTokens.fonts.code} fill={BrandTokens.secondary}>₹60 · Fresh</text>
+
+              <rect x={26} y={218} width={pw - 52} height={54} rx={12} fill="#FFFFFF" stroke={BrandTokens.ink} strokeWidth={1.6} />
+              <text x={38} y={242} fontSize={17} fontFamily={BrandTokens.fonts.main} fill={BrandTokens.ink}>Mango Lassi</text>
+              <text x={38} y={262} fontSize={14} fontFamily={BrandTokens.fonts.code} fill={BrandTokens.secondary}>₹90 · Chilled</text>
+            </g>
+          </g>
+          <rect x={26} y={292} width={pw - 52} height={38} rx={12} fill={browseSelected ? BrandTokens.pastelYellow : BrandTokens.pastelBlue} stroke={BrandTokens.ink} strokeWidth={1.8} />
+          <text x={pw / 2} y={316} textAnchor="middle" fontSize={16} fontFamily={BrandTokens.fonts.code} fill={BrandTokens.ink}>
+            {browseSelected ? 'Cart: 1 item (₹299)' : 'GET /menu · Browsing'}
+          </text>
+        </g>
+      )}
 
       {state === 'order' && (
         <g>

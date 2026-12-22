@@ -1,0 +1,49 @@
+{
+  "trim_window_s": [
+    4.3,
+    28.5
+  ],
+  "samples": {
+    "sample_A_original_human": {
+      "source": "/Users/mindshine/.gemini/antigravity/brain/19a926c5-d9e1-4af8-8993-2338e5ebe81b/.user_uploaded/uploaded_media_1796804929986.m4a",
+      "cleanup": "Trim leading/trailing silence + 80Hz highpass rumble filter + BS.1770 normalization",
+      "duration_s": 24.149,
+      "lufs": -17.3,
+      "dbtp": -1.5,
+      "transcript": "",
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_human_benchmark/2026-12-09/sample_A_original_human.wav"
+    },
+    "sample_B_female_converted": {
+      "target_ref": "kyutai/tts-voices/alba-mackenna/casual.wav (CC-BY-4.0)",
+      "seed_vc_model": "Plachta/Seed-VC DiT_seed_v2_uvit_whisper_small_wavenet_bigvgan_pruned.pth",
+      "settings": {
+        "f0_condition": false,
+        "diffusion_steps": 35,
+        "length_adjust": 1.0,
+        "inference_cfg_rate": 0.7,
+        "fp16": true
+      },
+      "duration_s": 24.149,
+      "gen_time_s": 208.809,
+      "lufs": -16.3,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_human_benchmark/2026-12-09/sample_B_female_converted.wav"
+    },
+    "sample_C_male_converted": {
+      "target_ref": "kyutai/tts-voices/vctk/p259_023_enhanced.wav (CC-BY-4.0)",
+      "seed_vc_model": "Plachta/Seed-VC DiT_seed_v2_uvit_whisper_small_wavenet_bigvgan_pruned.pth",
+      "settings": {
+        "f0_condition": false,
+        "diffusion_steps": 35,
+        "length_adjust": 1.0,
+        "inference_cfg_rate": 0.7,
+        "fp16": true
+      },
+      "duration_s": 24.149,
+      "gen_time_s": 213.497,
+      "lufs": -16.45,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_human_benchmark/2026-12-09/sample_C_male_converted.wav"
+    }
+  }
+}

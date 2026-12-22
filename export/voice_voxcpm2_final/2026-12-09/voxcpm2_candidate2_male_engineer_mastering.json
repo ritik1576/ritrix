@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate2_male_engineer_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate2_male_engineer.wav",
+  "duration_seconds": 17.120166666666666,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 2.0064349149536325,
+  "maximum_limiter_reduction_db": 1.0156437154658113,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -18.083255876019763,
+    "true_peak_dbtp": -2.562864251351433,
+    "sample_peak_dbfs": -2.567612160553951
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.122087442112072,
+    "true_peak_dbtp": -1.5001025712392655,
+    "sample_peak_dbfs": -1.576841719016138
+  }
+}

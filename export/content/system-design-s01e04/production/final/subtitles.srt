@@ -1,0 +1,74 @@
+1
+00:00:00,000 --> 00:00:01,520
+Ever wonder what happens behind the
+
+2
+00:00:01,520 --> 00:00:02,780
+scenes when you tap Place Order?
+
+3
+00:00:03,600 --> 00:00:05,020
+Welcome to Part 4 of System
+
+4
+00:00:05,020 --> 00:00:07,940
+Design. Your phone app is the
+
+5
+00:00:07,940 --> 00:00:09,760
+client. Every time you browse a
+
+6
+00:00:09,760 --> 00:00:11,300
+menu or pick a meal, it
+
+7
+00:00:11,300 --> 00:00:12,700
+asks the backend for data.
+
+8
+00:00:14,120 --> 00:00:15,740
+An API defines how software components
+
+9
+00:00:15,740 --> 00:00:17,640
+talk. Your app turns your order
+
+10
+00:00:17,640 --> 00:00:19,180
+into a structured post -orders
+request.
+
+11
+00:00:20,160 --> 00:00:21,780
+Server software receives that request,
+
+12
+00:00:22,340 --> 00:00:24,560
+validates your items, calculates the
+total,
+
+13
+00:00:25,080 --> 00:00:26,260
+and saves the order in the
+
+14
+00:00:26,260 --> 00:00:29,220
+database. It replies with 201 Created,
+
+15
+00:00:30,120 --> 00:00:31,180
+and your app flips to order
+
+16
+00:00:31,180 --> 00:00:34,620
+confirmed. Clients send requests,
+service
+
+17
+00:00:34,620 --> 00:00:37,340
+process and reply, and APIs connect
+
+18
+00:00:37,340 --> 00:00:39,660
+them. Follow Ritrix for Part 5.

@@ -1,0 +1,47 @@
+{
+  "A_kokoro_baseline": {
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "backend": "mlx-audio",
+    "voice": "af_heart",
+    "speed": 0.83,
+    "text": "Ever wonder what actually happens when you tap Place Order? Your app sends an API request to the server. The server validates your cart, saves the order in the database, and sends back an HTTP 201 Created response, turning your tap into a confirmed order.",
+    "duration_s": 19.615,
+    "gen_time_s": 4.481,
+    "lufs": -16.201340556903904,
+    "dbtp": -1.499939923839648,
+    "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_A_kokoro_baseline_dry.wav"
+  },
+  "B_kokoro_optimized": {
+    "model": "mlx-community/Kokoro-82M-bf16",
+    "backend": "mlx-audio",
+    "voice": "af_heart",
+    "speed_beats": [
+      0.9,
+      0.88,
+      0.88
+    ],
+    "pause_ms_between_beats": [
+      220,
+      220,
+      0
+    ],
+    "text": "Ever wonder what actually happens... when you tap, Place Order? Your app sends an A-P-I request... to the server. The server validates your cart, saves the order in the database, and sends back an H-T-T-P two-oh-one Created response \u2014 turning your tap, into a confirmed order.",
+    "duration_s": 18.353,
+    "gen_time_s": 3.698,
+    "lufs": -16.39477685223631,
+    "dbtp": -1.5000770505861902,
+    "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_B_kokoro_optimized_dry.wav"
+  },
+  "C_qwen3_voicedesign": {
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+    "backend": "mlx-audio",
+    "speed": 1.0,
+    "instruct": "A warm, confident, friendly female software engineer in her late 20s teaching a beginner. Curious, engaging opening, natural conversational rhythm, subtle smile and warmth, clear emphasis on key technical words, steady unhurried teaching pace, clean studio voice.",
+    "text": "Ever wonder what actually happens when you tap Place Order? Your app sends an API request to the server. The server validates your cart, saves the order in the database, and sends back an HTTP 201 Created response \u2014 turning your tap into a confirmed order.",
+    "duration_s": 20.238,
+    "gen_time_s": 20.922,
+    "lufs": -16.07950741476536,
+    "dbtp": -1.5001256049612897,
+    "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/abc_comparison/sample_C_qwen3_voicedesign_dry.wav"
+  }
+}

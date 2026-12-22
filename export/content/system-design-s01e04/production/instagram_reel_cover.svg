@@ -6,9 +6,9 @@
 <text x="540" y="745" text-anchor="middle" class="m" font-size="74" fill="#171717">Client-Server</text>
 <text x="540" y="845" text-anchor="middle" class="m" font-size="74" fill="#D64B32">&amp; API Fundamentals</text>
 <line x1="230" y1="875" x2="850" y2="875" stroke="#D64B32" stroke-width="6" stroke-linecap="round"/>
-<rect x="140" y="960" width="800" height="330" rx="28" fill="#A9D7F5" stroke="#171717" stroke-width="4"/>
-<text x="540" y="1065" text-anchor="middle" class="m" font-size="44" fill="#171717">Client (App) → POST /orders → Server</text>
-<text x="540" y="1165" text-anchor="middle" class="m" font-size="44" fill="#171717">Save to DB → 201 Created → Confirmed!</text>
+<rect x="76" y="960" width="928" height="330" rx="28" fill="#A9D7F5" stroke="#171717" stroke-width="4"/>
+<text x="540" y="1065" text-anchor="middle" class="m" font-size="34" fill="#171717">Client (App) → POST /orders → Server</text>
+<text x="540" y="1165" text-anchor="middle" class="m" font-size="34" fill="#171717">Save to DB → 201 Created → Confirmed!</text>
 <text x="540" y="1245" text-anchor="middle" class="m" font-size="32" fill="#787872">System Design · From Zero to Scale</text>
 <text x="540" y="1835" text-anchor="middle" class="m" font-size="32" fill="#171717">RITRIX · @ritrrix</text>
 </svg>

@@ -1,0 +1,12 @@
+[
+  { "frame": 2, "fps": 30, "event": "hook_open", "note": "Claude Duet phone zoom-in" },
+  { "frame": 50, "fps": 30, "event": "concept_reveal", "note": "$500 / WEEK promo badge pop" },
+  { "frame": 236, "fps": 30, "event": "scene_transition", "note": "Switch to Remote Control & Deploy" },
+  { "frame": 255, "fps": 30, "event": "text_reveal", "note": "Remote Computer Control" },
+  { "frame": 405, "fps": 30, "event": "server_process", "note": "GitHub & Vercel Live Deployment" },
+  { "frame": 555, "fps": 30, "event": "success", "note": "Deployed Live" },
+  { "frame": 587, "fps": 30, "event": "scene_transition", "note": "Switch to Weekly Credits" },
+  { "frame": 608, "fps": 30, "event": "text_reveal", "note": "Pro/Max/Ultra/Team tiers" },
+  { "frame": 714, "fps": 30, "event": "scene_transition", "note": "Switch to Comment/DM CTA" },
+  { "frame": 750, "fps": 30, "event": "cta_follow", "note": "Comment SEND -> Auto DM sent" }
+]

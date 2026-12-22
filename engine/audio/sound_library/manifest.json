@@ -1,0 +1,161 @@
+{
+  "library_version": "1.0",
+  "sample_rate_hz": 48000,
+  "assets": {
+    "opening_impact": {
+      "category": "hook",
+      "title": "Cinematic whoosh deep impact",
+      "file": "opening_impact.wav",
+      "duration_s": 1.4,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1143/1143-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/impact/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "camera_whoosh": {
+      "category": "camera",
+      "title": "Fast whoosh transition",
+      "file": "camera_whoosh.wav",
+      "duration_s": 0.9,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/whoosh/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "button_tap": {
+      "category": "ui_button",
+      "title": "Select click",
+      "file": "button_tap.wav",
+      "duration_s": 0.35,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1109/1109-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/click/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "text_pop": {
+      "category": "text_reveal",
+      "title": "Explainer video pops whoosh light pop",
+      "file": "text_pop.wav",
+      "duration_s": 0.169,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/3005/3005-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/pop/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "typing_burst": {
+      "category": "typing",
+      "title": "Typing on a laptop keyboard",
+      "file": "typing_burst.wav",
+      "duration_s": 1.2,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2531/2531-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/keyboard/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "packet_whoosh": {
+      "category": "data_packet",
+      "title": "Air woosh",
+      "file": "packet_whoosh.wav",
+      "duration_s": 0.8,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1489/1489-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/whoosh/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "server_process": {
+      "category": "server",
+      "title": "Software interface start",
+      "file": "server_process.wav",
+      "duration_s": 1.1,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2574/2574-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/notification/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "db_write": {
+      "category": "database",
+      "title": "Sci fi click",
+      "file": "db_write.wav",
+      "duration_s": 0.596,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/900/900-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/click/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "scene_flash": {
+      "category": "transition",
+      "title": "Camera digital shutter",
+      "file": "scene_flash.wav",
+      "duration_s": 0.5,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/1432/1432-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/camera/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "concept_riser": {
+      "category": "reveal",
+      "title": "Fast small sweep transition",
+      "file": "concept_riser.wav",
+      "duration_s": 0.723,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/166/166-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/transition/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "success_chime": {
+      "category": "success",
+      "title": "Correct answer tone",
+      "file": "success_chime.wav",
+      "duration_s": 1.0,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/2870/2870-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/notification/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "error_buzz": {
+      "category": "error",
+      "title": "Wrong answer bass buzzer",
+      "file": "error_buzz.wav",
+      "duration_s": 1.0,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/948/948-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/error/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "cta_bell": {
+      "category": "cta",
+      "title": "Bell notification",
+      "file": "cta_bell.wav",
+      "duration_s": 1.2,
+      "source_url": "https://assets.mixkit.co/active_storage/sfx/933/933-preview.mp3",
+      "source_page": "https://mixkit.co/free-sound-effects/bell/",
+      "license": "Mixkit Sound Effects Free License",
+      "license_url": "https://mixkit.co/license/#sfxFree",
+      "attribution_required": false
+    },
+    "bgm_tech_groove": {
+      "category": "bgm",
+      "title": "Digital Clouds",
+      "file": "bgm_tech_groove.wav",
+      "duration_s": 101.016,
+      "source_url": "https://assets.mixkit.co/music/175/175.mp3",
+      "source_page": "https://mixkit.co/free-stock-music/tag/technology/",
+      "license": "Mixkit Stock Music Free License",
+      "license_url": "https://mixkit.co/license/#musicFree",
+      "attribution_required": false
+    }
+  },
+  "channels": 2
+}

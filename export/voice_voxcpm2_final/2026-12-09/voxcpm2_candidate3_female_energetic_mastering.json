@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate3_female_energetic_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate3_female_energetic.wav",
+  "duration_seconds": 16.320166666666665,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 6.014102658097741,
+  "maximum_limiter_reduction_db": 5.029095981309359,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -20.860165774518325,
+    "true_peak_dbtp": -2.6719021467425152,
+    "sample_peak_dbfs": -2.6719021467425152
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.254954750676383,
+    "true_peak_dbtp": -1.4998475229718196,
+    "sample_peak_dbfs": -1.6852628328343646
+  }
+}

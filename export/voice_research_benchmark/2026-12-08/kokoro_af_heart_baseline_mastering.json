@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/kokoro_af_heart_baseline_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/kokoro_af_heart_baseline_dry.wav",
+  "duration_seconds": 21.85,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 9.372146452711576,
+  "maximum_limiter_reduction_db": 3.479046763692013,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -25.473104674155145,
+    "true_peak_dbtp": -7.627290533945183,
+    "sample_peak_dbfs": -7.80132548984022
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.469273110954195,
+    "true_peak_dbtp": -1.4999452100367436,
+    "sample_peak_dbfs": -1.9082325765308006
+  }
+}

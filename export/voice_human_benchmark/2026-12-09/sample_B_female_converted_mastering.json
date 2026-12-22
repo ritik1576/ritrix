@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_human_benchmark/2026-12-09/_female_24k.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_human_benchmark/2026-12-09/sample_B_female_converted.wav",
+  "duration_seconds": 24.148791666666668,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": -1.3346286243291872,
+  "maximum_limiter_reduction_db": 0.4316300618835287,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -14.93163006188353,
+    "true_peak_dbtp": 0.21126402637767122,
+    "sample_peak_dbfs": 0.0
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.297803563992623,
+    "true_peak_dbtp": -1.5000556483306704,
+    "sample_peak_dbfs": -1.76609547433458
+  }
+}

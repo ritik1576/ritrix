@@ -1,0 +1,15 @@
+[
+  { "frame": 0,   "fps": 30, "event": "hook_open",        "note": "Opening hook: Tap Place Order" },
+  { "frame": 24,  "fps": 30, "event": "button_tap",       "note": "Customer taps Place Order button" },
+  { "frame": 62,  "fps": 30, "event": "camera_move",      "note": "Layout shift: phone top-left, server reveals" },
+  { "frame": 86,  "fps": 30, "event": "packet_send",      "note": "POST /orders packet travels to server" },
+  { "frame": 145, "fps": 30, "event": "camera_move",      "note": "Focus on Server Processes" },
+  { "frame": 155, "fps": 30, "event": "server_process",   "note": "Server validates cart and builds order #4821" },
+  { "frame": 225, "fps": 30, "event": "scene_transition", "note": "Transition to Save to Database" },
+  { "frame": 242, "fps": 30, "event": "packet_send",      "note": "INSERT #4821 packet travels to DB" },
+  { "frame": 260, "fps": 30, "event": "db_insert",        "note": "Commit order record #4821" },
+  { "frame": 295, "fps": 30, "event": "text_reveal",      "note": "Return Response heading & 201 Created reveal" },
+  { "frame": 312, "fps": 30, "event": "packet_return",    "note": "201 Created response returns to phone" },
+  { "frame": 355, "fps": 30, "event": "success",          "note": "Order Confirmed! spring pop" },
+  { "frame": 378, "fps": 30, "event": "cta_follow",       "note": "RITRIX @ritrrix follow CTA" }
+]

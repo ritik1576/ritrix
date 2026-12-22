@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/poc_dry_narration_raw.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_expressive_benchmark/2026-12-08/poc_dry_narration_mastered.wav",
+  "duration_seconds": 9.679416666666667,
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 3.9440345289111596,
+  "maximum_limiter_reduction_db": 3.452138565898226,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -19.882391968419807,
+    "true_peak_dbtp": -1.992150013984859,
+    "sample_peak_dbfs": -2.100540559846797
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.12444620481978,
+    "true_peak_dbtp": -1.4999792372053966,
+    "sample_peak_dbfs": -1.6086838605431426
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "word_count": 52,
+  "samples": {
+    "ming3_conversational_slow": {
+      "model": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+      "voice": "US_Emma",
+      "instruct": "{\"audio_sequence\": [{\"\u5e8f\u53f7\": 1, \"\u8bf4\u8bdd\u4eba\": \"speaker_1\", \"\u65b9\u8a00\": null, \"\u98ce\u683c\": \"warm, curious, friendly software engineer teaching a beginner, conversational rhythm, clear word emphasis\", \"\u8bed\u901f\": \"\u6162\u901f\", \"\u57fa\u9891\": null, \"\u97f3\u91cf\": null, \"\u60c5\u611f\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"US_Emma\"}]}",
+      "paragraph_pause_ms": 220,
+      "duration_s": 19.88,
+      "estimated_wpm": 156.9,
+      "gen_time_s": 30.379,
+      "peak_mlx_mb": 3050.9,
+      "lufs": -16.12,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-09_refined/ming3_US_Emma_conversational_slow_dry.wav"
+    },
+    "chatterbox_paced": {
+      "model": "mlx-community/chatterbox-fp16",
+      "voice": "default (conds.safetensors)",
+      "exaggeration": 0.55,
+      "cfg_weight": 0.75,
+      "paragraph_pause_ms": 250,
+      "duration_s": 15.76,
+      "estimated_wpm": 198.0,
+      "gen_time_s": 37.358,
+      "peak_mlx_mb": 3836.5,
+      "lufs": -16.44,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-09_refined/chatterbox_paced_dry.wav"
+    }
+  }
+}

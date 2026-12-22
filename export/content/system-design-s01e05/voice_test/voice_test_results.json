@@ -1,0 +1,26 @@
+[
+  {
+    "name": "ep05_sample_english",
+    "wav": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e05/voice_test/ep05_sample_english.wav",
+    "duration_s": 12.32,
+    "gen_time_s": 60.54,
+    "input_lufs": "-19.53",
+    "target_lufs": -16.0
+  },
+  {
+    "name": "ep05_sample_hinglish_base_instruct",
+    "wav": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e05/voice_test/ep05_sample_hinglish_base_instruct.wav",
+    "duration_s": 15.36,
+    "gen_time_s": 143.74,
+    "input_lufs": "-19.35",
+    "target_lufs": -16.0
+  },
+  {
+    "name": "ep05_sample_hinglish_indian_instruct",
+    "wav": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e05/voice_test/ep05_sample_hinglish_indian_instruct.wav",
+    "duration_s": 27.36,
+    "gen_time_s": 169.94,
+    "input_lufs": "-19.90",
+    "target_lufs": -16.0
+  }
+]

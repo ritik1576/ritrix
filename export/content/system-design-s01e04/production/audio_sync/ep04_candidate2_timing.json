@@ -1,0 +1,973 @@
+{
+  "title": "Client-Server Architecture and API Fundamentals",
+  "provider": "voxcpm2-mlx",
+  "model": "mlx-community/VoxCPM2-8bit",
+  "modelRevision": "d52725898a06",
+  "voiceProfile": "ritrix_voxcpm2_male_engineer_v1",
+  "reference": "kyutai/tts-voices/vctk/p259_023_enhanced.wav (323332d33f99, CC-BY-4.0)",
+  "instruct": "Warm, youthful, confident male software engineer explaining a technical concept to a beginner; curious opening, unhurried conversational pace around 145 words per minute, natural emphasis and engaging storytelling, friendly approachable tone",
+  "cfgValue": 2.0,
+  "inferenceTimesteps": 10,
+  "language": "en",
+  "audioFile": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e04/production/audio_sync/ep04_candidate2_male_dry_narration.wav",
+  "audioDuration": 40.031,
+  "finalHoldSeconds": 2.0,
+  "videoDuration": 42.031,
+  "frameRate": 30,
+  "resolution": "1080x1920",
+  "transcript": "Ever wonder what happens behind the scenes when you tap Place Order? Welcome to part 4 of System Design. Your phone app is the client. Every time you browse a menu or pick a meal, it asks the backend for data. An API defines how software components talk. Your app turns your order into a structured post-orders request. Server software receives that request, validates your items, calculates the total, and saves the order in the database. It replies with 201 created, and your app flips to order confirmed. Clients send requests, service process and reply, and APIs connect them. Follow Ritrix for part 5.",
+  "sceneTimings": [
+    {
+      "sceneIndex": 0,
+      "scene": "Opening hook & series intro",
+      "start": 0.0,
+      "end": 6.63,
+      "narrationStart": 0.0,
+      "narrationEnd": 6.08
+    },
+    {
+      "sceneIndex": 1,
+      "scene": "What a client is",
+      "start": 6.63,
+      "end": 13.9,
+      "narrationStart": 6.63,
+      "narrationEnd": 13.35
+    },
+    {
+      "sceneIndex": 2,
+      "scene": "API explanation & request",
+      "start": 13.9,
+      "end": 20.21,
+      "narrationStart": 13.9,
+      "narrationEnd": 19.66
+    },
+    {
+      "sceneIndex": 3,
+      "scene": "Server processes and saves to database",
+      "start": 20.21,
+      "end": 27.481,
+      "narrationStart": 20.21,
+      "narrationEnd": 26.931
+    },
+    {
+      "sceneIndex": 4,
+      "scene": "Response returns to client",
+      "start": 27.481,
+      "end": 32.831,
+      "narrationStart": 27.481,
+      "narrationEnd": 32.281
+    },
+    {
+      "sceneIndex": 5,
+      "scene": "Animated recap, Part 5 teaser & CTA",
+      "start": 32.831,
+      "end": 42.031,
+      "narrationStart": 32.831,
+      "narrationEnd": 40.031
+    }
+  ],
+  "wordTimings": [
+    {
+      "word": "Ever",
+      "start": 0.0,
+      "end": 0.34,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "wonder",
+      "start": 0.34,
+      "end": 0.52,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "what",
+      "start": 0.52,
+      "end": 0.76,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "happens",
+      "start": 0.76,
+      "end": 0.98,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "behind",
+      "start": 0.98,
+      "end": 1.36,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 1.36,
+      "end": 1.52,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "scenes",
+      "start": 1.52,
+      "end": 1.74,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "when",
+      "start": 1.74,
+      "end": 1.96,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "you",
+      "start": 1.96,
+      "end": 2.08,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "tap",
+      "start": 2.08,
+      "end": 2.26,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Place",
+      "start": 2.26,
+      "end": 2.54,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Order?",
+      "start": 2.54,
+      "end": 2.78,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Welcome",
+      "start": 3.6,
+      "end": 3.88,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "to",
+      "start": 3.88,
+      "end": 4.06,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "part",
+      "start": 4.06,
+      "end": 4.22,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "4",
+      "start": 4.22,
+      "end": 4.6,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "of",
+      "start": 4.6,
+      "end": 4.8,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "System",
+      "start": 4.8,
+      "end": 5.02,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Design.",
+      "start": 5.02,
+      "end": 5.44,
+      "sceneIndex": 0,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Your",
+      "start": 6.92,
+      "end": 7.12,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "phone",
+      "start": 7.12,
+      "end": 7.34,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 7.34,
+      "end": 7.58,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "is",
+      "start": 7.58,
+      "end": 7.82,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 7.82,
+      "end": 7.94,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "client.",
+      "start": 7.94,
+      "end": 8.2,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Every",
+      "start": 8.74,
+      "end": 8.9,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "time",
+      "start": 8.9,
+      "end": 9.2,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "you",
+      "start": 9.2,
+      "end": 9.36,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "browse",
+      "start": 9.36,
+      "end": 9.52,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 9.52,
+      "end": 9.76,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "menu",
+      "start": 9.76,
+      "end": 9.96,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "or",
+      "start": 9.96,
+      "end": 10.24,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "pick",
+      "start": 10.24,
+      "end": 10.42,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 10.42,
+      "end": 10.56,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "meal,",
+      "start": 10.56,
+      "end": 10.78,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "it",
+      "start": 11.26,
+      "end": 11.3,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "asks",
+      "start": 11.3,
+      "end": 11.54,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 11.54,
+      "end": 11.86,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "backend",
+      "start": 11.86,
+      "end": 12.12,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "for",
+      "start": 12.12,
+      "end": 12.46,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "data.",
+      "start": 12.46,
+      "end": 12.7,
+      "sceneIndex": 1,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "An",
+      "start": 14.12,
+      "end": 14.2,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "API",
+      "start": 14.2,
+      "end": 14.4,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "defines",
+      "start": 14.4,
+      "end": 15.0,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "how",
+      "start": 15.0,
+      "end": 15.18,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "software",
+      "start": 15.18,
+      "end": 15.46,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "components",
+      "start": 15.46,
+      "end": 15.74,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "talk.",
+      "start": 15.74,
+      "end": 16.2,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Your",
+      "start": 16.78,
+      "end": 16.82,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 16.82,
+      "end": 17.0,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "turns",
+      "start": 17.0,
+      "end": 17.28,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "your",
+      "start": 17.28,
+      "end": 17.4,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "order",
+      "start": 17.4,
+      "end": 17.64,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "into",
+      "start": 17.64,
+      "end": 17.88,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "a",
+      "start": 17.88,
+      "end": 17.98,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "structured",
+      "start": 17.98,
+      "end": 18.28,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "post",
+      "start": 18.28,
+      "end": 18.56,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "-orders",
+      "start": 18.56,
+      "end": 18.84,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "request.",
+      "start": 18.84,
+      "end": 19.18,
+      "sceneIndex": 2,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Server",
+      "start": 20.16,
+      "end": 20.4,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "software",
+      "start": 20.4,
+      "end": 20.8,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "receives",
+      "start": 20.8,
+      "end": 21.2,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "that",
+      "start": 21.2,
+      "end": 21.5,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "request,",
+      "start": 21.5,
+      "end": 21.78,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "validates",
+      "start": 22.34,
+      "end": 22.82,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "your",
+      "start": 22.82,
+      "end": 22.92,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "items,",
+      "start": 22.92,
+      "end": 23.2,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "calculates",
+      "start": 24.0,
+      "end": 24.0,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 24.0,
+      "end": 24.32,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "total,",
+      "start": 24.32,
+      "end": 24.56,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 25.08,
+      "end": 25.16,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "saves",
+      "start": 25.16,
+      "end": 25.36,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 25.36,
+      "end": 25.62,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "order",
+      "start": 25.62,
+      "end": 25.84,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "in",
+      "start": 25.84,
+      "end": 26.16,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "the",
+      "start": 26.16,
+      "end": 26.26,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "database.",
+      "start": 26.26,
+      "end": 26.58,
+      "sceneIndex": 3,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "It",
+      "start": 27.48,
+      "end": 27.58,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "replies",
+      "start": 27.58,
+      "end": 27.92,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "with",
+      "start": 27.92,
+      "end": 28.2,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "201",
+      "start": 28.2,
+      "end": 28.56,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "created,",
+      "start": 28.56,
+      "end": 29.22,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 30.12,
+      "end": 30.18,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "your",
+      "start": 30.18,
+      "end": 30.3,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "app",
+      "start": 30.3,
+      "end": 30.5,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "flips",
+      "start": 30.5,
+      "end": 30.76,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "to",
+      "start": 30.76,
+      "end": 31.02,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "order",
+      "start": 31.02,
+      "end": 31.18,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "confirmed.",
+      "start": 31.18,
+      "end": 31.56,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Clients",
+      "start": 32.64,
+      "end": 33.2,
+      "sceneIndex": 4,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "send",
+      "start": 33.2,
+      "end": 33.46,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "requests,",
+      "start": 33.46,
+      "end": 33.76,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "service",
+      "start": 34.36,
+      "end": 34.62,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "process",
+      "start": 34.62,
+      "end": 35.08,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 35.08,
+      "end": 35.38,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "reply,",
+      "start": 35.38,
+      "end": 35.56,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "and",
+      "start": 36.32,
+      "end": 36.42,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "APIs",
+      "start": 36.42,
+      "end": 36.72,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "connect",
+      "start": 36.72,
+      "end": 37.34,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "them.",
+      "start": 37.34,
+      "end": 37.66,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Follow",
+      "start": 37.66,
+      "end": 38.44,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "Ritrix",
+      "start": 38.44,
+      "end": 38.82,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "for",
+      "start": 38.82,
+      "end": 39.1,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "part",
+      "start": 39.1,
+      "end": 39.24,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    },
+    {
+      "word": "5.",
+      "start": 39.24,
+      "end": 39.66,
+      "sceneIndex": 5,
+      "alignmentSource": "asr"
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 1.52,
+      "text": "Ever wonder what happens behind the",
+      "lines": [
+        "Ever wonder what happens behind the"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 1.52,
+      "end": 2.78,
+      "text": "scenes when you tap Place Order?",
+      "lines": [
+        "scenes when you tap Place Order?"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 3.6,
+      "end": 5.02,
+      "text": "Welcome to part 4 of System",
+      "lines": [
+        "Welcome to part 4 of System"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 5.02,
+      "end": 7.94,
+      "text": "Design. Your phone app is the",
+      "lines": [
+        "Design. Your phone app is the"
+      ],
+      "sceneIndex": 0
+    },
+    {
+      "start": 7.94,
+      "end": 9.76,
+      "text": "client. Every time you browse a",
+      "lines": [
+        "client. Every time you browse a"
+      ],
+      "sceneIndex": 1
+    },
+    {
+      "start": 9.76,
+      "end": 11.3,
+      "text": "menu or pick a meal, it",
+      "lines": [
+        "menu or pick a meal, it"
+      ],
+      "sceneIndex": 1
+    },
+    {
+      "start": 11.3,
+      "end": 12.7,
+      "text": "asks the backend for data.",
+      "lines": [
+        "asks the backend for data."
+      ],
+      "sceneIndex": 1
+    },
+    {
+      "start": 14.12,
+      "end": 15.74,
+      "text": "An API defines how software components",
+      "lines": [
+        "An API defines how software components"
+      ],
+      "sceneIndex": 2
+    },
+    {
+      "start": 15.74,
+      "end": 17.64,
+      "text": "talk. Your app turns your order",
+      "lines": [
+        "talk. Your app turns your order"
+      ],
+      "sceneIndex": 2
+    },
+    {
+      "start": 17.64,
+      "end": 19.18,
+      "text": "into a structured post -orders request.",
+      "lines": [
+        "into a structured post -orders",
+        "request."
+      ],
+      "sceneIndex": 2
+    },
+    {
+      "start": 20.16,
+      "end": 21.78,
+      "text": "Server software receives that request,",
+      "lines": [
+        "Server software receives that request,"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 22.34,
+      "end": 24.56,
+      "text": "validates your items, calculates the total,",
+      "lines": [
+        "validates your items, calculates the",
+        "total,"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 25.08,
+      "end": 26.26,
+      "text": "and saves the order in the",
+      "lines": [
+        "and saves the order in the"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 26.26,
+      "end": 29.22,
+      "text": "database. It replies with 201 created,",
+      "lines": [
+        "database. It replies with 201 created,"
+      ],
+      "sceneIndex": 3
+    },
+    {
+      "start": 30.12,
+      "end": 31.18,
+      "text": "and your app flips to order",
+      "lines": [
+        "and your app flips to order"
+      ],
+      "sceneIndex": 4
+    },
+    {
+      "start": 31.18,
+      "end": 34.62,
+      "text": "confirmed. Clients send requests, service",
+      "lines": [
+        "confirmed. Clients send requests,",
+        "service"
+      ],
+      "sceneIndex": 4
+    },
+    {
+      "start": 34.62,
+      "end": 37.34,
+      "text": "process and reply, and APIs connect",
+      "lines": [
+        "process and reply, and APIs connect"
+      ],
+      "sceneIndex": 5
+    },
+    {
+      "start": 37.34,
+      "end": 39.66,
+      "text": "them. Follow Ritrix for part 5.",
+      "lines": [
+        "them. Follow Ritrix for part 5."
+      ],
+      "sceneIndex": 5
+    }
+  ]
+}

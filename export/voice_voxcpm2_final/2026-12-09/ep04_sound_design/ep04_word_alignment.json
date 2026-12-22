@@ -1,0 +1,206 @@
+{
+  "duration_s": 10.88,
+  "transcript": "Wait, what happens when you tap Place Order? Your app sends an API request straight to the server. The server checks your cart and builds your order, saves it to the database, and sends back 2000 created, confirming your order.",
+  "words": [
+    {
+      "word": "Wait,",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "word": "what",
+      "start": 0.44,
+      "end": 0.74
+    },
+    {
+      "word": "happens",
+      "start": 0.74,
+      "end": 0.94
+    },
+    {
+      "word": "when",
+      "start": 0.94,
+      "end": 1.2
+    },
+    {
+      "word": "you",
+      "start": 1.2,
+      "end": 1.32
+    },
+    {
+      "word": "tap",
+      "start": 1.32,
+      "end": 1.5
+    },
+    {
+      "word": "Place",
+      "start": 1.5,
+      "end": 1.78
+    },
+    {
+      "word": "Order?",
+      "start": 1.78,
+      "end": 2.0
+    },
+    {
+      "word": "Your",
+      "start": 2.5,
+      "end": 2.54
+    },
+    {
+      "word": "app",
+      "start": 2.54,
+      "end": 2.76
+    },
+    {
+      "word": "sends",
+      "start": 2.76,
+      "end": 3.0
+    },
+    {
+      "word": "an",
+      "start": 3.0,
+      "end": 3.12
+    },
+    {
+      "word": "API",
+      "start": 3.12,
+      "end": 3.34
+    },
+    {
+      "word": "request",
+      "start": 3.34,
+      "end": 3.76
+    },
+    {
+      "word": "straight",
+      "start": 3.76,
+      "end": 4.1
+    },
+    {
+      "word": "to",
+      "start": 4.1,
+      "end": 4.26
+    },
+    {
+      "word": "the",
+      "start": 4.26,
+      "end": 4.32
+    },
+    {
+      "word": "server.",
+      "start": 4.32,
+      "end": 4.52
+    },
+    {
+      "word": "The",
+      "start": 5.04,
+      "end": 5.12
+    },
+    {
+      "word": "server",
+      "start": 5.12,
+      "end": 5.3
+    },
+    {
+      "word": "checks",
+      "start": 5.3,
+      "end": 5.58
+    },
+    {
+      "word": "your",
+      "start": 5.58,
+      "end": 5.76
+    },
+    {
+      "word": "cart",
+      "start": 5.76,
+      "end": 5.94
+    },
+    {
+      "word": "and",
+      "start": 5.94,
+      "end": 6.22
+    },
+    {
+      "word": "builds",
+      "start": 6.22,
+      "end": 6.38
+    },
+    {
+      "word": "your",
+      "start": 6.38,
+      "end": 6.56
+    },
+    {
+      "word": "order,",
+      "start": 6.56,
+      "end": 6.82
+    },
+    {
+      "word": "saves",
+      "start": 7.0,
+      "end": 7.1
+    },
+    {
+      "word": "it",
+      "start": 7.1,
+      "end": 7.3
+    },
+    {
+      "word": "to",
+      "start": 7.3,
+      "end": 7.38
+    },
+    {
+      "word": "the",
+      "start": 7.38,
+      "end": 7.46
+    },
+    {
+      "word": "database,",
+      "start": 7.46,
+      "end": 7.64
+    },
+    {
+      "word": "and",
+      "start": 8.14,
+      "end": 8.18
+    },
+    {
+      "word": "sends",
+      "start": 8.18,
+      "end": 8.36
+    },
+    {
+      "word": "back",
+      "start": 8.36,
+      "end": 8.56
+    },
+    {
+      "word": "2000",
+      "start": 8.56,
+      "end": 8.8
+    },
+    {
+      "word": "created,",
+      "start": 8.8,
+      "end": 9.38
+    },
+    {
+      "word": "confirming",
+      "start": 9.82,
+      "end": 9.96
+    },
+    {
+      "word": "your",
+      "start": 9.96,
+      "end": 10.28
+    },
+    {
+      "word": "order.",
+      "start": 10.28,
+      "end": 10.5
+    }
+  ]
+}

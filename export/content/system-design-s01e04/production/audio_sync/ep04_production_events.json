@@ -1,0 +1,18 @@
+[
+  { "frame": 0,    "fps": 30, "event": "hook_open",        "note": "Opening hook: Tap Place Order" },
+  { "frame": 18,   "fps": 30, "event": "button_tap",       "note": "Immediate Place Order tap" },
+  { "frame": 65,   "fps": 30, "event": "concept_reveal",   "note": "Behind-the-scenes Server & DB silhouette tease" },
+  { "frame": 199,  "fps": 30, "event": "camera_move",      "note": "Scene 1: Phone centers for menu browsing" },
+  { "frame": 282,  "fps": 30, "event": "button_tap",       "note": "User selects Masala Bowl from menu" },
+  { "frame": 417,  "fps": 30, "event": "camera_move",      "note": "Scene 2: Phone top-left, Server reveals" },
+  { "frame": 485,  "fps": 30, "event": "packet_send",      "note": "POST /orders packet travels to server" },
+  { "frame": 606,  "fps": 30, "event": "camera_move",      "note": "Scene 3a: Focus on Server" },
+  { "frame": 625,  "fps": 30, "event": "server_process",   "note": "Server validates and calculates order" },
+  { "frame": 725,  "fps": 30, "event": "scene_transition", "note": "Scene 3b: DB reveals below server" },
+  { "frame": 768,  "fps": 30, "event": "db_insert",        "note": "Commit order record #4821" },
+  { "frame": 824,  "fps": 30, "event": "scene_transition", "note": "Scene 4a: Returning Response" },
+  { "frame": 850,  "fps": 30, "event": "packet_return",    "note": "201 Created response returns to app" },
+  { "frame": 920,  "fps": 30, "event": "success",          "note": "Scene 4b: Order Confirmed! after response arrives" },
+  { "frame": 995,  "fps": 30, "event": "concept_reveal",   "note": "Scene 5: Animated Client-API-Server recap" },
+  { "frame": 1135, "fps": 30, "event": "cta_follow",       "note": "Next: Part 5 + Follow RITRIX (@ritrrix)" }
+]

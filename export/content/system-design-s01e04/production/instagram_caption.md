@@ -9,5 +9,6 @@ Next: Part 5 — Choose a Data Model and Storage.
 
 Follow @ritrrix for Part 5.
 RITRIX · @ritrrix
+Voice ref: VCTK p259 / Kyutai (CC-BY-4.0)
 
 #SystemDesign #ClientServer #APIs #BackendEngineering #RITRIX

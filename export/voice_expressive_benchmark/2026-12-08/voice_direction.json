@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "persona": {
+    "name": "RITRIX Lead Technical Narrator",
+    "voice": "Kokoro af_heart (mlx-audio)",
+    "character": "Warm, confident female software engineer explaining concepts clearly to beginners with curiosity, conversational rhythm, and natural emphasis.",
+    "avoid": ["robotic reading", "exaggerated excitement", "advertising delivery", "excessive dramatic pauses"]
+  },
+  "directionBeats": [
+    {
+      "id": "hook_curious",
+      "intent": "Curious opening hook",
+      "paceHint": "conversational",
+      "pauseAfterMs": 350,
+      "spokenText": "What actually happens... when you tap Place Order?"
+    },
+    {
+      "id": "series_friendly",
+      "intent": "Friendly series introduction",
+      "paceHint": "warm",
+      "pauseAfterMs": 400,
+      "spokenText": "Welcome to Part 4 of System Design — client-server, and A-P-Is."
+    },
+    {
+      "id": "explain_calm",
+      "intent": "Calm technical explanation with clear concept emphasis",
+      "paceHint": "steady",
+      "pauseAfterMs": 250,
+      "spokenText": "Your food delivery phone app is the client; it sends an A-P-I request over the network, to the server."
+    }
+  ],
+  "notes": "Performance instructions (intent, paceHint, pauseAfterMs) are metadata only and are never passed into TTS input text."
+}

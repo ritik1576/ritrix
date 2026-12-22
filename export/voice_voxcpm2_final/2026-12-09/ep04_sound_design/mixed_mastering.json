@@ -1,0 +1,24 @@
+{
+  "input": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/ep04_sound_design/mixed_raw_48k.wav",
+  "output": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/ep04_sound_design/mixed_mastered.wav",
+  "duration_seconds": 14.0,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "target_lufs": -16.0,
+  "maximum_true_peak_dbtp": -1.0,
+  "limiter_ceiling_dbfs": -1.5,
+  "applied_gain_db": 1.611011498607214,
+  "maximum_limiter_reduction_db": 1.2786667856181533,
+  "meter": "ITU-R BS.1770 K-weighting, 400 ms blocks, 100 ms step, absolute and relative gates",
+  "true_peak_meter": "Lanczos-windowed sinc 4x oversampling",
+  "before": {
+    "integrated_loudness_lufs": -17.677658702062914,
+    "true_peak_dbtp": -1.8699349148211595,
+    "sample_peak_dbfs": -1.89899191644476
+  },
+  "after": {
+    "integrated_loudness_lufs": -16.122334822266772,
+    "true_peak_dbtp": -1.4999985151697173,
+    "sample_peak_dbfs": -1.566676838232786
+  }
+}

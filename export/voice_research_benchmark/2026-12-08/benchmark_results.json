@@ -1,0 +1,77 @@
+{
+  "script": "Wait. What actually happens when you tap Place Order?\n\nYour phone sends a request to the server.\n\nBut here's the interesting part. Your phone doesn't process the entire order.\n\nThe server checks the details, saves your order, and sends a response back.\n\nAnd that's how your app knows the order is confirmed.",
+  "samples": {
+    "kokoro_baseline": {
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "voice": "af_heart",
+      "speed": 0.83,
+      "sample_rate": 24000,
+      "load_time_s": 0.441,
+      "gen_time_s": 11.076,
+      "peak_mlx_mb": 1485.8,
+      "duration_s": 21.85,
+      "lufs": -16.47,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/kokoro_af_heart_baseline_dry.wav"
+    },
+    "ming3_neutral": {
+      "model": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+      "voice": "US_Emma",
+      "instruct": null,
+      "speed": 1.0,
+      "sample_rate": 44100,
+      "load_time_s": 7.587,
+      "gen_time_s": 45.91,
+      "peak_mlx_mb": 3076.2,
+      "process_max_rss_mb": 539.4,
+      "duration_s": 17.7,
+      "lufs": -16.22,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/ming3_US_Emma_neutral_dry.wav"
+    },
+    "ming3_expressive": {
+      "model": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+      "voice": "US_Emma (via ming3_instruction ip + emotion)",
+      "instruct": "{\"audio_sequence\": [{\"\u5e8f\u53f7\": 1, \"\u8bf4\u8bdd\u4eba\": \"speaker_1\", \"\u65b9\u8a00\": null, \"\u98ce\u683c\": null, \"\u8bed\u901f\": null, \"\u57fa\u9891\": null, \"\u97f3\u91cf\": null, \"\u60c5\u611f\": \"\u9ad8\u5174\", \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"US_Emma\"}]}",
+      "speed": 1.0,
+      "sample_rate": 44100,
+      "gen_time_s": 74.682,
+      "peak_mlx_mb": 3062.6,
+      "process_max_rss_mb": 539.4,
+      "duration_s": 17.1,
+      "lufs": -16.42,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/ming3_US_Emma_expressive_dry.wav"
+    },
+    "chatterbox_neutral": {
+      "model": "mlx-community/chatterbox-fp16",
+      "voice": "default (conds.safetensors)",
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "sample_rate": 24000,
+      "load_time_s": 3.52,
+      "gen_time_s": 64.739,
+      "peak_mlx_mb": 4743.3,
+      "process_max_rss_mb": 1494.1,
+      "duration_s": 13.36,
+      "lufs": -16.8,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/chatterbox_neutral_dry.wav"
+    },
+    "chatterbox_conversational": {
+      "model": "mlx-community/chatterbox-fp16",
+      "voice": "default (conds.safetensors)",
+      "exaggeration": 0.65,
+      "cfg_weight": 0.4,
+      "sample_rate": 24000,
+      "load_time_s": 3.52,
+      "gen_time_s": 42.906,
+      "peak_mlx_mb": 4690.8,
+      "process_max_rss_mb": 1494.1,
+      "duration_s": 11.88,
+      "lufs": -16.7,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_research_benchmark/2026-12-08/chatterbox_conversational_dry.wav"
+    }
+  }
+}

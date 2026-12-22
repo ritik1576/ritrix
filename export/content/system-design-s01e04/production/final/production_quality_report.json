@@ -1,0 +1,69 @@
+{
+  "episode": "system_design_s01e04",
+  "title": "Client-Server Architecture & API Fundamentals",
+  "status": "ready_for_human_listening_and_publishing",
+  "video": {
+    "path": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e04/production/final/system_design_s01e04_publishing.mp4",
+    "codec": "h264",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_seconds": 42.03,
+    "total_frames": 1261
+  },
+  "narration": {
+    "dry_path": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e04/production/audio_sync/ep04_candidate2_male_dry_narration.wav",
+    "duration_seconds": 40.031,
+    "sample_rate_hz": 48000,
+    "model": "mlx-community/VoxCPM2-8bit",
+    "model_revision": "d52725898a06",
+    "reference_audio": "kyutai/tts-voices/vctk/p259_023_enhanced.wav",
+    "reference_revision": "323332d33f99",
+    "reference_license": "CC-BY-4.0",
+    "attribution": "VCTK p259 / Kyutai (CC-BY-4.0)",
+    "cfg_value": 2.0,
+    "inference_timesteps": 10,
+    "instruct": "Warm, youthful, confident male software engineer explaining a technical concept to a beginner; curious opening, unhurried conversational pace around 145 words per minute, natural emphasis and engaging storytelling, friendly approachable tone",
+    "fallback_preserved": "engine/voice/.env (Kokoro af_heart)"
+  },
+  "audio_mastering": {
+    "codec": "aac",
+    "sample_rate_hz": 48000,
+    "channels": "stereo",
+    "bitrate_kbps": 214,
+    "integrated_lufs": -16.1,
+    "true_peak_dbfs": -1.5,
+    "lra_lu": 3.2,
+    "stereo_width": {
+      "mid_db": -19.2,
+      "side_db": -33.91,
+      "lr_correlation": 0.9833,
+      "bgm_stem_lr_correlation": 0.8886,
+      "bgm_gain_db": -10.0,
+      "duck_ratio": 2.2,
+      "attack_ms": 25,
+      "release_ms": 350,
+      "stereotools": "mlev=0.92:slev=1.25 (BGM only; narration centered)"
+    }
+  },
+  "subtitles": {
+    "path": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e04/production/final/subtitles.srt",
+    "cue_count": 18,
+    "grammar_verified": [
+      "servers process and reply",
+      "POST /orders",
+      "201 Created",
+      "Order Confirmed",
+      "Part 4",
+      "Part 5",
+      "Ritrix"
+    ]
+  },
+  "visual_checks": {
+    "contact_sheet": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e04/production/final/production_contact_sheet.png",
+    "cover": "/Users/mindshine/Desktop/ritworkspace/test/export/content/system-design-s01e04/production/instagram_reel_cover.png",
+    "safe_area_and_overlap": "verified via decoded contact sheet"
+  },
+  "human_checks_required": [
+    "Subjective listening on headphones and phone speakers before manual publishing"
+  ]
+}

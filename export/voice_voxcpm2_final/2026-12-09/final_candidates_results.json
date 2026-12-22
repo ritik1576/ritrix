@@ -1,0 +1,59 @@
+{
+  "model": "mlx-community/VoxCPM2-8bit (d52725898a06)",
+  "script": "Wait. What actually happens when you tap Place Order? Your phone sends a request to the server. But here's the interesting part \u2014 your phone doesn't process the entire order. The server checks the details, saves your order, and sends a response back. And that's how your app knows the order is confirmed.",
+  "word_count": 53,
+  "load_time_s": 4.872,
+  "candidates": [
+    {
+      "id": "candidate1_alba_female_paced",
+      "filename": "voxcpm2_candidate1_alba_paced.wav",
+      "ref_audio": "/Users/mindshine/.gemini/antigravity/brain/19a926c5-d9e1-4af8-8993-2338e5ebe81b/scratch/target_refs/female_alba_casual.wav",
+      "ref_desc": "kyutai/tts-voices/alba-mackenna/casual.wav (323332d33f99)",
+      "license": "CC-BY-4.0 (Alba MacKenna + Kyutai Pocket TTS / OpenBMB VoxCPM2 Apache-2.0)",
+      "attribution_required": true,
+      "instruct": "Warm, curious, conversational young female software engineer teaching a beginner; unhurried, relaxed natural speaking pace around 145 words per minute, meaningful emphasis on key technical words, natural breathing pauses between sentences, friendly conclusion",
+      "native_sample_rate": 48000,
+      "duration_s": 18.08,
+      "estimated_wpm": 175.9,
+      "gen_time_s": 38.277,
+      "peak_mlx_mb": 7858.9,
+      "lufs": -16.07,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate1_alba_paced.wav"
+    },
+    {
+      "id": "candidate2_male_engineer",
+      "filename": "voxcpm2_candidate2_male_engineer.wav",
+      "ref_audio": "/Users/mindshine/.gemini/antigravity/brain/19a926c5-d9e1-4af8-8993-2338e5ebe81b/scratch/target_refs/male_vctk_p259_paul.wav",
+      "ref_desc": "kyutai/tts-voices/vctk/p259_023_enhanced.wav (323332d33f99)",
+      "license": "CC-BY-4.0 (VCTK p259 + OpenBMB VoxCPM2 Apache-2.0)",
+      "attribution_required": true,
+      "instruct": "Warm, youthful, confident male software engineer explaining a technical concept to a beginner; curious opening, unhurried conversational pace around 145 words per minute, natural emphasis and engaging storytelling, friendly approachable tone",
+      "native_sample_rate": 48000,
+      "duration_s": 17.12,
+      "estimated_wpm": 185.7,
+      "gen_time_s": 62.774,
+      "peak_mlx_mb": 7609.3,
+      "lufs": -16.12,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate2_male_engineer.wav"
+    },
+    {
+      "id": "candidate3_female_energetic_design",
+      "filename": "voxcpm2_candidate3_female_energetic.wav",
+      "ref_audio": null,
+      "ref_desc": "Original synthetic Voice Design (no third-party speaker reference)",
+      "license": "Apache-2.0 (OpenBMB VoxCPM2 / mlx-community/VoxCPM2-8bit)",
+      "attribution_required": false,
+      "instruct": "Naturally expressive, energetic, warm young female tech educator explaining a concept to beginners; curious and engaging storytelling, clear word emphasis, unhurried conversational speaking pace around 145 words per minute, clean studio voice",
+      "native_sample_rate": 48000,
+      "duration_s": 16.32,
+      "estimated_wpm": 194.9,
+      "gen_time_s": 57.44,
+      "peak_mlx_mb": 7392.0,
+      "lufs": -16.25,
+      "dbtp": -1.5,
+      "file": "/Users/mindshine/Desktop/ritworkspace/test/export/voice_voxcpm2_final/2026-12-09/voxcpm2_candidate3_female_energetic.wav"
+    }
+  ]
+}
